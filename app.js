@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261129-auto-1-495793",
+        "title": "The era of easily",
+        "category": "AI新闻",
+        "date": "2026-11-29",
+        "summary": "The era of easily understanding complex and diffic",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "The era of easily 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "The era of easily understanding complex and diffic",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "The era of easily understanding complex and diffic",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "매일경제：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aRGNMUjVZeTNoRDJxSmJPMjdJVkhtNko4eW9zZkM2bm5zM3o3cVNhQ3FZWXlOYWIyd29KcEFUUEJMejJveWcxSkk2UENoSC1K?oc=5"
+          },
+          {
+            "label": "新浪新闻：开源鸿蒙 AI for Science TSG 成立并发布“合生鸿” - 新浪新闻",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5Uy1fQjhTM0cwRFpIUHEtZmlIXzNGd1hMV0RmQkZqRnFmZzlKYXRQbkFuUXZnNUp2U3VjdVl5WV9SUTNERnNwNVJ0Z0N0MWxqVTh0TFZ3eDFpazAzdkV2SnN3YUJUYW9UZDhmY2ZxMndIMXpWWHc?oc=5"
+          },
+          {
+            "label": "新浪新闻：让技术和需求见面：第五届琶洲算法大赛世界模型SuperLink 大会闭幕 - 新浪新闻",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YclU0Z0FWaU9iVWJxQjB5SHJ1ZjdIdC05ZDdkdzMtVmVMUE5PUXowTGR4cFdtQndZM2hDdUFEcUlZZTNmWm5XLTZtTDRJdXVuQ3RjNE9nN21jMEZpVVEyWUl2azBkaWxJUVBaU01haDBlZlhMeWc?oc=5"
+          }
+        ],
+        "source": "매일경제",
+        "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aRGNMUjVZeTNoRDJxSmJPMjdJVkhtNko4eW9zZkM2bm5zM3o3cVNhQ3FZWXlOYWIyd29KcEFUUEJMejJveWcxSkk2UENoSC1K?oc=5"
+      },
+      {
+        "slug": "ai-news-20261129-auto-2-66d535",
+        "title": "开源鸿蒙 AI for Scienc",
+        "category": "AI新闻",
+        "date": "2026-11-29",
+        "summary": "开源鸿蒙 AI for Science TSG 成立并发布“合生鸿” 新浪新闻",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "开源鸿蒙 AI for Scienc 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "开源鸿蒙 AI for Science TSG 成立并发布“合生鸿” 新浪新闻",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "开源鸿蒙 AI for Science TSG 成立并发布“合生鸿” 新浪新闻",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "新浪新闻：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5Uy1fQjhTM0cwRFpIUHEtZmlIXzNGd1hMV0RmQkZqRnFmZzlKYXRQbkFuUXZnNUp2U3VjdVl5WV9SUTNERnNwNVJ0Z0N0MWxqVTh0TFZ3eDFpazAzdkV2SnN3YUJUYW9UZDhmY2ZxMndIMXpWWHc?oc=5"
+          },
+          {
+            "label": "매일경제：The era of easily understanding complex and difficult golf rules with ",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aRGNMUjVZeTNoRDJxSmJPMjdJVkhtNko4eW9zZkM2bm5zM3o3cVNhQ3FZWXlOYWIyd29KcEFUUEJMejJveWcxSkk2UENoSC1K?oc=5"
+          },
+          {
+            "label": "新浪新闻：让技术和需求见面：第五届琶洲算法大赛世界模型SuperLink 大会闭幕 - 新浪新闻",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YclU0Z0FWaU9iVWJxQjB5SHJ1ZjdIdC05ZDdkdzMtVmVMUE5PUXowTGR4cFdtQndZM2hDdUFEcUlZZTNmWm5XLTZtTDRJdXVuQ3RjNE9nN21jMEZpVVEyWUl2azBkaWxJUVBaU01haDBlZlhMeWc?oc=5"
+          }
+        ],
+        "source": "新浪新闻",
+        "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5Uy1fQjhTM0cwRFpIUHEtZmlIXzNGd1hMV0RmQkZqRnFmZzlKYXRQbkFuUXZnNUp2U3VjdVl5WV9SUTNERnNwNVJ0Z0N0MWxqVTh0TFZ3eDFpazAzdkV2SnN3YUJUYW9UZDhmY2ZxMndIMXpWWHc?oc=5"
+      },
+      {
         "slug": "ai-news-20261128-auto-1-5174b6",
         "title": "同道猎聘宣布招聘智能体Lily上线，",
         "category": "AI新闻",
@@ -27891,6 +28007,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261129-auto-1-14880e",
+        "title": "小红书：AI生成合成内容须主动标识，",
+        "category": "AI使用教程",
+        "date": "2026-11-29",
+        "summary": "小红书：AI生成合成内容须主动标识，未标识内容将限制推荐 static.nfnews.com",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "小红书：AI生成合成内容须主动标识， 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "小红书：AI生成合成内容须主动标识，未标识内容将限制推荐 static.nfnews.com",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "小红书：AI生成合成内容须主动标识，未标识内容将限制推荐 static.nfnews.com",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "static.nfnews.com：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbW1mOU81UVNJNFJ0My1VV1Z0b1VJQjdfTGlTQk0zOXBtWU9GTFdlUmFoUmM0RmdfenpSMVdPRVNRVlNnQkxKVkZXdUpNWHA2Q1FqLUlXN2NPb2drS3Y3RS1rUWtIWFhpendOeDZmeVEwai1aSHBmbGZfQjVNREQ0OA?oc=5"
+          },
+          {
+            "label": "Sohu：以公益为底色，让个人 IP 生长 —— 深爱榜 IP 种子班首期公益班在宝安开班 - Sohu",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZlkwRlNDSmVGNkNTS0hnc3pGNnYwdV90LTRld09WWGJvMzhscnZJWXE2VzdBeWxWYVRpLWhFb1lLenIxamNtb0hKMnYyQ3ZWSjdMOV9aMEkzUlNkV3ctb2RjLUlvOXVFXzhxMXJtZVFZWG1wYk1XQjk0MHhxaEtvMFJwb3RiVmR1?oc=5"
+          },
+          {
+            "label": "shattered.io：Free LLM API: Open Weights $0, Hosting From $0.15 - shattered.io",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY01jblM2ZFRVMW1yNmdzaUZIQ3pxSVFNaUZJT0h1NWNjTXgxQkF1ekE1QjdhNDI4LVlHaHFHTkptMDRKR0lSanI0THNYdHJOdU9NR1dxTGp0aWEtdGFUQnEtNHNKWlk2V1lWQndENDlBdVNRVE1PT1lVX21tY3hsMlpRcUlpUTlfZGxHclZHRkpQdDA?oc=5"
+          }
+        ],
+        "source": "static.nfnews.com",
+        "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbW1mOU81UVNJNFJ0My1VV1Z0b1VJQjdfTGlTQk0zOXBtWU9GTFdlUmFoUmM0RmdfenpSMVdPRVNRVlNnQkxKVkZXdUpNWHA2Q1FqLUlXN2NPb2drS3Y3RS1rUWtIWFhpendOeDZmeVEwai1aSHBmbGZfQjVNREQ0OA?oc=5"
+      },
+      {
         "slug": "ai-guide-20261128-auto-1-918f42",
         "title": "Italian Brainrot案在",
         "category": "AI使用教程",
@@ -41259,6 +41433,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261129-auto-1-2088ac",
+        "title": "开源鸿蒙 AI for Scienc",
+        "category": "开源项目",
+        "date": "2026-11-29",
+        "summary": "开源鸿蒙 AI for Science TSG 成立并发布“合生鸿” 新浪新闻",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "开源鸿蒙 AI for Scienc 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "开源鸿蒙 AI for Science TSG 成立并发布“合生鸿” 新浪新闻",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "开源鸿蒙 AI for Science TSG 成立并发布“合生鸿” 新浪新闻",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "新浪新闻：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5Uy1fQjhTM0cwRFpIUHEtZmlIXzNGd1hMV0RmQkZqRnFmZzlKYXRQbkFuUXZnNUp2U3VjdVl5WV9SUTNERnNwNVJ0Z0N0MWxqVTh0TFZ3eDFpazAzdkV2SnN3YUJUYW9UZDhmY2ZxMndIMXpWWHc?oc=5"
+          },
+          {
+            "label": "Wisevoter：FrontiersMind Releases NandiBERT Text Models - Wisevoter",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV29GVEI0elVlbVFhSlhuOFJqUVNYT3FaZmZBOEJiOXY0aTg5enFIZEc0XzZrOHdSRzVuVk9SRU15dU5lOFdKNHJXYVBOZEQ4UFdXVlNQNjczRWxoOTRrV3IxLWRCdlh6VVhYaXh4U1ViV3ZlRjcxY1J1S1ZLc0Z6MDYyaExJcFNFSUVUMy1idlNlbncxcFJQck15NGE?oc=5"
+          },
+          {
+            "label": "Startup Fortune：Poisoned Hugging Face GGUF models asked users to run hidden malware - ",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdXY1cjRKcmw0OFFGdmtXOTlEYkRVeTFsQ29yOThOWkRDS3hMVHpBMUl5aVYxNDFOSUlick04aXhfSG1qZks3ZnRPa3ZYR08zNExldVRKeTdxVW9CZWlROU40TmRWVzdRbVhJZkRlZzV6QVZxODBlb3U0ZEtERjRrejUzcmRMbEZxS0ZCTThLenRwTkxMOW5nUHFWZw?oc=5"
+          }
+        ],
+        "source": "新浪新闻",
+        "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5Uy1fQjhTM0cwRFpIUHEtZmlIXzNGd1hMV0RmQkZqRnFmZzlKYXRQbkFuUXZnNUp2U3VjdVl5WV9SUTNERnNwNVJ0Z0N0MWxqVTh0TFZ3eDFpazAzdkV2SnN3YUJUYW9UZDhmY2ZxMndIMXpWWHc?oc=5"
+      },
+      {
+        "slug": "open-source-20261129-auto-2-1adf09",
+        "title": "FrontiersMind Rele",
+        "category": "开源项目",
+        "date": "2026-11-29",
+        "summary": "FrontiersMind Releases NandiBERT Text Models Wisev",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "FrontiersMind Rele 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "FrontiersMind Releases NandiBERT Text Models Wisev",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "FrontiersMind Releases NandiBERT Text Models Wisev",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Wisevoter：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV29GVEI0elVlbVFhSlhuOFJqUVNYT3FaZmZBOEJiOXY0aTg5enFIZEc0XzZrOHdSRzVuVk9SRU15dU5lOFdKNHJXYVBOZEQ4UFdXVlNQNjczRWxoOTRrV3IxLWRCdlh6VVhYaXh4U1ViV3ZlRjcxY1J1S1ZLc0Z6MDYyaExJcFNFSUVUMy1idlNlbncxcFJQck15NGE?oc=5"
+          },
+          {
+            "label": "新浪新闻：开源鸿蒙 AI for Science TSG 成立并发布“合生鸿” - 新浪新闻",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5Uy1fQjhTM0cwRFpIUHEtZmlIXzNGd1hMV0RmQkZqRnFmZzlKYXRQbkFuUXZnNUp2U3VjdVl5WV9SUTNERnNwNVJ0Z0N0MWxqVTh0TFZ3eDFpazAzdkV2SnN3YUJUYW9UZDhmY2ZxMndIMXpWWHc?oc=5"
+          },
+          {
+            "label": "Startup Fortune：Poisoned Hugging Face GGUF models asked users to run hidden malware - ",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdXY1cjRKcmw0OFFGdmtXOTlEYkRVeTFsQ29yOThOWkRDS3hMVHpBMUl5aVYxNDFOSUlick04aXhfSG1qZks3ZnRPa3ZYR08zNExldVRKeTdxVW9CZWlROU40TmRWVzdRbVhJZkRlZzV6QVZxODBlb3U0ZEtERjRrejUzcmRMbEZxS0ZCTThLenRwTkxMOW5nUHFWZw?oc=5"
+          }
+        ],
+        "source": "Wisevoter",
+        "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV29GVEI0elVlbVFhSlhuOFJqUVNYT3FaZmZBOEJiOXY0aTg5enFIZEc0XzZrOHdSRzVuVk9SRU15dU5lOFdKNHJXYVBOZEQ4UFdXVlNQNjczRWxoOTRrV3IxLWRCdlh6VVhYaXh4U1ViV3ZlRjcxY1J1S1ZLc0Z6MDYyaExJcFNFSUVUMy1idlNlbncxcFJQck15NGE?oc=5"
+      },
       {
         "slug": "open-source-20261128-auto-1-725bd8",
         "title": "Russia's largest b",
