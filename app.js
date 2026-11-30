@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261130-auto-1-be0a57",
+        "title": "百川智能携手国家超算济南中心助力山东",
+        "category": "AI新闻",
+        "date": "2026-11-30",
+        "summary": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级 手机新浪网",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "百川智能携手国家超算济南中心助力山东 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级 手机新浪网",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "百川智能携手国家超算济南中心助力山东医疗健康数智化升级 手机新浪网",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "手机新浪网：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JaWpGZk9sTmJaNVNNSzZvc1BNc2Y1WTdkdl9jRkcwMjVNUGQzdGdLb0l2OW1RTnFvVHhzM3BDdEJyZGxyVkNHU3JBSXFPNGpMeTFWX1hVZzhYWC05cHFzNTZGTEdSOG9WWFg3ZXY4LWl5ZjlVVXhGajNqOC1idw?oc=5"
+          },
+          {
+            "label": "Robohub：Why do some robots feel creepy? We deliberately built one to find out ",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLWhfajQ2bjg2aVZsRUlfd3ZubjBuSEdVNTBKVjUweG9lTnVqbTJCLXMwVjVYNXhzalJFQ01WazdLdllOcWF5eTcyZERGN2p1STBsWmpWTjNZWWdxU2R0UGVpU2VXaDh3VUcwUXBwZHhkZFRqdGlVcmNmNmZBd01aNkNjRGZCVEEyOGt3WEpnVFJFM0U?oc=5"
+          },
+          {
+            "label": "STAT：California is banning AI doctors. Instead, it should follow Utah’s lea",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNakdqaVE0WXNzeTI2MDVmQ0J1THBEVDdsNTE1c2N1WW1EN0c1aGNDUTJrUU5YQm1ObzlCNjFjVWZ6SzRpcnBnTlJQRUFETDhaU043eHVZSlNGWlpTVTRnaE9OdXZYNG9GdUZHY25XcThkZjZHdFZCU2k0djc2MWVnUHAyS1RfS2diejg3MXpn?oc=5"
+          }
+        ],
+        "source": "手机新浪网",
+        "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JaWpGZk9sTmJaNVNNSzZvc1BNc2Y1WTdkdl9jRkcwMjVNUGQzdGdLb0l2OW1RTnFvVHhzM3BDdEJyZGxyVkNHU3JBSXFPNGpMeTFWX1hVZzhYWC05cHFzNTZGTEdSOG9WWFg3ZXY4LWl5ZjlVVXhGajNqOC1idw?oc=5"
+      },
+      {
+        "slug": "ai-news-20261130-auto-2-fb9897",
+        "title": "Why do some robots",
+        "category": "AI新闻",
+        "date": "2026-11-30",
+        "summary": "Why do some robots feel creepy? We deliberately bu",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Why do some robots 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Why do some robots feel creepy? We deliberately bu",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Why do some robots feel creepy? We deliberately bu",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Robohub：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLWhfajQ2bjg2aVZsRUlfd3ZubjBuSEdVNTBKVjUweG9lTnVqbTJCLXMwVjVYNXhzalJFQ01WazdLdllOcWF5eTcyZERGN2p1STBsWmpWTjNZWWdxU2R0UGVpU2VXaDh3VUcwUXBwZHhkZFRqdGlVcmNmNmZBd01aNkNjRGZCVEEyOGt3WEpnVFJFM0U?oc=5"
+          },
+          {
+            "label": "手机新浪网：百川智能携手国家超算济南中心助力山东医疗健康数智化升级 - 手机新浪网",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JaWpGZk9sTmJaNVNNSzZvc1BNc2Y1WTdkdl9jRkcwMjVNUGQzdGdLb0l2OW1RTnFvVHhzM3BDdEJyZGxyVkNHU3JBSXFPNGpMeTFWX1hVZzhYWC05cHFzNTZGTEdSOG9WWFg3ZXY4LWl5ZjlVVXhGajNqOC1idw?oc=5"
+          },
+          {
+            "label": "STAT：California is banning AI doctors. Instead, it should follow Utah’s lea",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNakdqaVE0WXNzeTI2MDVmQ0J1THBEVDdsNTE1c2N1WW1EN0c1aGNDUTJrUU5YQm1ObzlCNjFjVWZ6SzRpcnBnTlJQRUFETDhaU043eHVZSlNGWlpTVTRnaE9OdXZYNG9GdUZHY25XcThkZjZHdFZCU2k0djc2MWVnUHAyS1RfS2diejg3MXpn?oc=5"
+          }
+        ],
+        "source": "Robohub",
+        "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLWhfajQ2bjg2aVZsRUlfd3ZubjBuSEdVNTBKVjUweG9lTnVqbTJCLXMwVjVYNXhzalJFQ01WazdLdllOcWF5eTcyZERGN2p1STBsWmpWTjNZWWdxU2R0UGVpU2VXaDh3VUcwUXBwZHhkZFRqdGlVcmNmNmZBd01aNkNjRGZCVEEyOGt3WEpnVFJFM0U?oc=5"
+      },
+      {
         "slug": "ai-news-20261129-auto-1-495793",
         "title": "The era of easily",
         "category": "AI新闻",
@@ -28007,6 +28123,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261130-auto-1-01b9b0",
+        "title": "腾讯AI原生语音助手Chatterf",
+        "category": "AI使用教程",
+        "date": "2026-11-30",
+        "summary": "腾讯AI原生语音助手Chatterfly发布：首发上线四端，鸿蒙版稍后到来 新浪网",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "腾讯AI原生语音助手Chatterf 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "腾讯AI原生语音助手Chatterfly发布：首发上线四端，鸿蒙版稍后到来 新浪网",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "腾讯AI原生语音助手Chatterfly发布：首发上线四端，鸿蒙版稍后到来 新浪网",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "新浪网：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzWU50VmZOMXItVko1WWx5VkdHSVVTcDU1MEJMZFBlTDRBOGFiTkRVT3VrZkxNZW5JWkFsWkVHc2hzQkh6ekpiQkhkQUxTenlReXRYNXJpVFBxVFBxMEEwOV9ybjJncmlpNTg1dzRQenM?oc=5"
+          },
+          {
+            "label": "36Kr：谷歌正在打造一台「AI 红果机」，把你的生活拍成24小时播放的爆款剧 - 36Kr",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56UVQ3dUF0MUlsSm5VdF8xUXFVNzR3UXJVSkhlaVVreVJ5eUVVbzBVZkZDVEtINmdaNElHMUZ5N2dJMVVuTnFSNkhDRm1jU1NY?oc=5"
+          },
+          {
+            "label": "欧亚系统科学研究会：原神胡桃娴熟腿法实用教程：练会重击取消与稳定走位- 凤凰网资讯 - 欧亚系统科学研究会",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44TzBpZ01Pb3hHX19XQXROanV5amtRUTktV0hWZTd3Z2F5VGZIU0tNdERsaGg5LVhwbjZsQ2JfSUc1cnVETkRGTWVzOVI0OUg3NGhyOXlCUGUwNE1Y?oc=5"
+          }
+        ],
+        "source": "新浪网",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzWU50VmZOMXItVko1WWx5VkdHSVVTcDU1MEJMZFBlTDRBOGFiTkRVT3VrZkxNZW5JWkFsWkVHc2hzQkh6ekpiQkhkQUxTenlReXRYNXJpVFBxVFBxMEEwOV9ybjJncmlpNTg1dzRQenM?oc=5"
+      },
+      {
         "slug": "ai-guide-20261129-auto-1-14880e",
         "title": "小红书：AI生成合成内容须主动标识，",
         "category": "AI使用教程",
@@ -41433,6 +41607,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261130-auto-1-70171e",
+        "title": "Amikoo AI QA Agent",
+        "category": "开源项目",
+        "date": "2026-11-30",
+        "summary": "Amikoo AI QA Agent Delivers E2E Testing Without Ve",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Amikoo AI QA Agent 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Amikoo AI QA Agent Delivers E2E Testing Without Ve",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Amikoo AI QA Agent Delivers E2E Testing Without Ve",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "openPR.com：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWjgxbm5BNE5qaEQ1SEgyaGZ5cUJQUmx0VTdxY2I5ZTJyX0ZsUmlWNkhZNlZHSGpWbGhueDRzenc4R2tITDNranB4SWhJVUdLOGVQZ0J6TW45dVN5c0RIU0JDR0l4elJGU29iMmNCTi1ONW1TVFpmZzFXSUk0MGpwWGZuUjBQVk5Cb0xtR0FQRmpRZ1N2YzFNOFZqMA?oc=5"
+          },
+          {
+            "label": "www.thelec.net：Open-Source Advances Push GPU Optimization Firms Toward Managed Servic",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Lb3FvYXJHS0pNRjUzNGZtS1JWbGI3X1pqaTlZczZFX3VqMXMtUDIwVVowSlZkM3hvWmY4STZ5N1ZIX0xMN3hYeTNzMEg3UG45dERkSGVWWWszYlFQTGNMMHVPRTdpbUU?oc=5"
+          },
+          {
+            "label": "MLQ.ai：Ant Group open-sources Ming-Image-0.2-Design, a 6B model for design wo",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaVZvenJoUlhlSi0xZFhtdDJxaVduemV6Z1RvaGtCU1VRS29aNDFmalcxYS1PT0hIZlNlNXpScWV6ZHE2R0VSS3djckhQa005aHI2bmluTllPanV5bHAwekVDTEt0cF9UNUd1OUlNUERMWnZMSkNlbHB2VVVVdGpYUWhyXzBtczU1amVWVDJ5M0wxQUJtNnc?oc=5"
+          }
+        ],
+        "source": "openPR.com",
+        "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWjgxbm5BNE5qaEQ1SEgyaGZ5cUJQUmx0VTdxY2I5ZTJyX0ZsUmlWNkhZNlZHSGpWbGhueDRzenc4R2tITDNranB4SWhJVUdLOGVQZ0J6TW45dVN5c0RIU0JDR0l4elJGU29iMmNCTi1ONW1TVFpmZzFXSUk0MGpwWGZuUjBQVk5Cb0xtR0FQRmpRZ1N2YzFNOFZqMA?oc=5"
+      },
+      {
+        "slug": "open-source-20261130-auto-2-615109",
+        "title": "Open-Source Advanc",
+        "category": "开源项目",
+        "date": "2026-11-30",
+        "summary": "Open-Source Advances Push GPU Optimization Firms T",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Open-Source Advanc 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Open-Source Advances Push GPU Optimization Firms T",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Open-Source Advances Push GPU Optimization Firms T",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "www.thelec.net：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Lb3FvYXJHS0pNRjUzNGZtS1JWbGI3X1pqaTlZczZFX3VqMXMtUDIwVVowSlZkM3hvWmY4STZ5N1ZIX0xMN3hYeTNzMEg3UG45dERkSGVWWWszYlFQTGNMMHVPRTdpbUU?oc=5"
+          },
+          {
+            "label": "openPR.com：Amikoo AI QA Agent Delivers E2E Testing Without Vendor Lock-In Through",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWjgxbm5BNE5qaEQ1SEgyaGZ5cUJQUmx0VTdxY2I5ZTJyX0ZsUmlWNkhZNlZHSGpWbGhueDRzenc4R2tITDNranB4SWhJVUdLOGVQZ0J6TW45dVN5c0RIU0JDR0l4elJGU29iMmNCTi1ONW1TVFpmZzFXSUk0MGpwWGZuUjBQVk5Cb0xtR0FQRmpRZ1N2YzFNOFZqMA?oc=5"
+          },
+          {
+            "label": "MLQ.ai：Ant Group open-sources Ming-Image-0.2-Design, a 6B model for design wo",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaVZvenJoUlhlSi0xZFhtdDJxaVduemV6Z1RvaGtCU1VRS29aNDFmalcxYS1PT0hIZlNlNXpScWV6ZHE2R0VSS3djckhQa005aHI2bmluTllPanV5bHAwekVDTEt0cF9UNUd1OUlNUERMWnZMSkNlbHB2VVVVdGpYUWhyXzBtczU1amVWVDJ5M0wxQUJtNnc?oc=5"
+          }
+        ],
+        "source": "www.thelec.net",
+        "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Lb3FvYXJHS0pNRjUzNGZtS1JWbGI3X1pqaTlZczZFX3VqMXMtUDIwVVowSlZkM3hvWmY4STZ5N1ZIX0xMN3hYeTNzMEg3UG45dERkSGVWWWszYlFQTGNMMHVPRTdpbUU?oc=5"
+      },
       {
         "slug": "open-source-20261129-auto-1-2088ac",
         "title": "开源鸿蒙 AI for Scienc",
