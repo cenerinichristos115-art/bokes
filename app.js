@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261203-auto-1-4a5a8b",
+        "title": "An AI-Powered Expe",
+        "category": "AI新闻",
+        "date": "2026-12-03",
+        "summary": "An AI-Powered Experiment Is Challenging Traditiona",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "An AI-Powered Expe 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "An AI-Powered Experiment Is Challenging Traditiona",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "An AI-Powered Experiment Is Challenging Traditiona",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Governing：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa0FvZGJOc0hZN0w3TWcyY2FWMF9GZGNvV2dvTTdoTVU1V0pXeTdSRkRWSG1xSHRRSUxWcWcyTG1HZjFXSUZ0MEVLVHVkU0hHYWhjZTRzZ2lNSV9GSkxhekVpSE44MVEtcHI5Z0czaWVlYUJGZVhUclBES0FtVWJBaFJ5TjZOeDlFNzBFZUpjMXo4MURMeGxiTVBiX3diMmNTZjhRQlBCYzhXT281emhfSQ?oc=5"
+          },
+          {
+            "label": "Moomoo：AI investment boom triggers unprecedented financing wave! Amazon (AMZN",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS0M0S0tSMDVjak13RGxtLXhVUFU1VVRmVnEyRWtUVVRMUHNsbUlXNGhJYzZreFV2NlZGN1BsWTBIZk5GRlV0UzJsdV9sSkZYQUVmcHdDNUxBZzI4VV9wX3F0MkpEOEh3c2o1Y3ZUc0hqclNudmsxTmMwN0Z0dHBTdHFvM3R4N05jV3NscHhndE5ueWhkWG5KSjNSWnhSS3FaZFJTLVRWSFJ0d1BEQmZqVkR6amE4eVNpeWZ3?oc=5"
+          },
+          {
+            "label": "新浪新闻_手机新浪网：我国首艘全自主巡航AI探鱼无人艇正式发布 - 新浪新闻_手机新浪网",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1YXdCMHgxdU1zRVJ0QmM4MHV0WkFDWW5RandEdG9wMGExWVRqbmRKVjJBS0RrcXJVR1FGZFRzZFJmLXhsWllPejByaEx6eU9pZ09XM3NQVEluWUE4VzFyTElTd280QW9VOGRpemhOSHIzRjZRWHRHQw?oc=5"
+          }
+        ],
+        "source": "Governing",
+        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa0FvZGJOc0hZN0w3TWcyY2FWMF9GZGNvV2dvTTdoTVU1V0pXeTdSRkRWSG1xSHRRSUxWcWcyTG1HZjFXSUZ0MEVLVHVkU0hHYWhjZTRzZ2lNSV9GSkxhekVpSE44MVEtcHI5Z0czaWVlYUJGZVhUclBES0FtVWJBaFJ5TjZOeDlFNzBFZUpjMXo4MURMeGxiTVBiX3diMmNTZjhRQlBCYzhXT281emhfSQ?oc=5"
+      },
+      {
+        "slug": "ai-news-20261203-auto-2-86da92",
+        "title": "AI investment boom",
+        "category": "AI新闻",
+        "date": "2026-12-03",
+        "summary": "AI investment boom triggers unprecedented financin",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "AI investment boom 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "AI investment boom triggers unprecedented financin",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "AI investment boom triggers unprecedented financin",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Moomoo：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS0M0S0tSMDVjak13RGxtLXhVUFU1VVRmVnEyRWtUVVRMUHNsbUlXNGhJYzZreFV2NlZGN1BsWTBIZk5GRlV0UzJsdV9sSkZYQUVmcHdDNUxBZzI4VV9wX3F0MkpEOEh3c2o1Y3ZUc0hqclNudmsxTmMwN0Z0dHBTdHFvM3R4N05jV3NscHhndE5ueWhkWG5KSjNSWnhSS3FaZFJTLVRWSFJ0d1BEQmZqVkR6amE4eVNpeWZ3?oc=5"
+          },
+          {
+            "label": "Governing：An AI-Powered Experiment Is Challenging Traditional Education - Govern",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa0FvZGJOc0hZN0w3TWcyY2FWMF9GZGNvV2dvTTdoTVU1V0pXeTdSRkRWSG1xSHRRSUxWcWcyTG1HZjFXSUZ0MEVLVHVkU0hHYWhjZTRzZ2lNSV9GSkxhekVpSE44MVEtcHI5Z0czaWVlYUJGZVhUclBES0FtVWJBaFJ5TjZOeDlFNzBFZUpjMXo4MURMeGxiTVBiX3diMmNTZjhRQlBCYzhXT281emhfSQ?oc=5"
+          },
+          {
+            "label": "新浪新闻_手机新浪网：我国首艘全自主巡航AI探鱼无人艇正式发布 - 新浪新闻_手机新浪网",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1YXdCMHgxdU1zRVJ0QmM4MHV0WkFDWW5RandEdG9wMGExWVRqbmRKVjJBS0RrcXJVR1FGZFRzZFJmLXhsWllPejByaEx6eU9pZ09XM3NQVEluWUE4VzFyTElTd280QW9VOGRpemhOSHIzRjZRWHRHQw?oc=5"
+          }
+        ],
+        "source": "Moomoo",
+        "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS0M0S0tSMDVjak13RGxtLXhVUFU1VVRmVnEyRWtUVVRMUHNsbUlXNGhJYzZreFV2NlZGN1BsWTBIZk5GRlV0UzJsdV9sSkZYQUVmcHdDNUxBZzI4VV9wX3F0MkpEOEh3c2o1Y3ZUc0hqclNudmsxTmMwN0Z0dHBTdHFvM3R4N05jV3NscHhndE5ueWhkWG5KSjNSWnhSS3FaZFJTLVRWSFJ0d1BEQmZqVkR6amE4eVNpeWZ3?oc=5"
+      },
+      {
         "slug": "ai-news-20261130-auto-1-be0a57",
         "title": "百川智能携手国家超算济南中心助力山东",
         "category": "AI新闻",
@@ -28123,6 +28239,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261203-auto-1-1bd21f",
+        "title": "Barbara Minto Writ",
+        "category": "AI使用教程",
+        "date": "2026-12-03",
+        "summary": "Barbara Minto Writing Framework: Complete 2026 Gui",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Barbara Minto Writ 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Barbara Minto Writing Framework: Complete 2026 Gui",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Barbara Minto Writing Framework: Complete 2026 Gui",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "FourWeekMBA：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sRnlaX2RRaXlrMUt6RjE4VGx5bExhWUNuTUVOVWtUSzU3VmdvM1Jwb1lNelNMdnJxa2txUE9DVmtRWkZLMl9YYk9VRXdDZWlfWXdFcWFsdDFRY3lX?oc=5"
+          },
+          {
+            "label": "www.itsdw.cn：阿里云回应官方CLI返回疑似注入提示词：将优化风控策略 - www.itsdw.cn",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBBQWtybWhjd2F2bGg3S213VlNZTXlCai1tTWxGc01DQU9VM25pbFQ0RG1pRzFIV2NueTlHRERVQkwxYXBXbXNaR3dxQmk?oc=5"
+          },
+          {
+            "label": "凤凰网科技：阿里云被曝CLI钓鱼提示词注入？官方回应称仅用于恶意利用确凿场景，将优化风控策略 - 凤凰网科技",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDVnptdUdfVlM4SEhuX09ucnlveGJDNURkTUQxYWNsdURiVjBrWE9VOWEtLW43MGtCRi1QY21MSS1kSWVDdGRNNWJVbXk?oc=5"
+          }
+        ],
+        "source": "FourWeekMBA",
+        "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sRnlaX2RRaXlrMUt6RjE4VGx5bExhWUNuTUVOVWtUSzU3VmdvM1Jwb1lNelNMdnJxa2txUE9DVmtRWkZLMl9YYk9VRXdDZWlfWXdFcWFsdDFRY3lX?oc=5"
+      },
+      {
         "slug": "ai-guide-20261130-auto-1-01b9b0",
         "title": "腾讯AI原生语音助手Chatterf",
         "category": "AI使用教程",
@@ -41607,6 +41781,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261203-auto-1-7520e4",
+        "title": "Amazon makes its 1",
+        "category": "开源项目",
+        "date": "2026-12-03",
+        "summary": "Amazon makes its 1.1 trillion-parameter Ergo model",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Amazon makes its 1 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Amazon makes its 1.1 trillion-parameter Ergo model",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Amazon makes its 1.1 trillion-parameter Ergo model",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "PPC Land：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNelFZb01JTVRrYlBaM3lXd0NYLWdYdXQ4T3AyNWpEdEhMSTZ0S2VQRXNneUwybnh0WlRIR1hQQ1NQaUlBMmc3UGxlYkFmSFJKZG5mcW5WVk9pVGpnRkI1QzlBX3cxNFJzdGhUbWFOdnc4WndiUEY3TENuZ25RSGFKUVVkLXN5T3h0Sk1fOUd3?oc=5"
+          },
+          {
+            "label": "news.lavx.hu：ThreatDefence/agentic-attack-detections: Detection rules for AI agent ",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnJmUnFYRXRrQnBOczFRRGJkVTBxcEFNcVJlVWVoYXBOX3V2aVA2bzJtVXR3dzc4Z2xmU2JFa1E5bl9WV2V4a1ZVZmlTZFB0RTVyMk1NMHd1M2ZmYW1BcFhKVGViWGE0N0dxV0U3bnczalp4ODZvcUJ6c1BGN3ROd1VaVUtiSjVZU3VEb2R5R29lMnlOQnFwQ2lsclNXUy1kNnU3Rm9NMXdDT0dySXFpZllKQVUzLWZPMl9lcl9DMkRyYkt6?oc=5"
+          },
+          {
+            "label": "Pasquale Pillitteri：Ming-Image 0.2 ranks first among open models but needs 80 GB of VRAM -",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV1hzN3A2V3ROcU9qR0w1TlJIRmxFcHJzZktjcWMwV1VDOGVEUjZOTzd0Vk05VnJycWh5eUZOWnNqenFXM3VxT01vTlJIN1RQaWZYdFFVNE4wZzFiTlhZbGN5NXVRSmJNUHRacmg3d1BPeFBuSWEweDg4WThzajFjdElQdDdWU2lIdElWd19UQzk0UQ?oc=5"
+          }
+        ],
+        "source": "PPC Land",
+        "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNelFZb01JTVRrYlBaM3lXd0NYLWdYdXQ4T3AyNWpEdEhMSTZ0S2VQRXNneUwybnh0WlRIR1hQQ1NQaUlBMmc3UGxlYkFmSFJKZG5mcW5WVk9pVGpnRkI1QzlBX3cxNFJzdGhUbWFOdnc4WndiUEY3TENuZ25RSGFKUVVkLXN5T3h0Sk1fOUd3?oc=5"
+      },
+      {
+        "slug": "open-source-20261203-auto-2-58cc9a",
+        "title": "ThreatDefence/agen",
+        "category": "开源项目",
+        "date": "2026-12-03",
+        "summary": "ThreatDefence/agentic-attack-detections: Detection",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "ThreatDefence/agen 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "ThreatDefence/agentic-attack-detections: Detection",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "ThreatDefence/agentic-attack-detections: Detection",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "news.lavx.hu：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnJmUnFYRXRrQnBOczFRRGJkVTBxcEFNcVJlVWVoYXBOX3V2aVA2bzJtVXR3dzc4Z2xmU2JFa1E5bl9WV2V4a1ZVZmlTZFB0RTVyMk1NMHd1M2ZmYW1BcFhKVGViWGE0N0dxV0U3bnczalp4ODZvcUJ6c1BGN3ROd1VaVUtiSjVZU3VEb2R5R29lMnlOQnFwQ2lsclNXUy1kNnU3Rm9NMXdDT0dySXFpZllKQVUzLWZPMl9lcl9DMkRyYkt6?oc=5"
+          },
+          {
+            "label": "PPC Land：Amazon makes its 1.1 trillion-parameter Ergo model free to download - ",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNelFZb01JTVRrYlBaM3lXd0NYLWdYdXQ4T3AyNWpEdEhMSTZ0S2VQRXNneUwybnh0WlRIR1hQQ1NQaUlBMmc3UGxlYkFmSFJKZG5mcW5WVk9pVGpnRkI1QzlBX3cxNFJzdGhUbWFOdnc4WndiUEY3TENuZ25RSGFKUVVkLXN5T3h0Sk1fOUd3?oc=5"
+          },
+          {
+            "label": "Pasquale Pillitteri：Ming-Image 0.2 ranks first among open models but needs 80 GB of VRAM -",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV1hzN3A2V3ROcU9qR0w1TlJIRmxFcHJzZktjcWMwV1VDOGVEUjZOTzd0Vk05VnJycWh5eUZOWnNqenFXM3VxT01vTlJIN1RQaWZYdFFVNE4wZzFiTlhZbGN5NXVRSmJNUHRacmg3d1BPeFBuSWEweDg4WThzajFjdElQdDdWU2lIdElWd19UQzk0UQ?oc=5"
+          }
+        ],
+        "source": "news.lavx.hu",
+        "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnJmUnFYRXRrQnBOczFRRGJkVTBxcEFNcVJlVWVoYXBOX3V2aVA2bzJtVXR3dzc4Z2xmU2JFa1E5bl9WV2V4a1ZVZmlTZFB0RTVyMk1NMHd1M2ZmYW1BcFhKVGViWGE0N0dxV0U3bnczalp4ODZvcUJ6c1BGN3ROd1VaVUtiSjVZU3VEb2R5R29lMnlOQnFwQ2lsclNXUy1kNnU3Rm9NMXdDT0dySXFpZllKQVUzLWZPMl9lcl9DMkRyYkt6?oc=5"
+      },
       {
         "slug": "open-source-20261130-auto-1-70171e",
         "title": "Amikoo AI QA Agent",
