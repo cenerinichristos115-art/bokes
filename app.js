@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261204-auto-1-81955f",
+        "title": "任友群会见英国教育部早期教育、数字教",
+        "category": "AI新闻",
+        "date": "2026-12-04",
+        "summary": "任友群会见英国教育部早期教育、数字教育与人工智能部长 中国教育新闻网",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "任友群会见英国教育部早期教育、数字教 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "任友群会见英国教育部早期教育、数字教育与人工智能部长 中国教育新闻网",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "任友群会见英国教育部早期教育、数字教育与人工智能部长 中国教育新闻网",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "中国教育新闻网：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5reEhCQU9QaHZEdXZFZ20tQk43a2lDRWcxcXVsR0FweWtWWHR5eUlMdzFxVlI5MEppbmJkVEdKOXRjSEdGM3VOek04c3hVYllwLUtpbjAyc25zM21MM2E5XzhmTFhpQVZIT1R3?oc=5"
+          },
+          {
+            "label": "中国教育新闻网：如何提升教师驾驭AI的能力 - 中国教育新闻网",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lelZoNzNNOXMtNXZicjlVbGh3NVFkTjhRbkJTWE84OWlJOXhITWkzTFExMXV3bjN5cll0VWVXSkpBa0dpTkExbkNtdVhReUM0bWllVXpyOXFZXzdJNUplZEhYOHljSENxeXAw?oc=5"
+          },
+          {
+            "label": "Moomoo：受人工智能和昆腾担忧影响，比特币跌至两年低点 - Moomoo",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRU5vRlhnY3ItcGhkWGhTSms0Mk0wN0I1Qy02SlNPM2YybnJUSDZBNHpQRUdFWHBnd2pER0kzVk83WVhLNTFoSmRzRFFBSHlESEZGQWl3N1luSnRkUl9aNEZsaU9mbGdTMnVXMWh6ZVpHcFgtX0lnRldIeFZWWlN5T0ZSeWdCenkwQlZybTRZZUU4ZGk5SnQxV2tmWUdVS0U?oc=5"
+          }
+        ],
+        "source": "中国教育新闻网",
+        "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5reEhCQU9QaHZEdXZFZ20tQk43a2lDRWcxcXVsR0FweWtWWHR5eUlMdzFxVlI5MEppbmJkVEdKOXRjSEdGM3VOek04c3hVYllwLUtpbjAyc25zM21MM2E5XzhmTFhpQVZIT1R3?oc=5"
+      },
+      {
+        "slug": "ai-news-20261204-auto-2-c449a1",
+        "title": "如何提升教师驾驭AI的能力 - 中国",
+        "category": "AI新闻",
+        "date": "2026-12-04",
+        "summary": "如何提升教师驾驭AI的能力 中国教育新闻网",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "如何提升教师驾驭AI的能力 - 中国 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "如何提升教师驾驭AI的能力 中国教育新闻网",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "如何提升教师驾驭AI的能力 中国教育新闻网",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "中国教育新闻网：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lelZoNzNNOXMtNXZicjlVbGh3NVFkTjhRbkJTWE84OWlJOXhITWkzTFExMXV3bjN5cll0VWVXSkpBa0dpTkExbkNtdVhReUM0bWllVXpyOXFZXzdJNUplZEhYOHljSENxeXAw?oc=5"
+          },
+          {
+            "label": "中国教育新闻网：任友群会见英国教育部早期教育、数字教育与人工智能部长 - 中国教育新闻网",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5reEhCQU9QaHZEdXZFZ20tQk43a2lDRWcxcXVsR0FweWtWWHR5eUlMdzFxVlI5MEppbmJkVEdKOXRjSEdGM3VOek04c3hVYllwLUtpbjAyc25zM21MM2E5XzhmTFhpQVZIT1R3?oc=5"
+          },
+          {
+            "label": "Moomoo：受人工智能和昆腾担忧影响，比特币跌至两年低点 - Moomoo",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRU5vRlhnY3ItcGhkWGhTSms0Mk0wN0I1Qy02SlNPM2YybnJUSDZBNHpQRUdFWHBnd2pER0kzVk83WVhLNTFoSmRzRFFBSHlESEZGQWl3N1luSnRkUl9aNEZsaU9mbGdTMnVXMWh6ZVpHcFgtX0lnRldIeFZWWlN5T0ZSeWdCenkwQlZybTRZZUU4ZGk5SnQxV2tmWUdVS0U?oc=5"
+          }
+        ],
+        "source": "中国教育新闻网",
+        "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lelZoNzNNOXMtNXZicjlVbGh3NVFkTjhRbkJTWE84OWlJOXhITWkzTFExMXV3bjN5cll0VWVXSkpBa0dpTkExbkNtdVhReUM0bWllVXpyOXFZXzdJNUplZEhYOHljSENxeXAw?oc=5"
+      },
+      {
         "slug": "ai-news-20261203-auto-1-4a5a8b",
         "title": "An AI-Powered Expe",
         "category": "AI新闻",
@@ -28239,6 +28355,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261204-auto-1-d0f78c",
+        "title": "OpenRouter：优化提示词缓存",
+        "category": "AI使用教程",
+        "date": "2026-12-04",
+        "summary": "OpenRouter：优化提示词缓存可将 AI 代理成本最高压缩92% 디지털투데이",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "OpenRouter：优化提示词缓存 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "OpenRouter：优化提示词缓存可将 AI 代理成本最高压缩92% 디지털투데이",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "OpenRouter：优化提示词缓存可将 AI 代理成本最高压缩92% 디지털투데이",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "디지털투데이：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMGdrRXd1T0JHZW8tQ3JyMnJIMWlIeFpPUkZQTElBdXItZTM1N01TUUo0VDhndWEtRjc4cERYNms0VDRxY05INklHakxXdFBYaDFRSWZ6Q3I4SENNbE90SEtkY0g4bVBENzd0TU1KQWdPSzVObVhpMzJ2TVZQYXZWUEFtQTZER3EtNktWYTlpckEzWnpkd3M5Y0VtZE9kVjA5YnJKdFFwZUtTUXk0NHZ5Mw?oc=5"
+          },
+          {
+            "label": "Simplilearn.com：AI Jobs Without Coding: 10 Top Roles for Non-Coders - Simplilearn.com",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxSTFtZjNQQkc5TVhjZjRwVGYwWUNBNm13VUZNanZOMUZ1SlVVWVNab2poeDJnSHlnNThNUHQteDNaVGN6V0xmQTZ4eG8zR2hQeGx5YS1HeUJtSmVia0dMakd2SnRjRUJTelNDYU5R?oc=5"
+          },
+          {
+            "label": "上观新闻：上海首个技能夜校开办9个月，课程依旧秒杀！背后原因找到了 - 上观新闻",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54Mk5NbEpGSGZjYnpZQzhLNzU5NmhkbXZ6bEdaU2tRak5GWjhOYTRQdU5pbFo4SWNKTjlldVZvd3hmRV9pT2RZWjI5ZE5zZVktWlBmZGVrMVhEUTFDeWc?oc=5"
+          }
+        ],
+        "source": "디지털투데이",
+        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMGdrRXd1T0JHZW8tQ3JyMnJIMWlIeFpPUkZQTElBdXItZTM1N01TUUo0VDhndWEtRjc4cERYNms0VDRxY05INklHakxXdFBYaDFRSWZ6Q3I4SENNbE90SEtkY0g4bVBENzd0TU1KQWdPSzVObVhpMzJ2TVZQYXZWUEFtQTZER3EtNktWYTlpckEzWnpkd3M5Y0VtZE9kVjA5YnJKdFFwZUtTUXk0NHZ5Mw?oc=5"
+      },
+      {
         "slug": "ai-guide-20261203-auto-1-1bd21f",
         "title": "Barbara Minto Writ",
         "category": "AI使用教程",
@@ -41781,6 +41955,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261204-auto-1-976e4f",
+        "title": "Porting GTA 6 to P",
+        "category": "开源项目",
+        "date": "2026-12-04",
+        "summary": "Porting GTA 6 to PC with Claude Goes Viral: Will A",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Porting GTA 6 to P 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Porting GTA 6 to PC with Claude Goes Viral: Will A",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Porting GTA 6 to PC with Claude Goes Viral: Will A",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "36Kr：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iVkRwazk5NWZBcjg4UEdUVENOa1g0Z3dKZHFlWUlxd2w0bDI0dlVPb2NJUS02c0syZmkxZG9QR0Z0TC13Mks5Nkt0UWJ3WXZUbl9V?oc=5"
+          },
+          {
+            "label": "Pasquale Pillitteri：Ai2 releases Molmo 3, an open model that reads images in 3D - Pasquale",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ0hOWDhWSW15LXFiVTBGa0N1UEY5SDR5TkIyRHRQNHdyQ1Z5Z2RzSWppdUE1RF9BekRFbVFtU3djeVZ6T3JMam9DR0NhaThRVGg4UEliVTVwTDFpS0hqWGxJc24wQzNYczR0QUJ2Y0NXcnJDeTRDZlhsRk11VWZrUnRR?oc=5"
+          },
+          {
+            "label": "The Detroit News：SEOpen Launches an Open Source SEO Tool That AI Coding Agents Can Use ",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUUlFS0FGS2RzczY1a2RVWllXdGpDVjRnVWRmTzlXei0zYzFNdjluUjlrNUZtSWZxZ19kWWJtMXo4RWlEanU5UFRGRWp4QU03dkVrV3BpeV9ubHc4cDg3aVBIcE9zYnl5ekJMcm1TTHh1WjJIcGdJNDgzRWtibHlyaS14TzJnaFNRaFFCRkNwR2ZNVzFZa1dYSEx1YkZ6OFZVWnJ1UUtpc3dNa0txUG5BQmhCakVCbUlXVDFOenRyX2FXbEE?oc=5"
+          }
+        ],
+        "source": "36Kr",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iVkRwazk5NWZBcjg4UEdUVENOa1g0Z3dKZHFlWUlxd2w0bDI0dlVPb2NJUS02c0syZmkxZG9QR0Z0TC13Mks5Nkt0UWJ3WXZUbl9V?oc=5"
+      },
+      {
+        "slug": "open-source-20261204-auto-2-ce61b7",
+        "title": "Ai2 releases Molmo",
+        "category": "开源项目",
+        "date": "2026-12-04",
+        "summary": "Ai2 releases Molmo 3, an open model that reads ima",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Ai2 releases Molmo 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Ai2 releases Molmo 3, an open model that reads ima",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Ai2 releases Molmo 3, an open model that reads ima",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Pasquale Pillitteri：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ0hOWDhWSW15LXFiVTBGa0N1UEY5SDR5TkIyRHRQNHdyQ1Z5Z2RzSWppdUE1RF9BekRFbVFtU3djeVZ6T3JMam9DR0NhaThRVGg4UEliVTVwTDFpS0hqWGxJc24wQzNYczR0QUJ2Y0NXcnJDeTRDZlhsRk11VWZrUnRR?oc=5"
+          },
+          {
+            "label": "36Kr：Porting GTA 6 to PC with Claude Goes Viral: Will AI Transform the Futu",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iVkRwazk5NWZBcjg4UEdUVENOa1g0Z3dKZHFlWUlxd2w0bDI0dlVPb2NJUS02c0syZmkxZG9QR0Z0TC13Mks5Nkt0UWJ3WXZUbl9V?oc=5"
+          },
+          {
+            "label": "The Detroit News：SEOpen Launches an Open Source SEO Tool That AI Coding Agents Can Use ",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUUlFS0FGS2RzczY1a2RVWllXdGpDVjRnVWRmTzlXei0zYzFNdjluUjlrNUZtSWZxZ19kWWJtMXo4RWlEanU5UFRGRWp4QU03dkVrV3BpeV9ubHc4cDg3aVBIcE9zYnl5ekJMcm1TTHh1WjJIcGdJNDgzRWtibHlyaS14TzJnaFNRaFFCRkNwR2ZNVzFZa1dYSEx1YkZ6OFZVWnJ1UUtpc3dNa0txUG5BQmhCakVCbUlXVDFOenRyX2FXbEE?oc=5"
+          }
+        ],
+        "source": "Pasquale Pillitteri",
+        "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ0hOWDhWSW15LXFiVTBGa0N1UEY5SDR5TkIyRHRQNHdyQ1Z5Z2RzSWppdUE1RF9BekRFbVFtU3djeVZ6T3JMam9DR0NhaThRVGg4UEliVTVwTDFpS0hqWGxJc24wQzNYczR0QUJ2Y0NXcnJDeTRDZlhsRk11VWZrUnRR?oc=5"
+      },
       {
         "slug": "open-source-20261203-auto-1-7520e4",
         "title": "Amazon makes its 1",
