@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261205-auto-1-70beb7",
+        "title": "GAiN Europe 2026:",
+        "category": "AI新闻",
+        "date": "2026-12-05",
+        "summary": "GAiN Europe 2026: AI, Faith and What It Means To B",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "GAiN Europe 2026: 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "GAiN Europe 2026: AI, Faith and What It Means To B",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "GAiN Europe 2026: AI, Faith and What It Means To B",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Trans-European Division：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQmllaXpqR2lSb3dVR0p5aktYNWVlRkxTbkZxY2pUUXVGcXpYZjkyOEpXR1p1Nmtvc0VIQ0p5UkZ0Z0pTSExaRmFJUnVLeGo0cEh1V3h0eDVlcWZLWmI2ZkFvUXc5ZUgzVEo4RFY1cmI3elZfLUF3dHN6OUlDUFFNMnBSNzBtb1ZWUzAwdFFmQXc?oc=5"
+          },
+          {
+            "label": "South China Morning Post：Opinion | How US and China tech sell-offs are different and the same -",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYk5ZSk9xX2lvMGNQeDZ0Qkc1b054S1BmbVZTNlN2cHpGc29qdV9UUWZ1UUxBdk9oQ0JSRElfcnE1QWVmd18xZzJPZlA4elNXclhGalJKTDBkaTNSTE03eEN3NGVxazRaNUNNZmJjdXVVb0VaV0VqXzVKTTJhSTN4NFo5RE1XbnBQYzVHN0oxWUdSblp5Uy1tNFoxamY4NVNDNm5HNEtRYllaLWQ3TkdYdU9sMNIBswFBVV95cUxPbzNwLXlZR0FJMXhqbjlGbFNicjdHZUdTb011ZWwza1FlQ25PVE1CSHNVNmZEbjhHMWxMOXc5bExjZEI3RjYzdFFmc01SRDVIOG1TV2lXXzE2a3VENkxoQzFiMTh6TEhXT3lxLXZHalh1NVI1R1l5TkZxVWo5RjJkbk5FSThNbnFLNDlwUHk2UXBGQ0N5c3hiMmRCWUxzMVdKUlZxd0hrS0NBUGZuV1ZZeDY4UQ?oc=5"
+          },
+          {
+            "label": "Cyprus Mail：The artificial intelligence crash - Cyprus Mail",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nd1RzN3I3N3VWUnhOQVp0ajhZc3hjbERmUFZxY1ZLLUZFNUg3Xzloalg4Tm5vMzFJT3lZZG5CYmRlbWZWV2FfZ3JXcnBUdEJuVjZOMm4yWmVpZUEwbVVOak5YUFBXTzFJb19lVVQ4NlJBS3F2Q1M0?oc=5"
+          }
+        ],
+        "source": "Trans-European Division",
+        "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQmllaXpqR2lSb3dVR0p5aktYNWVlRkxTbkZxY2pUUXVGcXpYZjkyOEpXR1p1Nmtvc0VIQ0p5UkZ0Z0pTSExaRmFJUnVLeGo0cEh1V3h0eDVlcWZLWmI2ZkFvUXc5ZUgzVEo4RFY1cmI3elZfLUF3dHN6OUlDUFFNMnBSNzBtb1ZWUzAwdFFmQXc?oc=5"
+      },
+      {
+        "slug": "ai-news-20261205-auto-2-73bdda",
+        "title": "Opinion | How US a",
+        "category": "AI新闻",
+        "date": "2026-12-05",
+        "summary": "Opinion | How US and China tech sell-offs are diff",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Opinion | How US a 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Opinion | How US and China tech sell-offs are diff",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Opinion | How US and China tech sell-offs are diff",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "South China Morning Post：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYk5ZSk9xX2lvMGNQeDZ0Qkc1b054S1BmbVZTNlN2cHpGc29qdV9UUWZ1UUxBdk9oQ0JSRElfcnE1QWVmd18xZzJPZlA4elNXclhGalJKTDBkaTNSTE03eEN3NGVxazRaNUNNZmJjdXVVb0VaV0VqXzVKTTJhSTN4NFo5RE1XbnBQYzVHN0oxWUdSblp5Uy1tNFoxamY4NVNDNm5HNEtRYllaLWQ3TkdYdU9sMNIBswFBVV95cUxPbzNwLXlZR0FJMXhqbjlGbFNicjdHZUdTb011ZWwza1FlQ25PVE1CSHNVNmZEbjhHMWxMOXc5bExjZEI3RjYzdFFmc01SRDVIOG1TV2lXXzE2a3VENkxoQzFiMTh6TEhXT3lxLXZHalh1NVI1R1l5TkZxVWo5RjJkbk5FSThNbnFLNDlwUHk2UXBGQ0N5c3hiMmRCWUxzMVdKUlZxd0hrS0NBUGZuV1ZZeDY4UQ?oc=5"
+          },
+          {
+            "label": "Trans-European Division：GAiN Europe 2026: AI, Faith and What It Means To Be Human – tedNEWS Ne",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQmllaXpqR2lSb3dVR0p5aktYNWVlRkxTbkZxY2pUUXVGcXpYZjkyOEpXR1p1Nmtvc0VIQ0p5UkZ0Z0pTSExaRmFJUnVLeGo0cEh1V3h0eDVlcWZLWmI2ZkFvUXc5ZUgzVEo4RFY1cmI3elZfLUF3dHN6OUlDUFFNMnBSNzBtb1ZWUzAwdFFmQXc?oc=5"
+          },
+          {
+            "label": "Cyprus Mail：The artificial intelligence crash - Cyprus Mail",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nd1RzN3I3N3VWUnhOQVp0ajhZc3hjbERmUFZxY1ZLLUZFNUg3Xzloalg4Tm5vMzFJT3lZZG5CYmRlbWZWV2FfZ3JXcnBUdEJuVjZOMm4yWmVpZUEwbVVOak5YUFBXTzFJb19lVVQ4NlJBS3F2Q1M0?oc=5"
+          }
+        ],
+        "source": "South China Morning Post",
+        "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYk5ZSk9xX2lvMGNQeDZ0Qkc1b054S1BmbVZTNlN2cHpGc29qdV9UUWZ1UUxBdk9oQ0JSRElfcnE1QWVmd18xZzJPZlA4elNXclhGalJKTDBkaTNSTE03eEN3NGVxazRaNUNNZmJjdXVVb0VaV0VqXzVKTTJhSTN4NFo5RE1XbnBQYzVHN0oxWUdSblp5Uy1tNFoxamY4NVNDNm5HNEtRYllaLWQ3TkdYdU9sMNIBswFBVV95cUxPbzNwLXlZR0FJMXhqbjlGbFNicjdHZUdTb011ZWwza1FlQ25PVE1CSHNVNmZEbjhHMWxMOXc5bExjZEI3RjYzdFFmc01SRDVIOG1TV2lXXzE2a3VENkxoQzFiMTh6TEhXT3lxLXZHalh1NVI1R1l5TkZxVWo5RjJkbk5FSThNbnFLNDlwUHk2UXBGQ0N5c3hiMmRCWUxzMVdKUlZxd0hrS0NBUGZuV1ZZeDY4UQ?oc=5"
+      },
+      {
         "slug": "ai-news-20261204-auto-1-81955f",
         "title": "任友群会见英国教育部早期教育、数字教",
         "category": "AI新闻",
@@ -28355,6 +28471,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261205-auto-1-60b3ec",
+        "title": "电商 AI 图片生成软件哪个好？20",
+        "category": "AI使用教程",
+        "date": "2026-12-05",
+        "summary": "电商 AI 图片生成软件哪个好？2026 主流工具对比测评 CSDN",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "电商 AI 图片生成软件哪个好？20 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "电商 AI 图片生成软件哪个好？2026 主流工具对比测评 CSDN",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "电商 AI 图片生成软件哪个好？2026 主流工具对比测评 CSDN",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "CSDN：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01Sm1lQmgtbUNSNWtxMkdWTEcyYXdlbDdoRi1BbDNyU2ZDT2hiT2tHc2RqNFRmWUdCc0VNbmhBekRRTGRzeXRDWndpQUNQcFJ1YVJMakpsaGVsaTNGLXc?oc=5"
+          },
+          {
+            "label": "智源社区：自己找Bug/改代码，强化学习LoRA让Qwen3.8-27B化身编程智能体；Google DeepMind发布多模态知识智能体评测数据集 ",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9uWnNUam82X3V0WHJ1N1kzY2NRUXgtX0duTTNQR3UxWlhrX2d6RTRFTkNPamFGdUdBOWoxUU5aOElBRzlTLTRjdA?oc=5"
+          },
+          {
+            "label": "新浪网：主人把警告写成了软话，替小狗挡住突如其来的善意|狗狗|提示_新浪新闻 - 新浪网",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kZ2ZxN3RUdDFxUTQ5WW8zcXhiWDBHeGRsYnJCa2thM3Y0bEhUcEtLMkU0djRGcmlMbHRYOFBWRDkyZUVwOU4tU2ptd2YtTEtmSERvMnZUbDFqaFhidjFUUXFJMA?oc=5"
+          }
+        ],
+        "source": "CSDN",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01Sm1lQmgtbUNSNWtxMkdWTEcyYXdlbDdoRi1BbDNyU2ZDT2hiT2tHc2RqNFRmWUdCc0VNbmhBekRRTGRzeXRDWndpQUNQcFJ1YVJMakpsaGVsaTNGLXc?oc=5"
+      },
+      {
         "slug": "ai-guide-20261204-auto-1-d0f78c",
         "title": "OpenRouter：优化提示词缓存",
         "category": "AI使用教程",
@@ -41955,6 +42129,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261205-auto-1-aed078",
+        "title": "Black Forest Labs",
+        "category": "开源项目",
+        "date": "2026-12-05",
+        "summary": "Black Forest Labs launches FLUNG 8B, its first tex",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Black Forest Labs 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Black Forest Labs launches FLUNG 8B, its first tex",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Black Forest Labs launches FLUNG 8B, its first tex",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Pasquale Pillitteri：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaFl5alB1Q0NsM0ZHUllrVTJnVjhqeTc4UGNRU0N0N09JdlQ0aTg2SG9Da2wxcDE4U0RUNE9YQkZZdGdJV0N3V25aN3VVOVFncEdIQUNtQTh6SjAwc25aVEtTOURmTmV5SUxVbEJacmRQeXVKLXBQWmlENEZ3bVZxdXJfaVZxblliLUpoM0IxOHM?oc=5"
+          },
+          {
+            "label": "投资界：英伟达CUDA在GitHub被开源了 - 投资界",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02Zi1ZWk0xaDVJRHdOTThnQTgxRFlmd29PQm9JbXdhTTB3TmkwUXg3djBkb3hXRHlLSWZBLXUwVzF2QmE2YWVmc2pPa1hVMnQ3NmpDV0tR?oc=5"
+          },
+          {
+            "label": "Notebookcheck：Qwen4: Alibaba's free AI model runs locally on 18 GB of memory - Noteb",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLURrZXo5Ni1fekJ6MUw5TlBoaHl0SkFJMndWTlBhcTVLX1lFTklsY2xZdENPVUxaYkMxS25HaHVPYjNlaE5QRmQ3QXk4TURxWVRZdFhCdEx0UTlnWlpnWUlzeHpPWVQtWHRKMlpwUzE1cGNzZ01BTkJ5Rlp1dnZRak1HdmVSZGdEdUtzWk96T2dZenJySWk4ZlJ5NHJ6QmhNV2pENFI1OGE2UQ?oc=5"
+          }
+        ],
+        "source": "Pasquale Pillitteri",
+        "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaFl5alB1Q0NsM0ZHUllrVTJnVjhqeTc4UGNRU0N0N09JdlQ0aTg2SG9Da2wxcDE4U0RUNE9YQkZZdGdJV0N3V25aN3VVOVFncEdIQUNtQTh6SjAwc25aVEtTOURmTmV5SUxVbEJacmRQeXVKLXBQWmlENEZ3bVZxdXJfaVZxblliLUpoM0IxOHM?oc=5"
+      },
+      {
+        "slug": "open-source-20261205-auto-2-cd3fc6",
+        "title": "英伟达CUDA在GitHub被开源了",
+        "category": "开源项目",
+        "date": "2026-12-05",
+        "summary": "英伟达CUDA在GitHub被开源了 投资界",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "英伟达CUDA在GitHub被开源了 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "英伟达CUDA在GitHub被开源了 投资界",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "英伟达CUDA在GitHub被开源了 投资界",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "投资界：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02Zi1ZWk0xaDVJRHdOTThnQTgxRFlmd29PQm9JbXdhTTB3TmkwUXg3djBkb3hXRHlLSWZBLXUwVzF2QmE2YWVmc2pPa1hVMnQ3NmpDV0tR?oc=5"
+          },
+          {
+            "label": "Pasquale Pillitteri：Black Forest Labs launches FLUNG 8B, its first text model - Pasquale P",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaFl5alB1Q0NsM0ZHUllrVTJnVjhqeTc4UGNRU0N0N09JdlQ0aTg2SG9Da2wxcDE4U0RUNE9YQkZZdGdJV0N3V25aN3VVOVFncEdIQUNtQTh6SjAwc25aVEtTOURmTmV5SUxVbEJacmRQeXVKLXBQWmlENEZ3bVZxdXJfaVZxblliLUpoM0IxOHM?oc=5"
+          },
+          {
+            "label": "Notebookcheck：Qwen4: Alibaba's free AI model runs locally on 18 GB of memory - Noteb",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLURrZXo5Ni1fekJ6MUw5TlBoaHl0SkFJMndWTlBhcTVLX1lFTklsY2xZdENPVUxaYkMxS25HaHVPYjNlaE5QRmQ3QXk4TURxWVRZdFhCdEx0UTlnWlpnWUlzeHpPWVQtWHRKMlpwUzE1cGNzZ01BTkJ5Rlp1dnZRak1HdmVSZGdEdUtzWk96T2dZenJySWk4ZlJ5NHJ6QmhNV2pENFI1OGE2UQ?oc=5"
+          }
+        ],
+        "source": "投资界",
+        "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02Zi1ZWk0xaDVJRHdOTThnQTgxRFlmd29PQm9JbXdhTTB3TmkwUXg3djBkb3hXRHlLSWZBLXUwVzF2QmE2YWVmc2pPa1hVMnQ3NmpDV0tR?oc=5"
+      },
       {
         "slug": "open-source-20261204-auto-1-976e4f",
         "title": "Porting GTA 6 to P",
