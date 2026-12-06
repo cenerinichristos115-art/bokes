@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261206-auto-1-714795",
+        "title": "2 Artificial Intel",
+        "category": "AI新闻",
+        "date": "2026-12-06",
+        "summary": "2 Artificial Intelligence (AI) Chip Stocks That Co",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "2 Artificial Intel 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "2 Artificial Intelligence (AI) Chip Stocks That Co",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "2 Artificial Intelligence (AI) Chip Stocks That Co",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "The Motley Fool：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORUhBVy0xVW9JTl84d3NKZGZNeFdseUQwcThaR0JOOVdzd3VleGs4eWNlYXk0aWxpTktCMk1OUzI2WTVIODQ0R1NqR1g3UU5hM3k0NjQ0ODdHaGFpWmt2WkxyenhMYWZ5eUxCWkZ4S0RSakhPUTRoVDlkSnloRzhDSkVmbWgzUTFIOXhnNlJrWVA5N2FvRDRNbWR5RWkxZjZuT0txYmxLb0JlWFBQRTYyZ0d5TnlVT2VUMC1v?oc=5"
+          },
+          {
+            "label": "Sohu：广东紧缺AI人才：补贴3120元/人，现已开始，16岁以上居民符合条件均可参加AI训练师报名 - Sohu",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbFowVTRLeUlQUFFITEYtRXZlMlFRQ3RjaWg2eGI1LXNlWXU3eVFfMFFxZ05XN3Nyb1BLd1R0TjBFcmY3bnZpSkV5aGFnc2xRMjk4OWdTMUp0US16S0lIVkxQYnVPVXU3d19vX0t6UGEwNEl5ZjMtaHY4bjVtLUVOT3E0MHY5a0ZubWROVw?oc=5"
+          },
+          {
+            "label": "Crypto News：AI cryptography breakthroughs could make blockchain more valuable, for",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54amwtUDNHT0x2SDNSRk5uSTZrbGRuUWVNZ0VZdlJQUkdMdXZjOWZKemJvam9pSnJRZy1jS2VfXy1rbnlDOGl0RTNjS1Y3OHJSU0tkUTh3ZnpfaHZsUVdHRXNSSXAyQVJseDZTNGNTeXdldw?oc=5"
+          }
+        ],
+        "source": "The Motley Fool",
+        "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORUhBVy0xVW9JTl84d3NKZGZNeFdseUQwcThaR0JOOVdzd3VleGs4eWNlYXk0aWxpTktCMk1OUzI2WTVIODQ0R1NqR1g3UU5hM3k0NjQ0ODdHaGFpWmt2WkxyenhMYWZ5eUxCWkZ4S0RSakhPUTRoVDlkSnloRzhDSkVmbWgzUTFIOXhnNlJrWVA5N2FvRDRNbWR5RWkxZjZuT0txYmxLb0JlWFBQRTYyZ0d5TnlVT2VUMC1v?oc=5"
+      },
+      {
+        "slug": "ai-news-20261206-auto-2-816e90",
+        "title": "广东紧缺AI人才：补贴3120元/人",
+        "category": "AI新闻",
+        "date": "2026-12-06",
+        "summary": "广东紧缺AI人才：补贴3120元/人，现已开始，16岁以上居民符合条件均可参加AI训练师报名 Soh",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "广东紧缺AI人才：补贴3120元/人 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "广东紧缺AI人才：补贴3120元/人，现已开始，16岁以上居民符合条件均可参加AI训练师报名 Soh",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "广东紧缺AI人才：补贴3120元/人，现已开始，16岁以上居民符合条件均可参加AI训练师报名 Soh",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Sohu：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbFowVTRLeUlQUFFITEYtRXZlMlFRQ3RjaWg2eGI1LXNlWXU3eVFfMFFxZ05XN3Nyb1BLd1R0TjBFcmY3bnZpSkV5aGFnc2xRMjk4OWdTMUp0US16S0lIVkxQYnVPVXU3d19vX0t6UGEwNEl5ZjMtaHY4bjVtLUVOT3E0MHY5a0ZubWROVw?oc=5"
+          },
+          {
+            "label": "The Motley Fool：2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up ",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORUhBVy0xVW9JTl84d3NKZGZNeFdseUQwcThaR0JOOVdzd3VleGs4eWNlYXk0aWxpTktCMk1OUzI2WTVIODQ0R1NqR1g3UU5hM3k0NjQ0ODdHaGFpWmt2WkxyenhMYWZ5eUxCWkZ4S0RSakhPUTRoVDlkSnloRzhDSkVmbWgzUTFIOXhnNlJrWVA5N2FvRDRNbWR5RWkxZjZuT0txYmxLb0JlWFBQRTYyZ0d5TnlVT2VUMC1v?oc=5"
+          },
+          {
+            "label": "Crypto News：AI cryptography breakthroughs could make blockchain more valuable, for",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54amwtUDNHT0x2SDNSRk5uSTZrbGRuUWVNZ0VZdlJQUkdMdXZjOWZKemJvam9pSnJRZy1jS2VfXy1rbnlDOGl0RTNjS1Y3OHJSU0tkUTh3ZnpfaHZsUVdHRXNSSXAyQVJseDZTNGNTeXdldw?oc=5"
+          }
+        ],
+        "source": "Sohu",
+        "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbFowVTRLeUlQUFFITEYtRXZlMlFRQ3RjaWg2eGI1LXNlWXU3eVFfMFFxZ05XN3Nyb1BLd1R0TjBFcmY3bnZpSkV5aGFnc2xRMjk4OWdTMUp0US16S0lIVkxQYnVPVXU3d19vX0t6UGEwNEl5ZjMtaHY4bjVtLUVOT3E0MHY5a0ZubWROVw?oc=5"
+      },
+      {
         "slug": "ai-news-20261205-auto-1-70beb7",
         "title": "GAiN Europe 2026:",
         "category": "AI新闻",
@@ -28471,6 +28587,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261206-auto-1-79a3a6",
+        "title": "AIGC视频，已经发展到了这种地步？",
+        "category": "AI使用教程",
+        "date": "2026-12-06",
+        "summary": "AIGC视频，已经发展到了这种地步？｜“科学3分钟”获奖作品公布 风闻",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "AIGC视频，已经发展到了这种地步？ 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "AIGC视频，已经发展到了这种地步？｜“科学3分钟”获奖作品公布 风闻",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "AIGC视频，已经发展到了这种地步？｜“科学3分钟”获奖作品公布 风闻",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "风闻：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14U1B4MU5BY09xV1drRmJLekZmSXM1NFJaMEtDS1h4UXJId2RhbzdWRm9tc0t6NmNoRWhpU0Y0OXhOdlpjU29WZVdpUzZvZmJ4MEttSlNIOV9DQzRkWjZhVzctcXZiQUNCQkE?oc=5"
+          },
+          {
+            "label": "泰伯网：广东体育频道直播现场直播无插件直播_广东体育频道直播现场直播直播高清无延迟观看_24直播网 - 泰伯网",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GSm52ZTJTVjBuV2E4NFdONEJ1SlNhNDhOZmRfYmJGLTR4dnNHTGhSUGt4YktFTnhxVkNGcUgxR1FlemZha09abGxxYkQ1ODNtZXhXMVVDeHMwTWxKZ0NqR3FnMHlKU2ZCWHZV?oc=5"
+          },
+          {
+            "label": "财联社：V4全系列模型上线后，DeepSeek Harness开发者预览版开放测试 - 财联社",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wd0JWNXNkT3NmUy1UV09ldm1iSXY3dTllQ1o1ZFg5MFZPS1BRY3RCTUJLc05UYWJTb1R6VHhoT0NXM3hJQU5xLQ?oc=5"
+          }
+        ],
+        "source": "风闻",
+        "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14U1B4MU5BY09xV1drRmJLekZmSXM1NFJaMEtDS1h4UXJId2RhbzdWRm9tc0t6NmNoRWhpU0Y0OXhOdlpjU29WZVdpUzZvZmJ4MEttSlNIOV9DQzRkWjZhVzctcXZiQUNCQkE?oc=5"
+      },
+      {
         "slug": "ai-guide-20261205-auto-1-60b3ec",
         "title": "电商 AI 图片生成软件哪个好？20",
         "category": "AI使用教程",
@@ -42129,6 +42303,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261206-auto-1-f84fe3",
+        "title": "Doha Forum's 24th",
+        "category": "开源项目",
+        "date": "2026-12-06",
+        "summary": "Doha Forum's 24th Edition Puts Open-Source AI Firs",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Doha Forum's 24th 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Doha Forum's 24th Edition Puts Open-Source AI Firs",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Doha Forum's 24th Edition Puts Open-Source AI Firs",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "shattered.io：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSjhYb1lDZ192d2ZLZDRRVGR2d0lUbzhLMGhTa0lTdFl0aXFIcE1wM2I5djNqSXpGR3NjRHVJcDd1VnEzNUJyc2owcl8wc3BoQU9GdG8zU1dhWVJYU2dub2JjYnlPUTFLVEVJa3pqU2Q2YXYxRm9KZnlWVzB3cEhqZzVXd1U0NWdEdkt6a3VWRHpQTDkxSWU2VEZTUV9hR1BuVHdObEV2Tkc?oc=5"
+          },
+          {
+            "label": "www.itsdw.cn：MiniMax视频模型H3开源四个月下载量破2亿 - www.itsdw.cn",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBoUGRva2lIR1dIZ2VSdTVwanV1UU93UXFIa3F3Zlk5MjhPalJyRGduOGFhb0NGMjJZNnU2dmZzbWNmdWh1SWFiN0hMUGE?oc=5"
+          },
+          {
+            "label": "FinancialContent：SlenderEngine Emerges From Popular Strata Project, Bringing High-Speed",
+            "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSkJ6dF9jMEx2MURxQkNCMzRwT0RTYTJpc3ZETTI3anV5Z20xYjJJOU9KRDhxUmVQNGRiOE5sZzZ2WEpzV09vV0ItRzNnNWxhLS1IRTE0NG5kOUFOSjM4TGlyQldfRG92VlFKbG9TRlZFSVZ5bm96VVRtOFVzRHpiTnFfTUxTT0cyNXFZQXQySWhQTVZNWmNjdUx5NkJNcVB5dmxpOTNvQVZFYU5WNTMtUE84S2hCdGw5VzNIeHBGemgxZ2JpVHdVQmFjWDIxdUdyZURCM09GdFZKQlloXzlDZ2tsc3VOSkJ1X2NlV0tXdlNTY1VfVlVIR3RQcG9ldw?oc=5"
+          }
+        ],
+        "source": "shattered.io",
+        "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSjhYb1lDZ192d2ZLZDRRVGR2d0lUbzhLMGhTa0lTdFl0aXFIcE1wM2I5djNqSXpGR3NjRHVJcDd1VnEzNUJyc2owcl8wc3BoQU9GdG8zU1dhWVJYU2dub2JjYnlPUTFLVEVJa3pqU2Q2YXYxRm9KZnlWVzB3cEhqZzVXd1U0NWdEdkt6a3VWRHpQTDkxSWU2VEZTUV9hR1BuVHdObEV2Tkc?oc=5"
+      },
+      {
+        "slug": "open-source-20261206-auto-2-434dbd",
+        "title": "MiniMax视频模型H3开源四个月",
+        "category": "开源项目",
+        "date": "2026-12-06",
+        "summary": "MiniMax视频模型H3开源四个月下载量破2亿 www.itsdw.cn",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "MiniMax视频模型H3开源四个月 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "MiniMax视频模型H3开源四个月下载量破2亿 www.itsdw.cn",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "MiniMax视频模型H3开源四个月下载量破2亿 www.itsdw.cn",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "www.itsdw.cn：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBoUGRva2lIR1dIZ2VSdTVwanV1UU93UXFIa3F3Zlk5MjhPalJyRGduOGFhb0NGMjJZNnU2dmZzbWNmdWh1SWFiN0hMUGE?oc=5"
+          },
+          {
+            "label": "shattered.io：Doha Forum's 24th Edition Puts Open-Source AI First - shattered.io",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSjhYb1lDZ192d2ZLZDRRVGR2d0lUbzhLMGhTa0lTdFl0aXFIcE1wM2I5djNqSXpGR3NjRHVJcDd1VnEzNUJyc2owcl8wc3BoQU9GdG8zU1dhWVJYU2dub2JjYnlPUTFLVEVJa3pqU2Q2YXYxRm9KZnlWVzB3cEhqZzVXd1U0NWdEdkt6a3VWRHpQTDkxSWU2VEZTUV9hR1BuVHdObEV2Tkc?oc=5"
+          },
+          {
+            "label": "FinancialContent：SlenderEngine Emerges From Popular Strata Project, Bringing High-Speed",
+            "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSkJ6dF9jMEx2MURxQkNCMzRwT0RTYTJpc3ZETTI3anV5Z20xYjJJOU9KRDhxUmVQNGRiOE5sZzZ2WEpzV09vV0ItRzNnNWxhLS1IRTE0NG5kOUFOSjM4TGlyQldfRG92VlFKbG9TRlZFSVZ5bm96VVRtOFVzRHpiTnFfTUxTT0cyNXFZQXQySWhQTVZNWmNjdUx5NkJNcVB5dmxpOTNvQVZFYU5WNTMtUE84S2hCdGw5VzNIeHBGemgxZ2JpVHdVQmFjWDIxdUdyZURCM09GdFZKQlloXzlDZ2tsc3VOSkJ1X2NlV0tXdlNTY1VfVlVIR3RQcG9ldw?oc=5"
+          }
+        ],
+        "source": "www.itsdw.cn",
+        "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBoUGRva2lIR1dIZ2VSdTVwanV1UU93UXFIa3F3Zlk5MjhPalJyRGduOGFhb0NGMjJZNnU2dmZzbWNmdWh1SWFiN0hMUGE?oc=5"
+      },
       {
         "slug": "open-source-20261205-auto-1-aed078",
         "title": "Black Forest Labs",
