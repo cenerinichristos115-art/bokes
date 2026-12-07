@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261207-auto-1-475790",
+        "title": "Palladyne AI 完成 30",
+        "category": "AI新闻",
+        "date": "2026-12-07",
+        "summary": "Palladyne AI 完成 300 架无人机群协同仿真测试-人工智能 至顶网",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Palladyne AI 完成 30 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Palladyne AI 完成 300 架无人机群协同仿真测试-人工智能 至顶网",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Palladyne AI 完成 300 架无人机群协同仿真测试-人工智能 至顶网",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "至顶网：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0SUxhZ3BCU04tY21hOS1pNDkycG5GYlBKZVhQbzVBeU5JQjBwVnFxY01TZXVlRkw2bFRZVUxxcHJVT2JUS0x5YTJwRkRsc09vY0VPakVfcTNlcFo0Zmc?oc=5"
+          },
+          {
+            "label": "西藏自治区科学技术厅：我国科学家揭示大模型可自发形成类人“情绪地图” - 西藏自治区科学技术厅",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TTE05TlR4eXNYOGlUNkdraDh5ZGRjY21rUmNwc055UnQyV2VVMnhadV93ZmNWS3RLNVI4dGV0YmFlbmRCTzZ0RTM5aXVOZGdEMEZxM29FQWpkc25xTE5iWG9fSFFvY2tleUNIb3l1RGJoQQ?oc=5"
+          },
+          {
+            "label": "MessageMedia.co：Artificial Intelligence comes to Onamia Schools - MessageMedia.co",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQXdVMzRra1ZqVER0SGNaZ1hvRGN5ci1sUElYSDMzZTBuUGZtMk1rc0dkUGc3RHdfVEhjOHRUcWlFNEJEdlkyRlVtWVhKelRqeUwwMmZtRlNPRUVWVjRiU2Rla0JlOFdJTjNKS2tvTkVVaGtMQVIxZ09KYjlIQjliclZvUWpZcVIxRXZJV2NzNmlabEJ1a1E3dnpjQ2FScjRLdHpLWkZHQ3FpdkZrRzJEbGx1RHFzb21OcjZmTVJJbVZTbTR4a2stMGd3SmJydjF1?oc=5"
+          }
+        ],
+        "source": "至顶网",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0SUxhZ3BCU04tY21hOS1pNDkycG5GYlBKZVhQbzVBeU5JQjBwVnFxY01TZXVlRkw2bFRZVUxxcHJVT2JUS0x5YTJwRkRsc09vY0VPakVfcTNlcFo0Zmc?oc=5"
+      },
+      {
+        "slug": "ai-news-20261207-auto-2-68e26a",
+        "title": "我国科学家揭示大模型可自发形成类人“",
+        "category": "AI新闻",
+        "date": "2026-12-07",
+        "summary": "我国科学家揭示大模型可自发形成类人“情绪地图” 西藏自治区科学技术厅",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "我国科学家揭示大模型可自发形成类人“ 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "我国科学家揭示大模型可自发形成类人“情绪地图” 西藏自治区科学技术厅",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "我国科学家揭示大模型可自发形成类人“情绪地图” 西藏自治区科学技术厅",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "西藏自治区科学技术厅：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TTE05TlR4eXNYOGlUNkdraDh5ZGRjY21rUmNwc055UnQyV2VVMnhadV93ZmNWS3RLNVI4dGV0YmFlbmRCTzZ0RTM5aXVOZGdEMEZxM29FQWpkc25xTE5iWG9fSFFvY2tleUNIb3l1RGJoQQ?oc=5"
+          },
+          {
+            "label": "至顶网：Palladyne AI 完成 300 架无人机群协同仿真测试-人工智能 - 至顶网",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0SUxhZ3BCU04tY21hOS1pNDkycG5GYlBKZVhQbzVBeU5JQjBwVnFxY01TZXVlRkw2bFRZVUxxcHJVT2JUS0x5YTJwRkRsc09vY0VPakVfcTNlcFo0Zmc?oc=5"
+          },
+          {
+            "label": "MessageMedia.co：Artificial Intelligence comes to Onamia Schools - MessageMedia.co",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQXdVMzRra1ZqVER0SGNaZ1hvRGN5ci1sUElYSDMzZTBuUGZtMk1rc0dkUGc3RHdfVEhjOHRUcWlFNEJEdlkyRlVtWVhKelRqeUwwMmZtRlNPRUVWVjRiU2Rla0JlOFdJTjNKS2tvTkVVaGtMQVIxZ09KYjlIQjliclZvUWpZcVIxRXZJV2NzNmlabEJ1a1E3dnpjQ2FScjRLdHpLWkZHQ3FpdkZrRzJEbGx1RHFzb21OcjZmTVJJbVZTbTR4a2stMGd3SmJydjF1?oc=5"
+          }
+        ],
+        "source": "西藏自治区科学技术厅",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TTE05TlR4eXNYOGlUNkdraDh5ZGRjY21rUmNwc055UnQyV2VVMnhadV93ZmNWS3RLNVI4dGV0YmFlbmRCTzZ0RTM5aXVOZGdEMEZxM29FQWpkc25xTE5iWG9fSFFvY2tleUNIb3l1RGJoQQ?oc=5"
+      },
+      {
         "slug": "ai-news-20261206-auto-1-714795",
         "title": "2 Artificial Intel",
         "category": "AI新闻",
@@ -28587,6 +28703,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261207-auto-1-79acd3",
+        "title": "AI Hay宣布获Gentree领投",
+        "category": "AI使用教程",
+        "date": "2026-12-07",
+        "summary": "AI Hay宣布获Gentree领投的新一轮融资，累计融资额突破 2,600 万 $ Unite.A",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "AI Hay宣布获Gentree领投 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "AI Hay宣布获Gentree领投的新一轮融资，累计融资额突破 2,600 万 $ Unite.A",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "AI Hay宣布获Gentree领投的新一轮融资，累计融资额突破 2,600 万 $ Unite.A",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Unite.AI：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNWQ0enJhSUdpUkZpbjdhZUFsdWtMekdVQnpSQXVmQnljaW9QY2NlUXhmX1FucXVLVElHTjNiY045TUl0QkxYYnlIU3B4UnBaT2llLTBBclhDNjhoZFJwaWZKRUE0TmgxZUZBVEtoM2dlWk5Uaml0ejNMTENqVXdEd0VGV2FfdlpJSlZTT2JEWjd5UQ?oc=5"
+          },
+          {
+            "label": "龙岗政府在线：60名业务骨干参训 平湖街道AI短视频创作实操课落地 - 龙岗政府在线",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tdnNoRHZIMDdoOGlIT3lYRnZWSzhrNUI4UEFlUW8yUWZKcmVlU2VQN21takFSTFhUV2VzeXFOX3M4OE1fbF8tcVgxM0ZqaXJ6cC1idGg3NDJVMThfZTl6OV9ubUM1NEllUWJUckQ2WXRrc0o3TDJyM21ubkk?oc=5"
+          },
+          {
+            "label": "Unite.AI：Kairos Materials 为 AI 材料研发筹集近$1亿 $ A轮前融资 - Unite.AI",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTzNCWFVNa05zZFpOQ1E0bnpHNTNwakpNamg0XzY4ZUlsSHBtOWpQdDVmZE0zODJINEYzMlV1bDJqQTk0bThRZWlEdUNkSlBEUW5qRXFGVTdUWXNOanpSZExSdnkxMXh6NEh1TkNUQlYzdW1zQTB6UWRmNXNrMjh5QXI4VkhTazVBRndhSWVKa3BYcXlkR0VQWmR3UkF6Ri1vcUJv?oc=5"
+          }
+        ],
+        "source": "Unite.AI",
+        "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNWQ0enJhSUdpUkZpbjdhZUFsdWtMekdVQnpSQXVmQnljaW9QY2NlUXhmX1FucXVLVElHTjNiY045TUl0QkxYYnlIU3B4UnBaT2llLTBBclhDNjhoZFJwaWZKRUE0TmgxZUZBVEtoM2dlWk5Uaml0ejNMTENqVXdEd0VGV2FfdlpJSlZTT2JEWjd5UQ?oc=5"
+      },
+      {
         "slug": "ai-guide-20261206-auto-1-79a3a6",
         "title": "AIGC视频，已经发展到了这种地步？",
         "category": "AI使用教程",
@@ -42303,6 +42477,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261207-auto-1-4af52e",
+        "title": "Rethinking Patch M",
+        "category": "开源项目",
+        "date": "2026-12-07",
+        "summary": "Rethinking Patch Management in the AI Era: Is It T",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Rethinking Patch M 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Rethinking Patch Management in the AI Era: Is It T",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Rethinking Patch Management in the AI Era: Is It T",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Infosecurity Magazine：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdUppS2tmU016MlVJa25reURVNm9GOXBUdk9YSFJUekkzbURaZ215WjVPU3VDWXl0ZUh3R1pZOXFzWHZZY0c1eW5McGhTZnVSSzlzVU4wUzUxLVloTk96bUZMUVF2WmQxMTB5b3lyeUlZT1pjT0VBTllGVFNzSUw2b2g3bWJZallvYXhv?oc=5"
+          },
+          {
+            "label": "Issuewire.com：TechTeamUp releases a free open-source task workspace for people who r",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOHc4b01Yek53TFVHOUxodF9LWDRnN0tOSmcwblJpbE1VT2V6aFRoNjJkVS1PQk5tQVl1bHdHQ2ZBcER1UzgtN3cxbVZCWDg2Z2FyczhIN2E4UVE4VTVabG9jZl9Jb1FJbmIxRndyZkFiSS1XeUdCNy05SEw5ckp2R0pyY0JtSldPM3Z0VEpBSXJDd1BpUXp6Y2w2cDhGd0hUVjR4Vm85Q2FUNlVCc1pOWlRsVUF6d011TDNMWnU2OWxia3VsWlE?oc=5"
+          },
+          {
+            "label": "news.lavx.hu：Open source weekly, week 49: 100x-engineer-skill and 7 more - news.lav",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYUdDWHR1OGFkWFQxcWhFMDhBeTg0ODJfOVNNekNRdkdQTE1rSHY3ZEdlODlSTDlJVVgzcmZ3dnVONnBJR05NNndsOUtUT0hkc0s0UHJYNG9NUms3cXNwN185SjlEUmdCaFBad1hGdWkyWXpFTDVxTjFkMUt1SS1oU0J3Q3lWTXpkcDFFZEpVQQ?oc=5"
+          }
+        ],
+        "source": "Infosecurity Magazine",
+        "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdUppS2tmU016MlVJa25reURVNm9GOXBUdk9YSFJUekkzbURaZ215WjVPU3VDWXl0ZUh3R1pZOXFzWHZZY0c1eW5McGhTZnVSSzlzVU4wUzUxLVloTk96bUZMUVF2WmQxMTB5b3lyeUlZT1pjT0VBTllGVFNzSUw2b2g3bWJZallvYXhv?oc=5"
+      },
+      {
+        "slug": "open-source-20261207-auto-2-c7b825",
+        "title": "TechTeamUp release",
+        "category": "开源项目",
+        "date": "2026-12-07",
+        "summary": "TechTeamUp releases a free open-source task worksp",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "TechTeamUp release 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "TechTeamUp releases a free open-source task worksp",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "TechTeamUp releases a free open-source task worksp",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Issuewire.com：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOHc4b01Yek53TFVHOUxodF9LWDRnN0tOSmcwblJpbE1VT2V6aFRoNjJkVS1PQk5tQVl1bHdHQ2ZBcER1UzgtN3cxbVZCWDg2Z2FyczhIN2E4UVE4VTVabG9jZl9Jb1FJbmIxRndyZkFiSS1XeUdCNy05SEw5ckp2R0pyY0JtSldPM3Z0VEpBSXJDd1BpUXp6Y2w2cDhGd0hUVjR4Vm85Q2FUNlVCc1pOWlRsVUF6d011TDNMWnU2OWxia3VsWlE?oc=5"
+          },
+          {
+            "label": "Infosecurity Magazine：Rethinking Patch Management in the AI Era: Is It Time for a Disclosure",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdUppS2tmU016MlVJa25reURVNm9GOXBUdk9YSFJUekkzbURaZ215WjVPU3VDWXl0ZUh3R1pZOXFzWHZZY0c1eW5McGhTZnVSSzlzVU4wUzUxLVloTk96bUZMUVF2WmQxMTB5b3lyeUlZT1pjT0VBTllGVFNzSUw2b2g3bWJZallvYXhv?oc=5"
+          },
+          {
+            "label": "news.lavx.hu：Open source weekly, week 49: 100x-engineer-skill and 7 more - news.lav",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYUdDWHR1OGFkWFQxcWhFMDhBeTg0ODJfOVNNekNRdkdQTE1rSHY3ZEdlODlSTDlJVVgzcmZ3dnVONnBJR05NNndsOUtUT0hkc0s0UHJYNG9NUms3cXNwN185SjlEUmdCaFBad1hGdWkyWXpFTDVxTjFkMUt1SS1oU0J3Q3lWTXpkcDFFZEpVQQ?oc=5"
+          }
+        ],
+        "source": "Issuewire.com",
+        "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOHc4b01Yek53TFVHOUxodF9LWDRnN0tOSmcwblJpbE1VT2V6aFRoNjJkVS1PQk5tQVl1bHdHQ2ZBcER1UzgtN3cxbVZCWDg2Z2FyczhIN2E4UVE4VTVabG9jZl9Jb1FJbmIxRndyZkFiSS1XeUdCNy05SEw5ckp2R0pyY0JtSldPM3Z0VEpBSXJDd1BpUXp6Y2w2cDhGd0hUVjR4Vm85Q2FUNlVCc1pOWlRsVUF6d011TDNMWnU2OWxia3VsWlE?oc=5"
+      },
       {
         "slug": "open-source-20261206-auto-1-f84fe3",
         "title": "Doha Forum's 24th",
