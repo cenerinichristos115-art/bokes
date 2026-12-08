@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261208-auto-1-229ada",
+        "title": "OpenAI, Microsoft,",
+        "category": "AI新闻",
+        "date": "2026-12-08",
+        "summary": "OpenAI, Microsoft, Nvidia push standards to let en",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "OpenAI, Microsoft, 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "OpenAI, Microsoft, Nvidia push standards to let en",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "OpenAI, Microsoft, Nvidia push standards to let en",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "CIO：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTV9DVnRxQjR2R25vb0ZkaVBPbzZselJaeWhfZzF5RVJmS1Rob281UjBqb1RYdmV2MF9YU3pRLWxIVlFDREhrSHI4TFJIcktuR051X0FpYmd3dGhLSExZTzUxdHVGTmYtSDRIODBST0hCNzVhd1dfYnJwSm9xdkVKSkJPOXJyRllxRGpzZEplREl1ODRNcmZSWGhxcTFCTjlON1JkS2k2c1dOMVI2TFJRTi12bm5WWDdlRFI4MVpUX2Rqd3NCa0E?oc=5"
+          },
+          {
+            "label": "InvestmentNews：Affluent investors still want human advisors despite AI embrace - Inve",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSVhxU25BU2xXNFFvVko1YmpVdUVHbWVqczdrSkdTbXZrSEN4OWZyeFZ2SVkzaGVqMExNckdnUDlaMVAtUHlJWmJvZzBmMDM2ZU8tTHR1ZDNQNDZpUEFkQ2RzaUhwNkp1X3RzNF9yN2NYbnBPNENTSTZyMzZuUmJnZlpZWEdmR2x2UU9QdDlNWTB3MUVjZUVvekEtQnEwOUlFbFVvQ21EYmxTZFRNcXRjMVdjUkY5QUU?oc=5"
+          },
+          {
+            "label": "www.calcalistech.com：Microsoft is looking for signs of deception and secret communication b",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94NWJleTMtdzg0VUY3S3hVTkcwTGo4dU9VQjJaVFlFTFA1b3BQNE5mRWlycHV2RDROM0RNSDh1cmVRRUc1V0ZXVHJ2VkpCMmpfS01qV3JINGNWYWFRR3MwMVUzcUtlNHB6bHc?oc=5"
+          }
+        ],
+        "source": "CIO",
+        "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTV9DVnRxQjR2R25vb0ZkaVBPbzZselJaeWhfZzF5RVJmS1Rob281UjBqb1RYdmV2MF9YU3pRLWxIVlFDREhrSHI4TFJIcktuR051X0FpYmd3dGhLSExZTzUxdHVGTmYtSDRIODBST0hCNzVhd1dfYnJwSm9xdkVKSkJPOXJyRllxRGpzZEplREl1ODRNcmZSWGhxcTFCTjlON1JkS2k2c1dOMVI2TFJRTi12bm5WWDdlRFI4MVpUX2Rqd3NCa0E?oc=5"
+      },
+      {
+        "slug": "ai-news-20261208-auto-2-ba1e66",
+        "title": "Affluent investors",
+        "category": "AI新闻",
+        "date": "2026-12-08",
+        "summary": "Affluent investors still want human advisors despi",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Affluent investors 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Affluent investors still want human advisors despi",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Affluent investors still want human advisors despi",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "InvestmentNews：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSVhxU25BU2xXNFFvVko1YmpVdUVHbWVqczdrSkdTbXZrSEN4OWZyeFZ2SVkzaGVqMExNckdnUDlaMVAtUHlJWmJvZzBmMDM2ZU8tTHR1ZDNQNDZpUEFkQ2RzaUhwNkp1X3RzNF9yN2NYbnBPNENTSTZyMzZuUmJnZlpZWEdmR2x2UU9QdDlNWTB3MUVjZUVvekEtQnEwOUlFbFVvQ21EYmxTZFRNcXRjMVdjUkY5QUU?oc=5"
+          },
+          {
+            "label": "CIO：OpenAI, Microsoft, Nvidia push standards to let enterprises switch AI ",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTV9DVnRxQjR2R25vb0ZkaVBPbzZselJaeWhfZzF5RVJmS1Rob281UjBqb1RYdmV2MF9YU3pRLWxIVlFDREhrSHI4TFJIcktuR051X0FpYmd3dGhLSExZTzUxdHVGTmYtSDRIODBST0hCNzVhd1dfYnJwSm9xdkVKSkJPOXJyRllxRGpzZEplREl1ODRNcmZSWGhxcTFCTjlON1JkS2k2c1dOMVI2TFJRTi12bm5WWDdlRFI4MVpUX2Rqd3NCa0E?oc=5"
+          },
+          {
+            "label": "www.calcalistech.com：Microsoft is looking for signs of deception and secret communication b",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94NWJleTMtdzg0VUY3S3hVTkcwTGo4dU9VQjJaVFlFTFA1b3BQNE5mRWlycHV2RDROM0RNSDh1cmVRRUc1V0ZXVHJ2VkpCMmpfS01qV3JINGNWYWFRR3MwMVUzcUtlNHB6bHc?oc=5"
+          }
+        ],
+        "source": "InvestmentNews",
+        "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSVhxU25BU2xXNFFvVko1YmpVdUVHbWVqczdrSkdTbXZrSEN4OWZyeFZ2SVkzaGVqMExNckdnUDlaMVAtUHlJWmJvZzBmMDM2ZU8tTHR1ZDNQNDZpUEFkQ2RzaUhwNkp1X3RzNF9yN2NYbnBPNENTSTZyMzZuUmJnZlpZWEdmR2x2UU9QdDlNWTB3MUVjZUVvekEtQnEwOUlFbFVvQ21EYmxTZFRNcXRjMVdjUkY5QUU?oc=5"
+      },
+      {
         "slug": "ai-news-20261207-auto-1-475790",
         "title": "Palladyne AI 完成 30",
         "category": "AI新闻",
@@ -28703,6 +28819,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261208-auto-1-ffa873",
+        "title": "700 万行引擎用 AI 几周重写",
+        "category": "AI使用教程",
+        "date": "2026-12-08",
+        "summary": "700 万行引擎用 AI 几周重写 5 遍、性能暴涨 900 倍：智能体只改进 1%，游戏的灵魂依然",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "700 万行引擎用 AI 几周重写 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "700 万行引擎用 AI 几周重写 5 遍、性能暴涨 900 倍：智能体只改进 1%，游戏的灵魂依然",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "700 万行引擎用 AI 几周重写 5 遍、性能暴涨 900 倍：智能体只改进 1%，游戏的灵魂依然",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "InfoQ.cn：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pQXNtYTFhWmZjdEVpV19fNXBxUnItVXdJUzJOdmVLUlJLNnlfbXVwRnRVQjFPeXNQcHBzdzFsUmI4OXJKVWtPdDlxT2JZRmM2YmpZenNVVkFsdk5pdkE?oc=5"
+          },
+          {
+            "label": "Howl.Link：Turning Character Concept Art into 3D: An Image-to-3D Guide for Hobbyi",
+            "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE44emNLT1RGUWNDeDdKMXBfTnpTNGpZNG1wNmNBcTJxMmxQOUxmMWRMbmVGY1ZQS3JyQzNZ?oc=5"
+          },
+          {
+            "label": "https://www.aksxw.com/：跟着抽卡师学“抽卡” 你刷到的AI漫剧是这样被“造”出来的 - https://www.aksxw.com/",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85eF81XzBUWWQxMlA3ZVBHbG9wdFZhdU5DVnZ2YVBFY3FEMFRSNk95cDFhTTQ3TlQ5ZUJ6V0Y2aDhQOTBSTGhrVmFTcmY0M3lzdFQ0M3JvbHVqM0N1TUliVEpITzUyWk54ZGpIdQ?oc=5"
+          }
+        ],
+        "source": "InfoQ.cn",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pQXNtYTFhWmZjdEVpV19fNXBxUnItVXdJUzJOdmVLUlJLNnlfbXVwRnRVQjFPeXNQcHBzdzFsUmI4OXJKVWtPdDlxT2JZRmM2YmpZenNVVkFsdk5pdkE?oc=5"
+      },
+      {
         "slug": "ai-guide-20261207-auto-1-79acd3",
         "title": "AI Hay宣布获Gentree领投",
         "category": "AI使用教程",
@@ -42477,6 +42651,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261208-auto-1-89b113",
+        "title": "Eclipse Foundation",
+        "category": "开源项目",
+        "date": "2026-12-08",
+        "summary": "Eclipse Foundation Launches AI Registry Beta Wisev",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Eclipse Foundation 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Eclipse Foundation Launches AI Registry Beta Wisev",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Eclipse Foundation Launches AI Registry Beta Wisev",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Wisevoter：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjVvN2JpSzMzZ3JkcjlWMzZBQ1djbG10TXVSQ2tTMW5KbUZ1dnQ0QW9XeUhnNFVBLWU0RDVXMTR1S0YyNGxFTW1VanVjdDBGOElBLWdqd3ptU2Noamk1dk1ERVJ1Wlo1WXpmWWpHRkRmSmtheE5FVFFCMFN6Q0ZtQlNJY2lkN3A2?oc=5"
+          },
+          {
+            "label": "The Manila Times：Eclipse Foundation launches vendor-neutral AI Registry to bring transp",
+            "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNV0VQVUNFUTB3VGUzWDNjVmY3bzB5ZXpnY1lmQUpzSlNzTVAzQUtUQlBjLW81QjVKLUpkTjhTUG9iOHpYSTN1OHoteEFLLVlxb2prVi1vZ1R6dHlNQUZLaXh0SHhLWDFIRWNCRzdXbldmRC13aS1qSlg0Tm43SjMxc3FLTVNsT205dlAxYXh3M0xfY3J1X3RKR1NxcW9HNENzM0dLN0poTlphMzE5dHV2dUVhRzBScmpJeVZNVHdJbzRSLXQ3R0ZzTVNZdlAzRkpoRUNPN2lLVjRuNy1BdDVyUXVJQjZWYXNIWndMTWZkeUVWMVlvZHdxRjI1eERaUGpDX3VCNFozY2RXb250blRzN1h3dELSAZoCQVVfeXFMTUNReERlYjFyTmtIenpSVTFwZS1MVmxmRjZhVVphMzF4ZEJGb1RGVk1NbW54MHFxcC1XNm5IVm9ZVE5XS291VFVpRlVsa0k3RTVBRDE4dmxvcDJ2YnkwWEtSM3B4Y1lRWkZsNi0zOWFUdWE5RDM2bEZmYkVOaUpKNFA0dS1RWHRCS0NzUDhMNzJQMVFzWm4zOVF5cWhCTk5xdDdSN21iVUdzSkxvMnJJcTZKa0lQbEVuSTAzejVzYWJnV2piZGFZRGpDRWEtVG9CM1VjcWpsNms4Q3h3SkQ5T2RsMFRCeENyam9tUlk5MWJ4ZTRRWWRzS19QLWFkZU40VmdlbXpiczR1WlhNYXlKWTQ1N2tpUW44Vnh3?oc=5"
+          },
+          {
+            "label": "Fello AI：Best Open Source AI Models in 2026, Ranked and Compared - Fello AI",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5"
+          }
+        ],
+        "source": "Wisevoter",
+        "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjVvN2JpSzMzZ3JkcjlWMzZBQ1djbG10TXVSQ2tTMW5KbUZ1dnQ0QW9XeUhnNFVBLWU0RDVXMTR1S0YyNGxFTW1VanVjdDBGOElBLWdqd3ptU2Noamk1dk1ERVJ1Wlo1WXpmWWpHRkRmSmtheE5FVFFCMFN6Q0ZtQlNJY2lkN3A2?oc=5"
+      },
+      {
+        "slug": "open-source-20261208-auto-2-825468",
+        "title": "Eclipse Foundation",
+        "category": "开源项目",
+        "date": "2026-12-08",
+        "summary": "Eclipse Foundation launches vendor-neutral AI Regi",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Eclipse Foundation 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Eclipse Foundation launches vendor-neutral AI Regi",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Eclipse Foundation launches vendor-neutral AI Regi",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "The Manila Times：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNV0VQVUNFUTB3VGUzWDNjVmY3bzB5ZXpnY1lmQUpzSlNzTVAzQUtUQlBjLW81QjVKLUpkTjhTUG9iOHpYSTN1OHoteEFLLVlxb2prVi1vZ1R6dHlNQUZLaXh0SHhLWDFIRWNCRzdXbldmRC13aS1qSlg0Tm43SjMxc3FLTVNsT205dlAxYXh3M0xfY3J1X3RKR1NxcW9HNENzM0dLN0poTlphMzE5dHV2dUVhRzBScmpJeVZNVHdJbzRSLXQ3R0ZzTVNZdlAzRkpoRUNPN2lLVjRuNy1BdDVyUXVJQjZWYXNIWndMTWZkeUVWMVlvZHdxRjI1eERaUGpDX3VCNFozY2RXb250blRzN1h3dELSAZoCQVVfeXFMTUNReERlYjFyTmtIenpSVTFwZS1MVmxmRjZhVVphMzF4ZEJGb1RGVk1NbW54MHFxcC1XNm5IVm9ZVE5XS291VFVpRlVsa0k3RTVBRDE4dmxvcDJ2YnkwWEtSM3B4Y1lRWkZsNi0zOWFUdWE5RDM2bEZmYkVOaUpKNFA0dS1RWHRCS0NzUDhMNzJQMVFzWm4zOVF5cWhCTk5xdDdSN21iVUdzSkxvMnJJcTZKa0lQbEVuSTAzejVzYWJnV2piZGFZRGpDRWEtVG9CM1VjcWpsNms4Q3h3SkQ5T2RsMFRCeENyam9tUlk5MWJ4ZTRRWWRzS19QLWFkZU40VmdlbXpiczR1WlhNYXlKWTQ1N2tpUW44Vnh3?oc=5"
+          },
+          {
+            "label": "Wisevoter：Eclipse Foundation Launches AI Registry Beta - Wisevoter",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjVvN2JpSzMzZ3JkcjlWMzZBQ1djbG10TXVSQ2tTMW5KbUZ1dnQ0QW9XeUhnNFVBLWU0RDVXMTR1S0YyNGxFTW1VanVjdDBGOElBLWdqd3ptU2Noamk1dk1ERVJ1Wlo1WXpmWWpHRkRmSmtheE5FVFFCMFN6Q0ZtQlNJY2lkN3A2?oc=5"
+          },
+          {
+            "label": "Fello AI：Best Open Source AI Models in 2026, Ranked and Compared - Fello AI",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5"
+          }
+        ],
+        "source": "The Manila Times",
+        "source_url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNV0VQVUNFUTB3VGUzWDNjVmY3bzB5ZXpnY1lmQUpzSlNzTVAzQUtUQlBjLW81QjVKLUpkTjhTUG9iOHpYSTN1OHoteEFLLVlxb2prVi1vZ1R6dHlNQUZLaXh0SHhLWDFIRWNCRzdXbldmRC13aS1qSlg0Tm43SjMxc3FLTVNsT205dlAxYXh3M0xfY3J1X3RKR1NxcW9HNENzM0dLN0poTlphMzE5dHV2dUVhRzBScmpJeVZNVHdJbzRSLXQ3R0ZzTVNZdlAzRkpoRUNPN2lLVjRuNy1BdDVyUXVJQjZWYXNIWndMTWZkeUVWMVlvZHdxRjI1eERaUGpDX3VCNFozY2RXb250blRzN1h3dELSAZoCQVVfeXFMTUNReERlYjFyTmtIenpSVTFwZS1MVmxmRjZhVVphMzF4ZEJGb1RGVk1NbW54MHFxcC1XNm5IVm9ZVE5XS291VFVpRlVsa0k3RTVBRDE4dmxvcDJ2YnkwWEtSM3B4Y1lRWkZsNi0zOWFUdWE5RDM2bEZmYkVOaUpKNFA0dS1RWHRCS0NzUDhMNzJQMVFzWm4zOVF5cWhCTk5xdDdSN21iVUdzSkxvMnJJcTZKa0lQbEVuSTAzejVzYWJnV2piZGFZRGpDRWEtVG9CM1VjcWpsNms4Q3h3SkQ5T2RsMFRCeENyam9tUlk5MWJ4ZTRRWWRzS19QLWFkZU40VmdlbXpiczR1WlhNYXlKWTQ1N2tpUW44Vnh3?oc=5"
+      },
       {
         "slug": "open-source-20261207-auto-1-4af52e",
         "title": "Rethinking Patch M",
