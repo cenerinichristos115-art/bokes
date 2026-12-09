@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261209-auto-1-3d9255",
+        "title": "Anthropic restrict",
+        "category": "AI新闻",
+        "date": "2026-12-09",
+        "summary": "Anthropic restricts Claude from building new ways",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Anthropic restrict 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Anthropic restricts Claude from building new ways",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Anthropic restricts Claude from building new ways",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "The Washington Post：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdklnNUhnMzVDZTYzSnZlNnQ0QWE0cW5sSGRweUFKRFJGRHFrX29XQllMS0lOckdsdnFiYzViUnlYTjFnMnZaQkVETDJIVkU4bGxCZnVvbGVWS2JQNFFRbzJwakpUZTVhSTRKWWNpVVRDWXBZdlY3UXhUSWMyNzVyS08xbnJocy0wYm40a05rUjNxVnpRZFluTXpzN2w3Y2VOeF9xRzFzam9MZ1k3eVg0RnNWSVRULWJiUGdN?oc=5"
+          },
+          {
+            "label": "Brave New Coin：AI Cryptography Breakthrough: Anthropic Restricts Claude as Chrome and",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVkF2UEJfOXlNQmxxVXJQZXIxYXhvYWJPaWU4QjZWX3BiQ0trWGR4cEZKTTE4Zm41WGRoTnRGaEdERmJlTk8tV252RHotMlg1S1hjTkhSNG9nVnpVUHEwMldHTGZydnVZNlg4UGc5dlFtdXJTUzAtZE9ZeEJCQVQ0OGppaEhEVUZxTWhHSEpjMUNhUUZ4azk4V21Kc3dpSjRKbERLb3lhQXNuM2dodVo3MkFuaEp3Qmt0VVdxdWZGaEdtU042VklidGQ1NVRVUng3?oc=5"
+          },
+          {
+            "label": "ThePaper.cn：玉渊谭天丨人工智能时代的中国经济如何走？ - ThePaper.cn",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80Uk9IaGNjcFQ4ZEdoemFWYmJKNGlUUTNxdU1jaGluV2gyMDNvMUxTOEl2NXlvUDktb25XdmtzdmFkRi1MVkttVy16UnhlbjUwOGNxczhSOUNtNUl3c0E0Zw?oc=5"
+          }
+        ],
+        "source": "The Washington Post",
+        "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdklnNUhnMzVDZTYzSnZlNnQ0QWE0cW5sSGRweUFKRFJGRHFrX29XQllMS0lOckdsdnFiYzViUnlYTjFnMnZaQkVETDJIVkU4bGxCZnVvbGVWS2JQNFFRbzJwakpUZTVhSTRKWWNpVVRDWXBZdlY3UXhUSWMyNzVyS08xbnJocy0wYm40a05rUjNxVnpRZFluTXpzN2w3Y2VOeF9xRzFzam9MZ1k3eVg0RnNWSVRULWJiUGdN?oc=5"
+      },
+      {
+        "slug": "ai-news-20261209-auto-2-51addc",
+        "title": "AI Cryptography Br",
+        "category": "AI新闻",
+        "date": "2026-12-09",
+        "summary": "AI Cryptography Breakthrough: Anthropic Restricts",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "AI Cryptography Br 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "AI Cryptography Breakthrough: Anthropic Restricts",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "AI Cryptography Breakthrough: Anthropic Restricts",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Brave New Coin：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVkF2UEJfOXlNQmxxVXJQZXIxYXhvYWJPaWU4QjZWX3BiQ0trWGR4cEZKTTE4Zm41WGRoTnRGaEdERmJlTk8tV252RHotMlg1S1hjTkhSNG9nVnpVUHEwMldHTGZydnVZNlg4UGc5dlFtdXJTUzAtZE9ZeEJCQVQ0OGppaEhEVUZxTWhHSEpjMUNhUUZ4azk4V21Kc3dpSjRKbERLb3lhQXNuM2dodVo3MkFuaEp3Qmt0VVdxdWZGaEdtU042VklidGQ1NVRVUng3?oc=5"
+          },
+          {
+            "label": "The Washington Post：Anthropic restricts Claude from building new ways to break encrypted c",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdklnNUhnMzVDZTYzSnZlNnQ0QWE0cW5sSGRweUFKRFJGRHFrX29XQllMS0lOckdsdnFiYzViUnlYTjFnMnZaQkVETDJIVkU4bGxCZnVvbGVWS2JQNFFRbzJwakpUZTVhSTRKWWNpVVRDWXBZdlY3UXhUSWMyNzVyS08xbnJocy0wYm40a05rUjNxVnpRZFluTXpzN2w3Y2VOeF9xRzFzam9MZ1k3eVg0RnNWSVRULWJiUGdN?oc=5"
+          },
+          {
+            "label": "ThePaper.cn：玉渊谭天丨人工智能时代的中国经济如何走？ - ThePaper.cn",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80Uk9IaGNjcFQ4ZEdoemFWYmJKNGlUUTNxdU1jaGluV2gyMDNvMUxTOEl2NXlvUDktb25XdmtzdmFkRi1MVkttVy16UnhlbjUwOGNxczhSOUNtNUl3c0E0Zw?oc=5"
+          }
+        ],
+        "source": "Brave New Coin",
+        "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVkF2UEJfOXlNQmxxVXJQZXIxYXhvYWJPaWU4QjZWX3BiQ0trWGR4cEZKTTE4Zm41WGRoTnRGaEdERmJlTk8tV252RHotMlg1S1hjTkhSNG9nVnpVUHEwMldHTGZydnVZNlg4UGc5dlFtdXJTUzAtZE9ZeEJCQVQ0OGppaEhEVUZxTWhHSEpjMUNhUUZ4azk4V21Kc3dpSjRKbERLb3lhQXNuM2dodVo3MkFuaEp3Qmt0VVdxdWZGaEdtU042VklidGQ1NVRVUng3?oc=5"
+      },
+      {
         "slug": "ai-news-20261208-auto-1-229ada",
         "title": "OpenAI, Microsoft,",
         "category": "AI新闻",
@@ -28819,6 +28935,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261209-auto-1-fa61ad",
+        "title": "Inkling-2-Mini-3D-",
+        "category": "AI使用教程",
+        "date": "2026-12-09",
+        "summary": "Inkling-2-Mini-3D-Coder Turns Text Prompts Into In",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Inkling-2-Mini-3D- 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Inkling-2-Mini-3D-Coder Turns Text Prompts Into In",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Inkling-2-Mini-3D-Coder Turns Text Prompts Into In",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "HackerNoon：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZGI4RHVnSFc2R3ZZYzhadFFZRXFfMkdhWkVKbXI1bU1KT3VLWXhUdGtmM3JOdmRkMGNJZHZDeGxGanF2UWt4bHp0eDNYbXl4WVdfUFE4MkNhMlA5VTlRUGJZVmdScnVDVy10a3UtUjBTVzJ2UkZSUGQwNkRMY2JNckxoaEhybGRHVW9QVjh1OGNzdFpRdW1v?oc=5"
+          },
+          {
+            "label": "长江网：跟着抽卡师学“抽卡” 你刷到的AI漫剧是这样被“造”出来的 - 长江网",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15ZTFYdGZoYnhmRldiOFRQdXhkd3FIUHctekRZREFQcGVHYTdfZHpyalRSSTlzWmhvRmxtRVZaYlJmVzktYWdfT1lpT1BnN2pSclR0aDlzNE9yLXJiRGdZdGZLVQ?oc=5"
+          },
+          {
+            "label": "Howl.Link：AI Build Commons Bengaluru 2026: Hardening LLM Evaluation, Production ",
+            "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5SYl9WalZTdk5mSWM1dTRLdFdEZFo5UG5SNTAzd21hQVZobVVhU3UtellNYktFbm9IdUJj?oc=5"
+          }
+        ],
+        "source": "HackerNoon",
+        "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZGI4RHVnSFc2R3ZZYzhadFFZRXFfMkdhWkVKbXI1bU1KT3VLWXhUdGtmM3JOdmRkMGNJZHZDeGxGanF2UWt4bHp0eDNYbXl4WVdfUFE4MkNhMlA5VTlRUGJZVmdScnVDVy10a3UtUjBTVzJ2UkZSUGQwNkRMY2JNckxoaEhybGRHVW9QVjh1OGNzdFpRdW1v?oc=5"
+      },
+      {
         "slug": "ai-guide-20261208-auto-1-ffa873",
         "title": "700 万行引擎用 AI 几周重写",
         "category": "AI使用教程",
@@ -42651,6 +42825,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261209-auto-1-b6aba7",
+        "title": "Microsoft's Brad S",
+        "category": "开源项目",
+        "date": "2026-12-09",
+        "summary": "Microsoft's Brad Smith Asks Congress for AI Safety",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Microsoft's Brad S 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Microsoft's Brad Smith Asks Congress for AI Safety",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Microsoft's Brad Smith Asks Congress for AI Safety",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Tech Times：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWG5vUk8zMGF3dUR1bkdON3JGcDFySVRqcE5LdHNLeGlTTko3MVU3UFVRdk1yd1FCLTZJTFpwVkQ4NEhYSjVFOWNkcW5Lb3pqRGtHbTVRazVsS1NSTVkyM3k1aWxPX2ZJNzJzcHJEZFV5MGRqVmNEbnlJRmFOcDBYcnlOVzBGbHBobWoyX2c0VWZhSDB5ZldaRWRhYVhXOHFTWTBWaUZyMEl0VFFMT0ZjdHktXy1JelBSQUpaNFVuQm8tbnNnY1RvY04tM2hKUkk4NkJ1R0xsY3pCNUphdW1BWWQzNA?oc=5"
+          },
+          {
+            "label": "Wisevoter：ACE Robotics Releases Open-Source Kairos 3.2 Robot Model That Tops Fiv",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU051MmlaTGNWRTVodjlWTG0wYlpoQWFCeldVUGh0VTA2ZExTVkhMd3g1T0dOdWdTNS1QOWZPS2licnQ1QmotbDNtNlZiN2RlZTZkSEczWWxBVWZqRjZaWVNmRmI2bExCelJzYVh2U3dkUm1ZaHNhZVZPcldIbHVKNGV0YnBrSlU?oc=5"
+          },
+          {
+            "label": "Midifan：KORG logue SDK 社区生态升温，AI 与开发者工具帮助平台快速扩展 - Midifan",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sNXlkY2R6WkRSTVB1bndZRTBzY1ZJZWxVNW1kaDRiZWwzek1vYTlzNWRaUm1QdjkzeHhBRjF3bklubWlkblhxMXFCZ0NhazJwWGNnZkw1bTJFRzYxZ0lvMzlaNkxqZw?oc=5"
+          }
+        ],
+        "source": "Tech Times",
+        "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWG5vUk8zMGF3dUR1bkdON3JGcDFySVRqcE5LdHNLeGlTTko3MVU3UFVRdk1yd1FCLTZJTFpwVkQ4NEhYSjVFOWNkcW5Lb3pqRGtHbTVRazVsS1NSTVkyM3k1aWxPX2ZJNzJzcHJEZFV5MGRqVmNEbnlJRmFOcDBYcnlOVzBGbHBobWoyX2c0VWZhSDB5ZldaRWRhYVhXOHFTWTBWaUZyMEl0VFFMT0ZjdHktXy1JelBSQUpaNFVuQm8tbnNnY1RvY04tM2hKUkk4NkJ1R0xsY3pCNUphdW1BWWQzNA?oc=5"
+      },
+      {
+        "slug": "open-source-20261209-auto-2-dd0e12",
+        "title": "ACE Robotics Relea",
+        "category": "开源项目",
+        "date": "2026-12-09",
+        "summary": "ACE Robotics Releases Open-Source Kairos 3.2 Robot",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "ACE Robotics Relea 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "ACE Robotics Releases Open-Source Kairos 3.2 Robot",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "ACE Robotics Releases Open-Source Kairos 3.2 Robot",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Wisevoter：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU051MmlaTGNWRTVodjlWTG0wYlpoQWFCeldVUGh0VTA2ZExTVkhMd3g1T0dOdWdTNS1QOWZPS2licnQ1QmotbDNtNlZiN2RlZTZkSEczWWxBVWZqRjZaWVNmRmI2bExCelJzYVh2U3dkUm1ZaHNhZVZPcldIbHVKNGV0YnBrSlU?oc=5"
+          },
+          {
+            "label": "Tech Times：Microsoft's Brad Smith Asks Congress for AI Safety Law Making Cloud Pr",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWG5vUk8zMGF3dUR1bkdON3JGcDFySVRqcE5LdHNLeGlTTko3MVU3UFVRdk1yd1FCLTZJTFpwVkQ4NEhYSjVFOWNkcW5Lb3pqRGtHbTVRazVsS1NSTVkyM3k1aWxPX2ZJNzJzcHJEZFV5MGRqVmNEbnlJRmFOcDBYcnlOVzBGbHBobWoyX2c0VWZhSDB5ZldaRWRhYVhXOHFTWTBWaUZyMEl0VFFMT0ZjdHktXy1JelBSQUpaNFVuQm8tbnNnY1RvY04tM2hKUkk4NkJ1R0xsY3pCNUphdW1BWWQzNA?oc=5"
+          },
+          {
+            "label": "Midifan：KORG logue SDK 社区生态升温，AI 与开发者工具帮助平台快速扩展 - Midifan",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sNXlkY2R6WkRSTVB1bndZRTBzY1ZJZWxVNW1kaDRiZWwzek1vYTlzNWRaUm1QdjkzeHhBRjF3bklubWlkblhxMXFCZ0NhazJwWGNnZkw1bTJFRzYxZ0lvMzlaNkxqZw?oc=5"
+          }
+        ],
+        "source": "Wisevoter",
+        "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU051MmlaTGNWRTVodjlWTG0wYlpoQWFCeldVUGh0VTA2ZExTVkhMd3g1T0dOdWdTNS1QOWZPS2licnQ1QmotbDNtNlZiN2RlZTZkSEczWWxBVWZqRjZaWVNmRmI2bExCelJzYVh2U3dkUm1ZaHNhZVZPcldIbHVKNGV0YnBrSlU?oc=5"
+      },
       {
         "slug": "open-source-20261208-auto-1-89b113",
         "title": "Eclipse Foundation",
