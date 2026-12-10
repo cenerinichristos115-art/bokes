@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261210-auto-1-1ad8b8",
+        "title": "US Labor Departmen",
+        "category": "AI新闻",
+        "date": "2026-12-10",
+        "summary": "US Labor Department says it’s investigating AI-ass",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "US Labor Departmen 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "US Labor Department says it’s investigating AI-ass",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "US Labor Department says it’s investigating AI-ass",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Orlando Sentinel：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSktlYndxcXpPR2hjQnBfQkYxYXhDeGFuWHRlU2E3NlplZHdPaHRJMmcyb0VULXVSUlJnQ2hKN0s1Y2ptX3ZkUDFRU2NDUmRFRVBiNGRaQ2J3VFgxQThDT0R3NlVtVlo4U3ltNnhwalQ4MUhkYy1ib3dSMjRuZHByd0s5RWs5c24xTlBfNVRTdm1mMjM5SkE?oc=5"
+          },
+          {
+            "label": "LA School Report：As Google Ties Search to AI, Districts Search for Ways to Escape - LA ",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTGh3OEJiai1HTlpPcmJjbWVPM3FpVWFUM2Y4R1puRm1jU2lGeHVBRXhzM1REYlFERE9BME1UV3VmMmtGaHpyckhoYUlUY3k0ZklvSlRyczF0TEVLZnBSZ3lESUlyWThfcnJybVMyUkRuVVVYZks4bmxqeWN6NFZXVVZBWGIzdHRUU3IyMU1yMjItUG5jaGk5c21aTQ?oc=5"
+          },
+          {
+            "label": "Lawfare：Export Controls Already Give the Government AI Shutdown Powers - Lawfa",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRF9VV0FnTmJENDJ4cUhCcmtjaFZwcFZud1Nvdl9xTnEyYU1veUpyejhYeTBJUXEtY2p6NUh4ckNBcUpKZ2tSN2w4U1ZrQ0p2M3QwZE5Ick5VbW5tdVBlb2hRXzJNdHlmMVJ4N3RlX0owVG1EY3E1MzFIWVRaVGxzVGM0Ni1oaUtUT01fcmpvT1hGQVNpTXNfU0xXUGdmUHNq?oc=5"
+          }
+        ],
+        "source": "Orlando Sentinel",
+        "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSktlYndxcXpPR2hjQnBfQkYxYXhDeGFuWHRlU2E3NlplZHdPaHRJMmcyb0VULXVSUlJnQ2hKN0s1Y2ptX3ZkUDFRU2NDUmRFRVBiNGRaQ2J3VFgxQThDT0R3NlVtVlo4U3ltNnhwalQ4MUhkYy1ib3dSMjRuZHByd0s5RWs5c24xTlBfNVRTdm1mMjM5SkE?oc=5"
+      },
+      {
+        "slug": "ai-news-20261210-auto-2-59e53d",
+        "title": "As Google Ties Sea",
+        "category": "AI新闻",
+        "date": "2026-12-10",
+        "summary": "As Google Ties Search to AI, Districts Search for",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "As Google Ties Sea 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "As Google Ties Search to AI, Districts Search for",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "As Google Ties Search to AI, Districts Search for",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "LA School Report：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTGh3OEJiai1HTlpPcmJjbWVPM3FpVWFUM2Y4R1puRm1jU2lGeHVBRXhzM1REYlFERE9BME1UV3VmMmtGaHpyckhoYUlUY3k0ZklvSlRyczF0TEVLZnBSZ3lESUlyWThfcnJybVMyUkRuVVVYZks4bmxqeWN6NFZXVVZBWGIzdHRUU3IyMU1yMjItUG5jaGk5c21aTQ?oc=5"
+          },
+          {
+            "label": "Orlando Sentinel：US Labor Department says it’s investigating AI-assisted attacks that h",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSktlYndxcXpPR2hjQnBfQkYxYXhDeGFuWHRlU2E3NlplZHdPaHRJMmcyb0VULXVSUlJnQ2hKN0s1Y2ptX3ZkUDFRU2NDUmRFRVBiNGRaQ2J3VFgxQThDT0R3NlVtVlo4U3ltNnhwalQ4MUhkYy1ib3dSMjRuZHByd0s5RWs5c24xTlBfNVRTdm1mMjM5SkE?oc=5"
+          },
+          {
+            "label": "Lawfare：Export Controls Already Give the Government AI Shutdown Powers - Lawfa",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRF9VV0FnTmJENDJ4cUhCcmtjaFZwcFZud1Nvdl9xTnEyYU1veUpyejhYeTBJUXEtY2p6NUh4ckNBcUpKZ2tSN2w4U1ZrQ0p2M3QwZE5Ick5VbW5tdVBlb2hRXzJNdHlmMVJ4N3RlX0owVG1EY3E1MzFIWVRaVGxzVGM0Ni1oaUtUT01fcmpvT1hGQVNpTXNfU0xXUGdmUHNq?oc=5"
+          }
+        ],
+        "source": "LA School Report",
+        "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTGh3OEJiai1HTlpPcmJjbWVPM3FpVWFUM2Y4R1puRm1jU2lGeHVBRXhzM1REYlFERE9BME1UV3VmMmtGaHpyckhoYUlUY3k0ZklvSlRyczF0TEVLZnBSZ3lESUlyWThfcnJybVMyUkRuVVVYZks4bmxqeWN6NFZXVVZBWGIzdHRUU3IyMU1yMjItUG5jaGk5c21aTQ?oc=5"
+      },
+      {
         "slug": "ai-news-20261209-auto-1-3d9255",
         "title": "Anthropic restrict",
         "category": "AI新闻",
@@ -28935,6 +29051,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261210-auto-1-717fce",
+        "title": "AI Is Changing Dat",
+        "category": "AI使用教程",
+        "date": "2026-12-10",
+        "summary": "AI Is Changing Data Analyst Jobs. Here's How Profe",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "AI Is Changing Dat 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "AI Is Changing Data Analyst Jobs. Here's How Profe",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "AI Is Changing Data Analyst Jobs. Here's How Profe",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Firstpost：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVHNYTHh3YzI3RVZONmVwYmhGaXRLN0dRMFNOOXZNUXlOXzhTZk1OSVlPanhFM2lMRU9qNlhnTGE1R0dXZlBNUHp4RDZZN2c4TnFad2dqZUEwZ3BkUks4N3U2alRySW1Kc09aQm9zWTRiZWhKaE4tS0tadmFZSXpCb0tVQVgwU0lPc2xRWE9GM1FyMFdEZFN4bEE3T2dTLVZCeGZOYi1QakFzeVBQLW9hMVNrRDNSTVRUczhVV3RqSDF1NE9VeDF0NmEzUW9RV2hZT3FJTldRV1rSAd4BQVVfeXFMTmFRbG1JaERtazluWFJGeFdnRjFZNzR6V1B3ZXlxcXhKclVrdWJzandyZEdPdUQwWUUzWDhWdGNZTmc2R1B5cUpwckd1QkR1Q0RnbjN6NHVlYTlNb3lvNzFVbzRDV0VYeFlnNWpGaGNoQ3JpbFZ1cUtva2ZuUmRSV1gxMmpyaWZSdEMyU1JnS3NNdnhWZno4dzVibmxfbTdpaGUyWlFyVExwZm9kTUhTMG5weFpKZElHaFZmemszcGFtWkxOeWhGQnB6UncwWVlmWUg0a3h2X3JxSVctTG1B?oc=5"
+          },
+          {
+            "label": "信息早报：足球网上直播_蜘蛛体育直播(刚刚更新)_蜘蛛直播吧 - 信息早报",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uZFdhZzBuel9nUTBJcFZLQUVueG5ZemZ4RmxLZUJ2QTB4bVRDVXJxaUVDRUQxVEdXSnhrRk5hSDAxMzQzRHhhYUJuVkYtUUNwWDQydzBzT1d3RTlEVDJ6SEh1NHRQZw?oc=5"
+          },
+          {
+            "label": "信息早报：中央cctv5十_中央cctv5十免费在线高清直播_中央cctv5十在线观看无插件_24直播网 - 信息早报",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaSHNEaHUxRkNyYWs0d0xmQmcweE9jRkhtS0tHRnZleEFMZXZ6aUl4QzdVR0JvaVFSeFJUbG1nUUhBZWk2dFFKMDEtSEw2dDR5ano1VjdZT0JMX2hKNDN3VFNZSnpIdw?oc=5"
+          }
+        ],
+        "source": "Firstpost",
+        "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVHNYTHh3YzI3RVZONmVwYmhGaXRLN0dRMFNOOXZNUXlOXzhTZk1OSVlPanhFM2lMRU9qNlhnTGE1R0dXZlBNUHp4RDZZN2c4TnFad2dqZUEwZ3BkUks4N3U2alRySW1Kc09aQm9zWTRiZWhKaE4tS0tadmFZSXpCb0tVQVgwU0lPc2xRWE9GM1FyMFdEZFN4bEE3T2dTLVZCeGZOYi1QakFzeVBQLW9hMVNrRDNSTVRUczhVV3RqSDF1NE9VeDF0NmEzUW9RV2hZT3FJTldRV1rSAd4BQVVfeXFMTmFRbG1JaERtazluWFJGeFdnRjFZNzR6V1B3ZXlxcXhKclVrdWJzandyZEdPdUQwWUUzWDhWdGNZTmc2R1B5cUpwckd1QkR1Q0RnbjN6NHVlYTlNb3lvNzFVbzRDV0VYeFlnNWpGaGNoQ3JpbFZ1cUtva2ZuUmRSV1gxMmpyaWZSdEMyU1JnS3NNdnhWZno4dzVibmxfbTdpaGUyWlFyVExwZm9kTUhTMG5weFpKZElHaFZmemszcGFtWkxOeWhGQnB6UncwWVlmWUg0a3h2X3JxSVctTG1B?oc=5"
+      },
+      {
         "slug": "ai-guide-20261209-auto-1-fa61ad",
         "title": "Inkling-2-Mini-3D-",
         "category": "AI使用教程",
@@ -42825,6 +42999,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261210-auto-1-d82540",
+        "title": "IBM与红帽已修复逾1000个此前未",
+        "category": "开源项目",
+        "date": "2026-12-10",
+        "summary": "IBM与红帽已修复逾1000个此前未知的开源软件漏洞传统安全扫描工具无法识别- IBM cnBeta",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "IBM与红帽已修复逾1000个此前未 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "IBM与红帽已修复逾1000个此前未知的开源软件漏洞传统安全扫描工具无法识别- IBM cnBeta",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "IBM与红帽已修复逾1000个此前未知的开源软件漏洞传统安全扫描工具无法识别- IBM cnBeta",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "cnBeta.COM：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pdVc2cjNFeWlUM21IcmhvZGtQVzVOQXptc1VSSjJ0U2VEbHNVVUJDVmNGRlVhejVwbnpseHE4ZUJMaVBEMmtCRmlhSjJacl9abmV3bndua1RZVHJFZWNmbw?oc=5"
+          },
+          {
+            "label": "东方财富网：IBM：与红帽已修复逾1000个此前未知的开源软件漏洞 - 东方财富网",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VcDc2SjJVOExIMnpCSGVKTU5oRFZxcnBWbXhYMGI5WjlORTJkUTdvX0V4MDRaWG42QlZselJnQms5anhfWVhHMzVyNTZ1NmNVdVJyYW1tTnUyMU5wRmVkRG5jbw?oc=5"
+          },
+          {
+            "label": "Taiwan News：GensPI Release Vidu S3 for AI Characters That Take Direction in Real T",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvX05Nby1ucEhYM2hVZWE0NTlqYjRQS0FtR0lMUlgxQkxMMTdFTjRXNjgwcl9BZEFEcXJjb2JOWl9vLWk2RnBSS2NqT1pxQzF1akF2cnNuX0s?oc=5"
+          }
+        ],
+        "source": "cnBeta.COM",
+        "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pdVc2cjNFeWlUM21IcmhvZGtQVzVOQXptc1VSSjJ0U2VEbHNVVUJDVmNGRlVhejVwbnpseHE4ZUJMaVBEMmtCRmlhSjJacl9abmV3bndua1RZVHJFZWNmbw?oc=5"
+      },
+      {
+        "slug": "open-source-20261210-auto-2-9fd8b4",
+        "title": "IBM：与红帽已修复逾1000个此前",
+        "category": "开源项目",
+        "date": "2026-12-10",
+        "summary": "IBM：与红帽已修复逾1000个此前未知的开源软件漏洞 东方财富网",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "IBM：与红帽已修复逾1000个此前 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "IBM：与红帽已修复逾1000个此前未知的开源软件漏洞 东方财富网",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "IBM：与红帽已修复逾1000个此前未知的开源软件漏洞 东方财富网",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "东方财富网：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VcDc2SjJVOExIMnpCSGVKTU5oRFZxcnBWbXhYMGI5WjlORTJkUTdvX0V4MDRaWG42QlZselJnQms5anhfWVhHMzVyNTZ1NmNVdVJyYW1tTnUyMU5wRmVkRG5jbw?oc=5"
+          },
+          {
+            "label": "cnBeta.COM：IBM与红帽已修复逾1000个此前未知的开源软件漏洞传统安全扫描工具无法识别- IBM - cnBeta.COM",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pdVc2cjNFeWlUM21IcmhvZGtQVzVOQXptc1VSSjJ0U2VEbHNVVUJDVmNGRlVhejVwbnpseHE4ZUJMaVBEMmtCRmlhSjJacl9abmV3bndua1RZVHJFZWNmbw?oc=5"
+          },
+          {
+            "label": "Taiwan News：GensPI Release Vidu S3 for AI Characters That Take Direction in Real T",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvX05Nby1ucEhYM2hVZWE0NTlqYjRQS0FtR0lMUlgxQkxMMTdFTjRXNjgwcl9BZEFEcXJjb2JOWl9vLWk2RnBSS2NqT1pxQzF1akF2cnNuX0s?oc=5"
+          }
+        ],
+        "source": "东方财富网",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VcDc2SjJVOExIMnpCSGVKTU5oRFZxcnBWbXhYMGI5WjlORTJkUTdvX0V4MDRaWG42QlZselJnQms5anhfWVhHMzVyNTZ1NmNVdVJyYW1tTnUyMU5wRmVkRG5jbw?oc=5"
+      },
       {
         "slug": "open-source-20261209-auto-1-b6aba7",
         "title": "Microsoft's Brad S",
