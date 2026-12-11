@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261212-auto-1-b80a17",
+        "title": "2026粤港澳大湾区人工智能与机器人",
+        "category": "AI新闻",
+        "date": "2026-12-12",
+        "summary": "2026粤港澳大湾区人工智能与机器人产业大会开幕 新浪网",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "2026粤港澳大湾区人工智能与机器人 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "2026粤港澳大湾区人工智能与机器人产业大会开幕 新浪网",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "2026粤港澳大湾区人工智能与机器人产业大会开幕 新浪网",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "新浪网：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WakxTcEdSMEVHR1RsYzdRRUh5UUJOaDU1UW4xVFFQVERHdzYwLWtOeDZhbGQ3emNEaWF2LVhaV1FaVVVESllJNUdiZzc0QkxyS2Jjd05zb0ZPMmU3ZFdIbkM4cTMtMW9tS1BIdFQ1cGh6aHphOXE2T1NOakZSWlk?oc=5"
+          },
+          {
+            "label": "The Guardian：Power plants for Elon Musk’s giant datacenter in Tennessee produce plu",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFJKZ2tLbk9xVEpTcDFieFp3cHJQM1JYTUFOWmdhSEo5aXpySi1Zd0t6S0xVTGwwY21OSkxGMDdmTEFrOEoyRE5DVTBnSHA4TzdUZWFTUzVhOXFYTmJxNjFpQUEzbDVOczZ1eUZpVGNQMXhVVi1Da1RGNVl3NzNKaVpPbl8tMHFhUmhoWkx3RC1MMUt4TElVNjFpX1hjVzFPemxV?oc=5"
+          },
+          {
+            "label": "Common Dreams：Veteran Google Engineer Resigns, Warning Company ‘Broke Its Promise No",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fSS1ZUC1tNDNmemxnRG1OSGJUaUdYbDVzR2pKYXRvY0NjOGhpcHd5MXhTXzNveFdEemUyVkNYY1lmeHp1dmxhM2c3VTFicVB3RTZsZzBncVNJbnBXNUN4U2FRY05qS2RfbWhfRG1FTQ?oc=5"
+          }
+        ],
+        "source": "新浪网",
+        "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WakxTcEdSMEVHR1RsYzdRRUh5UUJOaDU1UW4xVFFQVERHdzYwLWtOeDZhbGQ3emNEaWF2LVhaV1FaVVVESllJNUdiZzc0QkxyS2Jjd05zb0ZPMmU3ZFdIbkM4cTMtMW9tS1BIdFQ1cGh6aHphOXE2T1NOakZSWlk?oc=5"
+      },
+      {
+        "slug": "ai-news-20261212-auto-2-44e0a8",
+        "title": "Power plants for E",
+        "category": "AI新闻",
+        "date": "2026-12-12",
+        "summary": "Power plants for Elon Musk’s giant datacenter in T",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Power plants for E 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Power plants for Elon Musk’s giant datacenter in T",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Power plants for Elon Musk’s giant datacenter in T",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "The Guardian：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFJKZ2tLbk9xVEpTcDFieFp3cHJQM1JYTUFOWmdhSEo5aXpySi1Zd0t6S0xVTGwwY21OSkxGMDdmTEFrOEoyRE5DVTBnSHA4TzdUZWFTUzVhOXFYTmJxNjFpQUEzbDVOczZ1eUZpVGNQMXhVVi1Da1RGNVl3NzNKaVpPbl8tMHFhUmhoWkx3RC1MMUt4TElVNjFpX1hjVzFPemxV?oc=5"
+          },
+          {
+            "label": "新浪网：2026粤港澳大湾区人工智能与机器人产业大会开幕 - 新浪网",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WakxTcEdSMEVHR1RsYzdRRUh5UUJOaDU1UW4xVFFQVERHdzYwLWtOeDZhbGQ3emNEaWF2LVhaV1FaVVVESllJNUdiZzc0QkxyS2Jjd05zb0ZPMmU3ZFdIbkM4cTMtMW9tS1BIdFQ1cGh6aHphOXE2T1NOakZSWlk?oc=5"
+          },
+          {
+            "label": "Common Dreams：Veteran Google Engineer Resigns, Warning Company ‘Broke Its Promise No",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fSS1ZUC1tNDNmemxnRG1OSGJUaUdYbDVzR2pKYXRvY0NjOGhpcHd5MXhTXzNveFdEemUyVkNYY1lmeHp1dmxhM2c3VTFicVB3RTZsZzBncVNJbnBXNUN4U2FRY05qS2RfbWhfRG1FTQ?oc=5"
+          }
+        ],
+        "source": "The Guardian",
+        "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFJKZ2tLbk9xVEpTcDFieFp3cHJQM1JYTUFOWmdhSEo5aXpySi1Zd0t6S0xVTGwwY21OSkxGMDdmTEFrOEoyRE5DVTBnSHA4TzdUZWFTUzVhOXFYTmJxNjFpQUEzbDVOczZ1eUZpVGNQMXhVVi1Da1RGNVl3NzNKaVpPbl8tMHFhUmhoWkx3RC1MMUt4TElVNjFpX1hjVzFPemxV?oc=5"
+      },
+      {
         "slug": "ai-news-20261210-auto-1-1ad8b8",
         "title": "US Labor Departmen",
         "category": "AI新闻",
@@ -29051,6 +29167,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261212-auto-1-b745a7",
+        "title": "观山湖区“小兰山数字经济人”劳务品牌",
+        "category": "AI使用教程",
+        "date": "2026-12-12",
+        "summary": "观山湖区“小兰山数字经济人”劳务品牌培训（第二期）开班 潮新闻客户端",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "观山湖区“小兰山数字经济人”劳务品牌 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "观山湖区“小兰山数字经济人”劳务品牌培训（第二期）开班 潮新闻客户端",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "观山湖区“小兰山数字经济人”劳务品牌培训（第二期）开班 潮新闻客户端",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "潮新闻客户端：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9seEQ0bmdXaUpIblZCNHZnYnBQeHE4OGpxb2xScTJRci1CVzFzMElrbElvTU9tYnBmakJYN0NTR1BvY1ZFcGJvQUVpR0l6dWxXeXZkN1djTHZJY0k5YU95U3J3YkZDeUFvejJXX3E5dE0yUjQ?oc=5"
+          },
+          {
+            "label": "紫牛新闻：“国内首例AI服务提供者涉黄案”二审判决书披露，法院详解罪名变化原因 - 紫牛新闻",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vdjNFbkw4eGc2OG8wRWdZUnNHWDFZTkN0WUtiRVU1SjJRTzcxWEF6dXNtVWlrbUZaS2hEcTlTX1FoRFE4YXlRdzdVT204NC02dk5GU20xM0hwNzByLWg2dG1KVllpa1JV?oc=5"
+          },
+          {
+            "label": "PCWorld：ChatGPT agents have email now. Watch out for these 5 gotchas - PCWorld",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQk43cmVaazZaYng1YVhqczNNRkhuQ0EtZ2UtVmc0bDcwVC03OF85QldFckNPM0JPdExmdmJ4eEVPempzZWxCZEZCVnJoaXZGU3dqM0plY1g2Yy1PUHFVZXBWaEo1Zkl5N3BaZzE2WXdWNDQtWmQ4b2x1OW9qai1PMXc4ZXhjc0V4WURLTjRpb3N3dlVWUHlVbnNOVVN0YU5HN29EVjBkdw?oc=5"
+          }
+        ],
+        "source": "潮新闻客户端",
+        "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9seEQ0bmdXaUpIblZCNHZnYnBQeHE4OGpxb2xScTJRci1CVzFzMElrbElvTU9tYnBmakJYN0NTR1BvY1ZFcGJvQUVpR0l6dWxXeXZkN1djTHZJY0k5YU95U3J3YkZDeUFvejJXX3E5dE0yUjQ?oc=5"
+      },
+      {
         "slug": "ai-guide-20261210-auto-1-717fce",
         "title": "AI Is Changing Dat",
         "category": "AI使用教程",
@@ -42999,6 +43173,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261212-auto-1-137b14",
+        "title": "随着 AI 支出激增，服务器行业收入",
+        "category": "开源项目",
+        "date": "2026-12-12",
+        "summary": "随着 AI 支出激增，服务器行业收入增长 97.3% news.lavx.hu",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "随着 AI 支出激增，服务器行业收入 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "随着 AI 支出激增，服务器行业收入增长 97.3% news.lavx.hu",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "随着 AI 支出激增，服务器行业收入增长 97.3% news.lavx.hu",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "news.lavx.hu：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSm9aNHhWSWxrc1VITXJHRllJbXl3RFY0bE9yTXNGekQ5WExzOWE0dFlMV3ZmNTBScUU1Q2lYdDNINHh4WU8yc0t6bVh2aXdQY2VVb2N2VWgtcHM2SU9XVm14RG9nQnJMaDRBTXRPblcxa0FKRmRMWnNUd202eUVLcTFYZE9TV2JCbEF4RDJNREc3Q3hUUDJZTkMtNk5yTHhaeUViaE9STQ?oc=5"
+          },
+          {
+            "label": "news.lavx.hu：sfumato-ai/tela: A native engine for media generation - news.lavx.hu",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX2tIS3N2Ykp0V1ZSaDRrbS0wYVZMVjFndW5EZ0syVlVRQU1iTm9CdG1qZnRidFo3Rjk0T1R0MDVWeUpCRlN3Q3Z0c3VwWEN2dUtNN25PV1pVS3l2Wk0yNC1raGlMTWUyeUdqT0RnODJZNlRaRms5YXdUZXZsbENYOFNUMmp0YnZ0dkphdS1QMlZkc3FyUTBn?oc=5"
+          },
+          {
+            "label": "MLQ.ai：Cloudflare Open-Sources Infire, Its Rust LLM Inference Engine With RDM",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbTZiZDdqX3MwenVjM0JoeG1veU5JSmg2QUZjanBwTGVwY2RaWTh2TkJUXy1vZ0p6eGNtWHo4OFNJb0lGb0Uybm1tV2lCLVpCLXU2MVM3T2hiOHpnUmpJdnh5YUdSOE1BMlpyNERvQ1dNcVcyS3ozNlZrSjY2YVNfNWN6MDVNTTBaSDQyN3RUbjhJQWIwY0hoc0hQcDhlQVNCZU1HOVRMWng1YkZrLUQzQUpkTnJpSmF0Z05n?oc=5"
+          }
+        ],
+        "source": "news.lavx.hu",
+        "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSm9aNHhWSWxrc1VITXJHRllJbXl3RFY0bE9yTXNGekQ5WExzOWE0dFlMV3ZmNTBScUU1Q2lYdDNINHh4WU8yc0t6bVh2aXdQY2VVb2N2VWgtcHM2SU9XVm14RG9nQnJMaDRBTXRPblcxa0FKRmRMWnNUd202eUVLcTFYZE9TV2JCbEF4RDJNREc3Q3hUUDJZTkMtNk5yTHhaeUViaE9STQ?oc=5"
+      },
+      {
+        "slug": "open-source-20261212-auto-2-a52170",
+        "title": "sfumato-ai/tela: A",
+        "category": "开源项目",
+        "date": "2026-12-12",
+        "summary": "sfumato-ai/tela: A native engine for media generat",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "sfumato-ai/tela: A 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "sfumato-ai/tela: A native engine for media generat",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "sfumato-ai/tela: A native engine for media generat",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "news.lavx.hu：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX2tIS3N2Ykp0V1ZSaDRrbS0wYVZMVjFndW5EZ0syVlVRQU1iTm9CdG1qZnRidFo3Rjk0T1R0MDVWeUpCRlN3Q3Z0c3VwWEN2dUtNN25PV1pVS3l2Wk0yNC1raGlMTWUyeUdqT0RnODJZNlRaRms5YXdUZXZsbENYOFNUMmp0YnZ0dkphdS1QMlZkc3FyUTBn?oc=5"
+          },
+          {
+            "label": "news.lavx.hu：随着 AI 支出激增，服务器行业收入增长 97.3% - news.lavx.hu",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSm9aNHhWSWxrc1VITXJHRllJbXl3RFY0bE9yTXNGekQ5WExzOWE0dFlMV3ZmNTBScUU1Q2lYdDNINHh4WU8yc0t6bVh2aXdQY2VVb2N2VWgtcHM2SU9XVm14RG9nQnJMaDRBTXRPblcxa0FKRmRMWnNUd202eUVLcTFYZE9TV2JCbEF4RDJNREc3Q3hUUDJZTkMtNk5yTHhaeUViaE9STQ?oc=5"
+          },
+          {
+            "label": "MLQ.ai：Cloudflare Open-Sources Infire, Its Rust LLM Inference Engine With RDM",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbTZiZDdqX3MwenVjM0JoeG1veU5JSmg2QUZjanBwTGVwY2RaWTh2TkJUXy1vZ0p6eGNtWHo4OFNJb0lGb0Uybm1tV2lCLVpCLXU2MVM3T2hiOHpnUmpJdnh5YUdSOE1BMlpyNERvQ1dNcVcyS3ozNlZrSjY2YVNfNWN6MDVNTTBaSDQyN3RUbjhJQWIwY0hoc0hQcDhlQVNCZU1HOVRMWng1YkZrLUQzQUpkTnJpSmF0Z05n?oc=5"
+          }
+        ],
+        "source": "news.lavx.hu",
+        "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX2tIS3N2Ykp0V1ZSaDRrbS0wYVZMVjFndW5EZ0syVlVRQU1iTm9CdG1qZnRidFo3Rjk0T1R0MDVWeUpCRlN3Q3Z0c3VwWEN2dUtNN25PV1pVS3l2Wk0yNC1raGlMTWUyeUdqT0RnODJZNlRaRms5YXdUZXZsbENYOFNUMmp0YnZ0dkphdS1QMlZkc3FyUTBn?oc=5"
+      },
       {
         "slug": "open-source-20261210-auto-1-d82540",
         "title": "IBM与红帽已修复逾1000个此前未",
