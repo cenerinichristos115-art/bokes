@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261212-auto-1-12a5d3",
+        "title": "When AI Starts Act",
+        "category": "AI新闻",
+        "date": "2026-12-12",
+        "summary": "When AI Starts Acting For You: The Legal Questions",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "When AI Starts Act 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "When AI Starts Acting For You: The Legal Questions",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "When AI Starts Acting For You: The Legal Questions",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Legal 500：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX0s2bFhROWFFLWs3Q2dPSHZ1azlzNzhIS3VVZ2d0S2E5M1NUVDFTc1ZHaWFDUTVqMnhBSFZXQ0NENG96eWdQa0RkMjFjT2hiR2FuSzQ0cHdtTFZRTnMwWkNIQmhFUWx5VTBtRVFSbVJBQVNyU1hkYXN0OWZ3SF9tTlJYeV83Ni0zZEJXeW1oMTVLQmhab3dNekx3dEhFNGppSWZKQk5YdnFRTWp3eW10N2VhR1laTG8xeXlab0ZFb0JSdlJ5ZHN1M2NkaEk?oc=5"
+          },
+          {
+            "label": "CPA Practice Advisor：If AI Saved 80% of Your Accounting Team’s Time, What Would the Team Lo",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVnE0SXVZLWF2SVBnRnlDZ3U4anNEVU5sUm1idGtka2JMRk9OS1I4dUhLNDUzWDZVNUNXM05RSG56WEhtS2JOM0N6a3gzZkxoNWRLckE1UjVybFQ1N2tCUWlyOWlSR0kwNU9EMDNCcXh0d2pXYXRwYnBjSHJCb1VIV0o2T0NyZWZsZFVsTDVyOWhYNmVOMktIVDFOUEZJOEdtV1ExOUVrY3RKeDVITk4wUEU3TU1iRTNEOWJpZTZOLWdBRHk1SW9Z?oc=5"
+          },
+          {
+            "label": "OODA Loop：The AI consent gap: Four scenarios for what Pew's December 2026 survey",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVTM1UGpBbGpOMjZFYzdPeHhIbXZydFVSbzZLWDlGN0hsU3hVQlZrNllqUEw3MTlSamZsZF9nR09hV1dTdUxhbkhmcHRDeXZfS00ySTFNQXdFU1NrZ0FTeGpXMHBvaE9uWHZ2eDF3NGhGN2c3Y1dfX3AtYnQyd1NEeFd2SFd0eHZPakhHMW1VcERXZS1ORGpWT04yV3hGOTdzQUlhS3QtMS1fd1lXOF9OLVd0aC1BNWVhcEk0Mi1SWm9NZWRwZFR4ZTI4OUNBNXpHLUo1Zk9n?oc=5"
+          }
+        ],
+        "source": "Legal 500",
+        "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX0s2bFhROWFFLWs3Q2dPSHZ1azlzNzhIS3VVZ2d0S2E5M1NUVDFTc1ZHaWFDUTVqMnhBSFZXQ0NENG96eWdQa0RkMjFjT2hiR2FuSzQ0cHdtTFZRTnMwWkNIQmhFUWx5VTBtRVFSbVJBQVNyU1hkYXN0OWZ3SF9tTlJYeV83Ni0zZEJXeW1oMTVLQmhab3dNekx3dEhFNGppSWZKQk5YdnFRTWp3eW10N2VhR1laTG8xeXlab0ZFb0JSdlJ5ZHN1M2NkaEk?oc=5"
+      },
+      {
+        "slug": "ai-news-20261212-auto-2-a6ecba",
+        "title": "If AI Saved 80% of",
+        "category": "AI新闻",
+        "date": "2026-12-12",
+        "summary": "If AI Saved 80% of Your Accounting Team’s Time, Wh",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "If AI Saved 80% of 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "If AI Saved 80% of Your Accounting Team’s Time, Wh",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "If AI Saved 80% of Your Accounting Team’s Time, Wh",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "CPA Practice Advisor：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVnE0SXVZLWF2SVBnRnlDZ3U4anNEVU5sUm1idGtka2JMRk9OS1I4dUhLNDUzWDZVNUNXM05RSG56WEhtS2JOM0N6a3gzZkxoNWRLckE1UjVybFQ1N2tCUWlyOWlSR0kwNU9EMDNCcXh0d2pXYXRwYnBjSHJCb1VIV0o2T0NyZWZsZFVsTDVyOWhYNmVOMktIVDFOUEZJOEdtV1ExOUVrY3RKeDVITk4wUEU3TU1iRTNEOWJpZTZOLWdBRHk1SW9Z?oc=5"
+          },
+          {
+            "label": "Legal 500：When AI Starts Acting For You: The Legal Questions Raised By Agentic A",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX0s2bFhROWFFLWs3Q2dPSHZ1azlzNzhIS3VVZ2d0S2E5M1NUVDFTc1ZHaWFDUTVqMnhBSFZXQ0NENG96eWdQa0RkMjFjT2hiR2FuSzQ0cHdtTFZRTnMwWkNIQmhFUWx5VTBtRVFSbVJBQVNyU1hkYXN0OWZ3SF9tTlJYeV83Ni0zZEJXeW1oMTVLQmhab3dNekx3dEhFNGppSWZKQk5YdnFRTWp3eW10N2VhR1laTG8xeXlab0ZFb0JSdlJ5ZHN1M2NkaEk?oc=5"
+          },
+          {
+            "label": "OODA Loop：The AI consent gap: Four scenarios for what Pew's December 2026 survey",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVTM1UGpBbGpOMjZFYzdPeHhIbXZydFVSbzZLWDlGN0hsU3hVQlZrNllqUEw3MTlSamZsZF9nR09hV1dTdUxhbkhmcHRDeXZfS00ySTFNQXdFU1NrZ0FTeGpXMHBvaE9uWHZ2eDF3NGhGN2c3Y1dfX3AtYnQyd1NEeFd2SFd0eHZPakhHMW1VcERXZS1ORGpWT04yV3hGOTdzQUlhS3QtMS1fd1lXOF9OLVd0aC1BNWVhcEk0Mi1SWm9NZWRwZFR4ZTI4OUNBNXpHLUo1Zk9n?oc=5"
+          }
+        ],
+        "source": "CPA Practice Advisor",
+        "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVnE0SXVZLWF2SVBnRnlDZ3U4anNEVU5sUm1idGtka2JMRk9OS1I4dUhLNDUzWDZVNUNXM05RSG56WEhtS2JOM0N6a3gzZkxoNWRLckE1UjVybFQ1N2tCUWlyOWlSR0kwNU9EMDNCcXh0d2pXYXRwYnBjSHJCb1VIV0o2T0NyZWZsZFVsTDVyOWhYNmVOMktIVDFOUEZJOEdtV1ExOUVrY3RKeDVITk4wUEU3TU1iRTNEOWJpZTZOLWdBRHk1SW9Z?oc=5"
+      },
+      {
         "slug": "ai-news-20261212-auto-1-b80a17",
         "title": "2026粤港澳大湾区人工智能与机器人",
         "category": "AI新闻",
@@ -29167,6 +29283,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261212-auto-1-70fd75",
+        "title": "如何调用 OrcaCyber Qwe",
+        "category": "AI使用教程",
+        "date": "2026-12-12",
+        "summary": "如何调用 OrcaCyber Qwen4 35B A3B：层级、提示词、费用 OrcaRouter",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "如何调用 OrcaCyber Qwe 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "如何调用 OrcaCyber Qwen4 35B A3B：层级、提示词、费用 OrcaRouter",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "如何调用 OrcaCyber Qwen4 35B A3B：层级、提示词、费用 OrcaRouter",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "OrcaRouter：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tVDVFRk0yOFg1eWpMaWRrenlrMXI5Wl9DQ3FIT1MycFpDWVVTTzIxc1dVaElBbGNpLU9Wa3QweHNCdGxzUTZoV3VCVkI5MFl1bTFmb1Vtc0tTNFowSEIwcnVuTUlBajlJLUFlTHBVVWpyUWxxbldVT1ZqYw?oc=5"
+          },
+          {
+            "label": "Online Tech Tips：OpenAI launches GPT-6.3 Astra for ChatGPT and Codex - Online Tech Tips",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYmIzclp2Z1E1aVFKejNkR051XzJ4OGNIY3hndC0wQU1aUGlpSFVNNEhjc2F2NHNJVnJyc3hQckJXWjFQOGkyWXdIcDc2bVBZa0FfWVFINkVFUEhHOXJGRThMenRtNW1LbDJQYnJ4R0Y2TGJwY2ktSW16WXlyM2dXb1FwMA?oc=5"
+          },
+          {
+            "label": "OrcaRouter：最佳视觉 AI 模型——实时排行榜 - OrcaRouter",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13a0FDMS15WG9GWWlKOGJCb0V2QjJiTWxrUjhtTUJUZHF4cHdyMkZ1ZjdxSzVnYkhSaFc5b2VDSzFLMFlOa1J5d2VsUVVoaElXM0hvRmI5eFF2T1Z4eVNB?oc=5"
+          }
+        ],
+        "source": "OrcaRouter",
+        "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tVDVFRk0yOFg1eWpMaWRrenlrMXI5Wl9DQ3FIT1MycFpDWVVTTzIxc1dVaElBbGNpLU9Wa3QweHNCdGxzUTZoV3VCVkI5MFl1bTFmb1Vtc0tTNFowSEIwcnVuTUlBajlJLUFlTHBVVWpyUWxxbldVT1ZqYw?oc=5"
+      },
+      {
         "slug": "ai-guide-20261212-auto-1-b745a7",
         "title": "观山湖区“小兰山数字经济人”劳务品牌",
         "category": "AI使用教程",
@@ -43173,6 +43347,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261212-auto-1-0b889c",
+        "title": "NanoVNA-H4 Gets Mo",
+        "category": "开源项目",
+        "date": "2026-12-12",
+        "summary": "NanoVNA-H4 Gets Modern UI Overhaul With DipStick F",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "NanoVNA-H4 Gets Mo 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "NanoVNA-H4 Gets Modern UI Overhaul With DipStick F",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "NanoVNA-H4 Gets Modern UI Overhaul With DipStick F",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "news.lavx.hu：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSGdsQXNvTy02ZjFxTXBORHE5aTZUcmNMVU5pWkx5bWJ1Nk5fdURNd2FrakZXdXdtVHFNUnB0X2VIenBLUmVDTXpFUmpUZVUzR2hwVXlRbnJZOXdvbWQ4bHJaMmZxSTIwRk5hNWg5c1RNR0NSZENvSzJDeEFNQzBCWHRNclk0Q3hwZVdfTFEyUGlBOERVcnBF?oc=5"
+          },
+          {
+            "label": "Wisevoter：Allen Institute for AI Releases Molmo 3 Open Vision Model With 3D Spat",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aMnR4Y0RCSEpHRGU5QVdPLTdXR0RMMHlQVlJzWDNXNnFLMnQzT0ZVbWl0U2FrTjlQMmVnU2ZqRWdrQ3AybTNhT1dlbEpOVzg4T3BJc0VhX0x0SG9TQW4zRklxSlVKY1ZVRWtXRDF2bFBsb20yQUxrNndVMA?oc=5"
+          },
+          {
+            "label": "news.lavx.hu：HKUDS/Game-Anything: Turns learning goals into playable browser games ",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS1hDWV91SnpNaU9lNnh6ckc1ZEV0N1ZJVzFLNG90eVRqUUhKMnRtLWNZNl9CWEhNMlY4c2JTRXRHOHhNVU14LWtXT1N6b01PRlNfSzlSOHlVeFJCRS1LR2JZQ2djcl96cy03RVhuVndJRHdZaEV4aW43NENyVE9sZHNuMUZfRE1rS3BoQTUwVG42c202YUdJSzMxQmZyQWdHU1JOdGwxS3haeVhY?oc=5"
+          }
+        ],
+        "source": "news.lavx.hu",
+        "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSGdsQXNvTy02ZjFxTXBORHE5aTZUcmNMVU5pWkx5bWJ1Nk5fdURNd2FrakZXdXdtVHFNUnB0X2VIenBLUmVDTXpFUmpUZVUzR2hwVXlRbnJZOXdvbWQ4bHJaMmZxSTIwRk5hNWg5c1RNR0NSZENvSzJDeEFNQzBCWHRNclk0Q3hwZVdfTFEyUGlBOERVcnBF?oc=5"
+      },
+      {
+        "slug": "open-source-20261212-auto-2-f16750",
+        "title": "Allen Institute fo",
+        "category": "开源项目",
+        "date": "2026-12-12",
+        "summary": "Allen Institute for AI Releases Molmo 3 Open Visio",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Allen Institute fo 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Allen Institute for AI Releases Molmo 3 Open Visio",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Allen Institute for AI Releases Molmo 3 Open Visio",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Wisevoter：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aMnR4Y0RCSEpHRGU5QVdPLTdXR0RMMHlQVlJzWDNXNnFLMnQzT0ZVbWl0U2FrTjlQMmVnU2ZqRWdrQ3AybTNhT1dlbEpOVzg4T3BJc0VhX0x0SG9TQW4zRklxSlVKY1ZVRWtXRDF2bFBsb20yQUxrNndVMA?oc=5"
+          },
+          {
+            "label": "news.lavx.hu：NanoVNA-H4 Gets Modern UI Overhaul With DipStick Firmware Flash - news",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSGdsQXNvTy02ZjFxTXBORHE5aTZUcmNMVU5pWkx5bWJ1Nk5fdURNd2FrakZXdXdtVHFNUnB0X2VIenBLUmVDTXpFUmpUZVUzR2hwVXlRbnJZOXdvbWQ4bHJaMmZxSTIwRk5hNWg5c1RNR0NSZENvSzJDeEFNQzBCWHRNclk0Q3hwZVdfTFEyUGlBOERVcnBF?oc=5"
+          },
+          {
+            "label": "news.lavx.hu：HKUDS/Game-Anything: Turns learning goals into playable browser games ",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS1hDWV91SnpNaU9lNnh6ckc1ZEV0N1ZJVzFLNG90eVRqUUhKMnRtLWNZNl9CWEhNMlY4c2JTRXRHOHhNVU14LWtXT1N6b01PRlNfSzlSOHlVeFJCRS1LR2JZQ2djcl96cy03RVhuVndJRHdZaEV4aW43NENyVE9sZHNuMUZfRE1rS3BoQTUwVG42c202YUdJSzMxQmZyQWdHU1JOdGwxS3haeVhY?oc=5"
+          }
+        ],
+        "source": "Wisevoter",
+        "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aMnR4Y0RCSEpHRGU5QVdPLTdXR0RMMHlQVlJzWDNXNnFLMnQzT0ZVbWl0U2FrTjlQMmVnU2ZqRWdrQ3AybTNhT1dlbEpOVzg4T3BJc0VhX0x0SG9TQW4zRklxSlVKY1ZVRWtXRDF2bFBsb20yQUxrNndVMA?oc=5"
+      },
       {
         "slug": "open-source-20261212-auto-1-137b14",
         "title": "随着 AI 支出激增，服务器行业收入",
