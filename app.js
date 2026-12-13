@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261213-auto-1-992d7c",
+        "title": "Kaiser nurses anno",
+        "category": "AI新闻",
+        "date": "2026-12-13",
+        "summary": "Kaiser nurses announce two-day strike over AI Pasq",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Kaiser nurses anno 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Kaiser nurses announce two-day strike over AI Pasq",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Kaiser nurses announce two-day strike over AI Pasq",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Pasquale Pillitteri：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMjJ1eFlkUUM5dmlGSWpXVk1ocnF1ZmtkcEh2eGRzejQ5dDktUUxtS1hzaXpMRUdzWXdRT3Z6a2RULUx6bXp3M3FoS2JIbEc1cVhHYmZVYkNhREVfeUdhWVBPM0xueThsWWlrLThNTlJ1ZXJWY05PSE1Gcnp3WVByblFvc1ZSLTA?oc=5"
+          },
+          {
+            "label": "ThePaper.cn：中央经济工作会议释放积极信号，5家创业板公司详解产业部署 - ThePaper.cn",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGMVR4V2tmNGprWF9oTTZuZmNBQ0JnOFpKX1U2eW90X2RBb1F1a1VCWjh6THJWbE5HMkYwWVZJTEZlZnBJV0xqZzRCVDJkOVZMSGZwbjJ0MWcwbS1rU0Z6SQ?oc=5"
+          },
+          {
+            "label": "WVTM Channel 13：Trump to host G20 summit with US-China trade and AI rivalry in the spo",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNzh5aEc0ZTJpenotWGF1LTRyZXNpUVVoRnU3ZE8zNHNPdXFUd0h5V3hhV0pjYXBqY1VzT0NsN0RhRF9jV2ZXUE8zNkQybXFBcHhoUUJYVnJvdG9XZm01c2h1MU5fWElhQ1BNWjhJQ0d2WVo3STJUcVpGa0xyOW9CWmxmOWJNdw?oc=5"
+          }
+        ],
+        "source": "Pasquale Pillitteri",
+        "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMjJ1eFlkUUM5dmlGSWpXVk1ocnF1ZmtkcEh2eGRzejQ5dDktUUxtS1hzaXpMRUdzWXdRT3Z6a2RULUx6bXp3M3FoS2JIbEc1cVhHYmZVYkNhREVfeUdhWVBPM0xueThsWWlrLThNTlJ1ZXJWY05PSE1Gcnp3WVByblFvc1ZSLTA?oc=5"
+      },
+      {
+        "slug": "ai-news-20261213-auto-2-ad6b88",
+        "title": "中央经济工作会议释放积极信号，5家创",
+        "category": "AI新闻",
+        "date": "2026-12-13",
+        "summary": "中央经济工作会议释放积极信号，5家创业板公司详解产业部署 ThePaper.cn",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "中央经济工作会议释放积极信号，5家创 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "中央经济工作会议释放积极信号，5家创业板公司详解产业部署 ThePaper.cn",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "中央经济工作会议释放积极信号，5家创业板公司详解产业部署 ThePaper.cn",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "ThePaper.cn：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGMVR4V2tmNGprWF9oTTZuZmNBQ0JnOFpKX1U2eW90X2RBb1F1a1VCWjh6THJWbE5HMkYwWVZJTEZlZnBJV0xqZzRCVDJkOVZMSGZwbjJ0MWcwbS1rU0Z6SQ?oc=5"
+          },
+          {
+            "label": "Pasquale Pillitteri：Kaiser nurses announce two-day strike over AI - Pasquale Pillitteri",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMjJ1eFlkUUM5dmlGSWpXVk1ocnF1ZmtkcEh2eGRzejQ5dDktUUxtS1hzaXpMRUdzWXdRT3Z6a2RULUx6bXp3M3FoS2JIbEc1cVhHYmZVYkNhREVfeUdhWVBPM0xueThsWWlrLThNTlJ1ZXJWY05PSE1Gcnp3WVByblFvc1ZSLTA?oc=5"
+          },
+          {
+            "label": "WVTM Channel 13：Trump to host G20 summit with US-China trade and AI rivalry in the spo",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNzh5aEc0ZTJpenotWGF1LTRyZXNpUVVoRnU3ZE8zNHNPdXFUd0h5V3hhV0pjYXBqY1VzT0NsN0RhRF9jV2ZXUE8zNkQybXFBcHhoUUJYVnJvdG9XZm01c2h1MU5fWElhQ1BNWjhJQ0d2WVo3STJUcVpGa0xyOW9CWmxmOWJNdw?oc=5"
+          }
+        ],
+        "source": "ThePaper.cn",
+        "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGMVR4V2tmNGprWF9oTTZuZmNBQ0JnOFpKX1U2eW90X2RBb1F1a1VCWjh6THJWbE5HMkYwWVZJTEZlZnBJV0xqZzRCVDJkOVZMSGZwbjJ0MWcwbS1rU0Z6SQ?oc=5"
+      },
+      {
         "slug": "ai-news-20261212-auto-1-12a5d3",
         "title": "When AI Starts Act",
         "category": "AI新闻",
@@ -29283,6 +29399,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261213-auto-1-1dc31e",
+        "title": "看好文：软硬活用术｜AI修图 终于不",
+        "category": "AI使用教程",
+        "date": "2026-12-13",
+        "summary": "看好文：软硬活用术｜AI修图 终于不再大改 www.chinapress.com.my",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "看好文：软硬活用术｜AI修图 终于不 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "看好文：软硬活用术｜AI修图 终于不再大改 www.chinapress.com.my",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "看好文：软硬活用术｜AI修图 终于不再大改 www.chinapress.com.my",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "www.chinapress.com.my：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNTFpvVXQyZWxZVzE2OGRITWVRQ1lHNDlmbXFjNUhnSVYxVGN1cUxfQTBCV2NFWHhZUy1KRVROeDhrLUE2eUdDMEtubS1YelN5TTBJZ1VlanRoaDYzb1lfZkJXZFBUWm93VkpXaFhPenk2R2NBblhqNjlHaHM5Wk1IZDZEcmZrODNxUDdqZko5Y0VYTWJjV0dhNWtsQ3RHVTFvT04tNVloR2tpWDdBZ2wyTmZLakthVEU2c01IbDMyOTBocTVZWjdSbWtHUkpwVktIVlpIbXBERTJsN19iRG9GODF3bUR5TmttM2NrcXBGYmRCLURfbkltVENxS1U2dDliV3VtTkctYnFPR2M3WS1Sck9IU1RTM3k2WUR6UEFDSS1rMlBtbkY5bmtKdmk?oc=5"
+          },
+          {
+            "label": "CSDN：AI辅助前端开发选型：提示词优先UI库为何成为新标准 - CSDN",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQaFFRQWZEWVFGSmsxOXZQM280RVA1M0JOTzBKY01GUW8zanNXcHZybmkybWhYMDRQZFlYZXdqNzlGS0Z1eDZsSTFHR0VjUWZYamZfYjJ5a0pYb1ZOeDY4?oc=5"
+          },
+          {
+            "label": "CSDN：AI编程工具与独立社区：官方文档补不上的真实工程经验 - CSDN",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yeUMzaFl6SHVCWlRfM0RqSWpmWlpYN1hrckdjaWRHY2hmQnFiUmZ0eGpIcm1WbTRLWDBHbkpGYzNzaWJHQWlrSTRIR2h5aGJSUkpQS0dYY3Z2THgzWVpB?oc=5"
+          }
+        ],
+        "source": "www.chinapress.com.my",
+        "source_url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNTFpvVXQyZWxZVzE2OGRITWVRQ1lHNDlmbXFjNUhnSVYxVGN1cUxfQTBCV2NFWHhZUy1KRVROeDhrLUE2eUdDMEtubS1YelN5TTBJZ1VlanRoaDYzb1lfZkJXZFBUWm93VkpXaFhPenk2R2NBblhqNjlHaHM5Wk1IZDZEcmZrODNxUDdqZko5Y0VYTWJjV0dhNWtsQ3RHVTFvT04tNVloR2tpWDdBZ2wyTmZLakthVEU2c01IbDMyOTBocTVZWjdSbWtHUkpwVktIVlpIbXBERTJsN19iRG9GODF3bUR5TmttM2NrcXBGYmRCLURfbkltVENxS1U2dDliV3VtTkctYnFPR2M3WS1Sck9IU1RTM3k2WUR6UEFDSS1rMlBtbkY5bmtKdmk?oc=5"
+      },
+      {
         "slug": "ai-guide-20261212-auto-1-70fd75",
         "title": "如何调用 OrcaCyber Qwe",
         "category": "AI使用教程",
@@ -43347,6 +43521,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261213-auto-1-f7fee5",
+        "title": "PrivateLM, how to",
+        "category": "开源项目",
+        "date": "2026-12-13",
+        "summary": "PrivateLM, how to run a free AI on your Android ph",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "PrivateLM, how to 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "PrivateLM, how to run a free AI on your Android ph",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "PrivateLM, how to run a free AI on your Android ph",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Pasquale Pillitteri：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYWZSVmRLQm0zRzFXbGFBMV9veVVaUmFBNG5xYzZieGMxTE9ubmY3SkVRVUJFVU55anhOVUE2Q29pS3EtREtGY2h5V05GalBjMUFOZGNnSHBSdnEyTXRWVDgyWGhacUdiOUFHXzRLZFI0bDZvRFVUZlFOS2xHbmRGNEx1aw?oc=5"
+          },
+          {
+            "label": "Pasquale Pillitteri：Zyphra Releases ZAYA1.5 8B Diffusion, Up to 2.1x Faster Decoding - Pas",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ2hxZWRhRGRNLXNvSkhUUldBdkJMWGdCRWVPakdXd1dSaUJ5aDhZUUtCU3F0TWZrWXB3STc2VlNIamJ1Z1BSYzU5bFM5THNwcWZsM1FUdEJ5bC1YYTFrMW80bHNGTldaLWZpLS0tYmlud3RiY29jNTFBbEVOZGh2dWVNZzcyLWFFWnJIbXc4WQ?oc=5"
+          },
+          {
+            "label": "Pasquale Pillitteri：A $7 ESP32 board lets AI use your iPhone for you - Pasquale Pillitteri",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0JJQXdLQklkTzFSTlJEZlZZY0h5RWpqXzQ3Ri05YUdDQ2NSUDFHd0tMcFdRc0FWcTdZQ05mRlVFUV80SkUyNVBuemtCLVNMbHYwWGRpVGZfaUJHcHpBMlBvTUkzV05PYTJoZ2o4NTBrbVBIX1gwVDc0YjlTN0p5eURsN2hzUjlQSnpJ?oc=5"
+          }
+        ],
+        "source": "Pasquale Pillitteri",
+        "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYWZSVmRLQm0zRzFXbGFBMV9veVVaUmFBNG5xYzZieGMxTE9ubmY3SkVRVUJFVU55anhOVUE2Q29pS3EtREtGY2h5V05GalBjMUFOZGNnSHBSdnEyTXRWVDgyWGhacUdiOUFHXzRLZFI0bDZvRFVUZlFOS2xHbmRGNEx1aw?oc=5"
+      },
+      {
+        "slug": "open-source-20261213-auto-2-9601da",
+        "title": "Zyphra Releases ZA",
+        "category": "开源项目",
+        "date": "2026-12-13",
+        "summary": "Zyphra Releases ZAYA1.5 8B Diffusion, Up to 2.1x F",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Zyphra Releases ZA 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Zyphra Releases ZAYA1.5 8B Diffusion, Up to 2.1x F",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Zyphra Releases ZAYA1.5 8B Diffusion, Up to 2.1x F",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Pasquale Pillitteri：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ2hxZWRhRGRNLXNvSkhUUldBdkJMWGdCRWVPakdXd1dSaUJ5aDhZUUtCU3F0TWZrWXB3STc2VlNIamJ1Z1BSYzU5bFM5THNwcWZsM1FUdEJ5bC1YYTFrMW80bHNGTldaLWZpLS0tYmlud3RiY29jNTFBbEVOZGh2dWVNZzcyLWFFWnJIbXc4WQ?oc=5"
+          },
+          {
+            "label": "Pasquale Pillitteri：PrivateLM, how to run a free AI on your Android phone without internet",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYWZSVmRLQm0zRzFXbGFBMV9veVVaUmFBNG5xYzZieGMxTE9ubmY3SkVRVUJFVU55anhOVUE2Q29pS3EtREtGY2h5V05GalBjMUFOZGNnSHBSdnEyTXRWVDgyWGhacUdiOUFHXzRLZFI0bDZvRFVUZlFOS2xHbmRGNEx1aw?oc=5"
+          },
+          {
+            "label": "Pasquale Pillitteri：A $7 ESP32 board lets AI use your iPhone for you - Pasquale Pillitteri",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0JJQXdLQklkTzFSTlJEZlZZY0h5RWpqXzQ3Ri05YUdDQ2NSUDFHd0tMcFdRc0FWcTdZQ05mRlVFUV80SkUyNVBuemtCLVNMbHYwWGRpVGZfaUJHcHpBMlBvTUkzV05PYTJoZ2o4NTBrbVBIX1gwVDc0YjlTN0p5eURsN2hzUjlQSnpJ?oc=5"
+          }
+        ],
+        "source": "Pasquale Pillitteri",
+        "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ2hxZWRhRGRNLXNvSkhUUldBdkJMWGdCRWVPakdXd1dSaUJ5aDhZUUtCU3F0TWZrWXB3STc2VlNIamJ1Z1BSYzU5bFM5THNwcWZsM1FUdEJ5bC1YYTFrMW80bHNGTldaLWZpLS0tYmlud3RiY29jNTFBbEVOZGh2dWVNZzcyLWFFWnJIbXc4WQ?oc=5"
+      },
       {
         "slug": "open-source-20261212-auto-1-0b889c",
         "title": "NanoVNA-H4 Gets Mo",
