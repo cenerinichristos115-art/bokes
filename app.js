@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261214-auto-1-3b1d84",
+        "title": "Arbitration’s Next",
+        "category": "AI新闻",
+        "date": "2026-12-14",
+        "summary": "Arbitration’s Next Evolution: How AI Is Changing D",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Arbitration’s Next 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Arbitration’s Next Evolution: How AI Is Changing D",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Arbitration’s Next Evolution: How AI Is Changing D",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Legal 500：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNemFiYXJNMFJKcjBOMXlJN2RRaGZ1eGRCNW1rUjh2UGFaeldTZ0pQc243VkhBbFNWMGxZVDVfZ3pNTnNGb2w2LUlHSURnbW9RQTlpbW9kUHVUeTZVdHpjenlmUWNpcTVTZUZTeEtQWUJFNVlaT19fQk5ScnVtNFFMZG9qYzdkM0JPbHdoVnJ3ZmZtNW14WkU5MGVEVlJ3YWRZVU8wTzVXcUczdlc4UVVEcWdSOVFySUhwS0ZycDFubU11MktvRWFR?oc=5"
+          },
+          {
+            "label": "University Herald：Former Quinnipiac Student Charged Over AI-Generated Fake Gunman Photo ",
+            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUkR1cEVRRmJGQ0xkZjZsUFdKdzA4V0MtTmt2VnB2dXdpTDdUTzlPb1paOUdPbnhLWFFCelJTR09DN01CRnhjOGU4SkExaUU4QW1PUkx0VXlLTVZUTEZIazR4a3FoOVJGdEVxcGk2dGVKeTRfRVotYjJZSnBVcUxMc3p5TGFYQ2gxcFkxYnp6UjdQVmFmMlA5cWhmSmxJeXhwLUYyOXd0N2oxMVJaakdQcEpPU29kbWFiOXJ4bnJfR0JmN0h6SzB5TmNsVVhUc1dXVW5ab25ZQlBKMmFyQVhBb3A5RU9nT3Ns?oc=5"
+          },
+          {
+            "label": "PYMNTS.com：Chipotle Turns to AI to Help With Kitchen Prep - PYMNTS.com",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZU5tcnNZREFxNkZ1MEZJYjlOcElta0U3THB2dXpYZjRKQjF5MkNUMVFmdGsxYkc4dGRJV180MUVvUUhsTF9LZTEwWG1WXzBiVjBVbVpiUVNXYURyTFVxcW45d2IzVWJRTUhPMjNJaHhpMS0zQ3JPbWtOQ2tUVHF4SDk1V2NrbzdLTjVkaUlpYjhMT1pralZsZk9XMXV3UQ?oc=5"
+          }
+        ],
+        "source": "Legal 500",
+        "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNemFiYXJNMFJKcjBOMXlJN2RRaGZ1eGRCNW1rUjh2UGFaeldTZ0pQc243VkhBbFNWMGxZVDVfZ3pNTnNGb2w2LUlHSURnbW9RQTlpbW9kUHVUeTZVdHpjenlmUWNpcTVTZUZTeEtQWUJFNVlaT19fQk5ScnVtNFFMZG9qYzdkM0JPbHdoVnJ3ZmZtNW14WkU5MGVEVlJ3YWRZVU8wTzVXcUczdlc4UVVEcWdSOVFySUhwS0ZycDFubU11MktvRWFR?oc=5"
+      },
+      {
+        "slug": "ai-news-20261214-auto-2-df0d95",
+        "title": "Former Quinnipiac",
+        "category": "AI新闻",
+        "date": "2026-12-14",
+        "summary": "Former Quinnipiac Student Charged Over AI-Generate",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Former Quinnipiac 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Former Quinnipiac Student Charged Over AI-Generate",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Former Quinnipiac Student Charged Over AI-Generate",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "University Herald：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUkR1cEVRRmJGQ0xkZjZsUFdKdzA4V0MtTmt2VnB2dXdpTDdUTzlPb1paOUdPbnhLWFFCelJTR09DN01CRnhjOGU4SkExaUU4QW1PUkx0VXlLTVZUTEZIazR4a3FoOVJGdEVxcGk2dGVKeTRfRVotYjJZSnBVcUxMc3p5TGFYQ2gxcFkxYnp6UjdQVmFmMlA5cWhmSmxJeXhwLUYyOXd0N2oxMVJaakdQcEpPU29kbWFiOXJ4bnJfR0JmN0h6SzB5TmNsVVhUc1dXVW5ab25ZQlBKMmFyQVhBb3A5RU9nT3Ns?oc=5"
+          },
+          {
+            "label": "Legal 500：Arbitration’s Next Evolution: How AI Is Changing Discovery (Part One) ",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNemFiYXJNMFJKcjBOMXlJN2RRaGZ1eGRCNW1rUjh2UGFaeldTZ0pQc243VkhBbFNWMGxZVDVfZ3pNTnNGb2w2LUlHSURnbW9RQTlpbW9kUHVUeTZVdHpjenlmUWNpcTVTZUZTeEtQWUJFNVlaT19fQk5ScnVtNFFMZG9qYzdkM0JPbHdoVnJ3ZmZtNW14WkU5MGVEVlJ3YWRZVU8wTzVXcUczdlc4UVVEcWdSOVFySUhwS0ZycDFubU11MktvRWFR?oc=5"
+          },
+          {
+            "label": "PYMNTS.com：Chipotle Turns to AI to Help With Kitchen Prep - PYMNTS.com",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZU5tcnNZREFxNkZ1MEZJYjlOcElta0U3THB2dXpYZjRKQjF5MkNUMVFmdGsxYkc4dGRJV180MUVvUUhsTF9LZTEwWG1WXzBiVjBVbVpiUVNXYURyTFVxcW45d2IzVWJRTUhPMjNJaHhpMS0zQ3JPbWtOQ2tUVHF4SDk1V2NrbzdLTjVkaUlpYjhMT1pralZsZk9XMXV3UQ?oc=5"
+          }
+        ],
+        "source": "University Herald",
+        "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUkR1cEVRRmJGQ0xkZjZsUFdKdzA4V0MtTmt2VnB2dXdpTDdUTzlPb1paOUdPbnhLWFFCelJTR09DN01CRnhjOGU4SkExaUU4QW1PUkx0VXlLTVZUTEZIazR4a3FoOVJGdEVxcGk2dGVKeTRfRVotYjJZSnBVcUxMc3p5TGFYQ2gxcFkxYnp6UjdQVmFmMlA5cWhmSmxJeXhwLUYyOXd0N2oxMVJaakdQcEpPU29kbWFiOXJ4bnJfR0JmN0h6SzB5TmNsVVhUc1dXVW5ab25ZQlBKMmFyQVhBb3A5RU9nT3Ns?oc=5"
+      },
+      {
         "slug": "ai-news-20261213-auto-1-992d7c",
         "title": "Kaiser nurses anno",
         "category": "AI新闻",
@@ -29399,6 +29515,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261214-auto-1-bc8a6f",
+        "title": "AI聊天记录被认定为淫秽物品，两名A",
+        "category": "AI使用教程",
+        "date": "2026-12-14",
+        "summary": "AI聊天记录被认定为淫秽物品，两名App开发者因制作、传播淫秽物品牟利罪获刑 四川在线",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "AI聊天记录被认定为淫秽物品，两名A 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "AI聊天记录被认定为淫秽物品，两名App开发者因制作、传播淫秽物品牟利罪获刑 四川在线",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "AI聊天记录被认定为淫秽物品，两名App开发者因制作、传播淫秽物品牟利罪获刑 四川在线",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "四川在线：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1eE5iMW90Yno4VGY2Mll4UWtUUTk4UUVGdVNka1JWZGVfaXhyWS1XRmlnN3FDX2JGc01MakZpeWpGSm13bjZxMTVmSFJtZzg3cFc5MWpkZkxaU1FGMkdMcA?oc=5"
+          },
+          {
+            "label": "The Future of Things：Reverse-Engineering AI Brand Recommendations: A Framework for Analyzin",
+            "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcXNOWUxoR09HVXR5RFRqdGRYQkFxQjN3NzZKbzgyNm5ldTFvYURycmFwNGc1RTMtODNGdlhvVTlCYWJOLVdNUkgzc0twZXBQWGZIOXk1ZWR3ejlNNEZ6akRwaUw2TFRvY1NtWGpVRGhnMVR3MG9qRC1ZT2YtQWJ4UHR0OE5GY2VEVzdtRmp5bDNnRUVYcHVPOHE5cWp0V0dlZTJJLTdLUkxpOEFpMHBDb2NsWHlBUno2WUlNRGNiempFUDI1dHI4SlNpUkhRVE5JSHNBaUxUcldrVk5vdlh5T0c5RDJXUDR2bVN1Rm5FU1h2c1ljOGlyVmRhMGZfbW8?oc=5"
+          },
+          {
+            "label": "Howl.Link：Harness Engineering Takes Center Stage as AI Agents Face Prompt Inject",
+            "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBUbklXel9sU1kxckNMY1BIZUx0amxXLWdYWkgyT3NRUjRnZFk3eTFuMjZYTTU3U2JlTUZF?oc=5"
+          }
+        ],
+        "source": "四川在线",
+        "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1eE5iMW90Yno4VGY2Mll4UWtUUTk4UUVGdVNka1JWZGVfaXhyWS1XRmlnN3FDX2JGc01MakZpeWpGSm13bjZxMTVmSFJtZzg3cFc5MWpkZkxaU1FGMkdMcA?oc=5"
+      },
+      {
         "slug": "ai-guide-20261213-auto-1-1dc31e",
         "title": "看好文：软硬活用术｜AI修图 终于不",
         "category": "AI使用教程",
@@ -43521,6 +43695,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261214-auto-1-b22ae1",
+        "title": "DeepSeek V4.1 Flas",
+        "category": "开源项目",
+        "date": "2026-12-14",
+        "summary": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "DeepSeek V4.1 Flas 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Fello AI：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenFDQXJIRE1rQXNpTGRCLXJDZVRkVU45VHdQYm5Mcm9ZbWpseWc?oc=5"
+          },
+          {
+            "label": "news.lavx.hu：DeepSeek V4.1 Flash 1214 lands amid new U.S. bills targeting open mode",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNlBYdldaYjJ5TGROajhXX1UyMVhhamFwei1KdExWYTZYN0NHNWQxTUUtcndtZl9vSHF0Y3RmUi1Ic2RYeU5TSEpQSHdoVjF2U0dxY3JxU3NxRWdYM081bnA3T2dGNUdOY3NkV0c5XzBYZUZUUlBYLTlfdmhfaXRTQmFNZ1hFUUpLTlFVMFR4S1M5NGtrUTJkejNCSWpsRzFOc1E?oc=5"
+          },
+          {
+            "label": "Pasquale Pillitteri：DeepSeek 4.1 Flash 1214 released with MIT weights, Terminal-Bench jump",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnZlOWhySWtCUDFQSFkwb1FUZ3JERE8xT3VzRVFJZ3c2cjBOTl9vQThOemtBRC1fc2I0QWxfZ1IyRHoySGVQM25UT2J0S3hfXzMwTGZnQWE0RmlyYUxyYkNnUUhHZTVyd0h2b0Jpd1NLdURXU3pPNUkwaDN4cXdxWl9pcUN0NFo1QmNMcW5HNzBJZDNyRktJYQ?oc=5"
+          }
+        ],
+        "source": "Fello AI",
+        "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenFDQXJIRE1rQXNpTGRCLXJDZVRkVU45VHdQYm5Mcm9ZbWpseWc?oc=5"
+      },
+      {
+        "slug": "open-source-20261214-auto-2-545956",
+        "title": "DeepSeek V4.1 Flas",
+        "category": "开源项目",
+        "date": "2026-12-14",
+        "summary": "DeepSeek V4.1 Flash 1214 lands amid new U.S. bills",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "DeepSeek V4.1 Flas 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "DeepSeek V4.1 Flash 1214 lands amid new U.S. bills",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "DeepSeek V4.1 Flash 1214 lands amid new U.S. bills",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "news.lavx.hu：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNlBYdldaYjJ5TGROajhXX1UyMVhhamFwei1KdExWYTZYN0NHNWQxTUUtcndtZl9vSHF0Y3RmUi1Ic2RYeU5TSEpQSHdoVjF2U0dxY3JxU3NxRWdYM081bnA3T2dGNUdOY3NkV0c5XzBYZUZUUlBYLTlfdmhfaXRTQmFNZ1hFUUpLTlFVMFR4S1M5NGtrUTJkejNCSWpsRzFOc1E?oc=5"
+          },
+          {
+            "label": "Fello AI：DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price - Fello A",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenFDQXJIRE1rQXNpTGRCLXJDZVRkVU45VHdQYm5Mcm9ZbWpseWc?oc=5"
+          },
+          {
+            "label": "Pasquale Pillitteri：DeepSeek 4.1 Flash 1214 released with MIT weights, Terminal-Bench jump",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnZlOWhySWtCUDFQSFkwb1FUZ3JERE8xT3VzRVFJZ3c2cjBOTl9vQThOemtBRC1fc2I0QWxfZ1IyRHoySGVQM25UT2J0S3hfXzMwTGZnQWE0RmlyYUxyYkNnUUhHZTVyd0h2b0Jpd1NLdURXU3pPNUkwaDN4cXdxWl9pcUN0NFo1QmNMcW5HNzBJZDNyRktJYQ?oc=5"
+          }
+        ],
+        "source": "news.lavx.hu",
+        "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNlBYdldaYjJ5TGROajhXX1UyMVhhamFwei1KdExWYTZYN0NHNWQxTUUtcndtZl9vSHF0Y3RmUi1Ic2RYeU5TSEpQSHdoVjF2U0dxY3JxU3NxRWdYM081bnA3T2dGNUdOY3NkV0c5XzBYZUZUUlBYLTlfdmhfaXRTQmFNZ1hFUUpLTlFVMFR4S1M5NGtrUTJkejNCSWpsRzFOc1E?oc=5"
+      },
       {
         "slug": "open-source-20261213-auto-1-f7fee5",
         "title": "PrivateLM, how to",
