@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261216-auto-1-6c857e",
+        "title": "A new map of EU re",
+        "category": "AI新闻",
+        "date": "2026-12-16",
+        "summary": "A new map of EU research separates AI specializati",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "A new map of EU re 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "A new map of EU research separates AI specializati",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "A new map of EU research separates AI specializati",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Phys.org：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5odEJHVzFFZHZXQU0yTkx4WklwYUtMbmJHWnNUUWFheC1JWDdqNTZqQWw3d2RKamNwcU1hSlZvWm1nU3pEbEY1dTZFTXl0N0xnY1hjSVk2TkJIX0gyRnlldklGN21WZVp3YVZpZkt3aw?oc=5"
+          },
+          {
+            "label": "Michigan Engineering News：A vision-language model that uses the trees to see the forest - Michig",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONlVWTlJaQ2R2aHhqZmxQWTE2UlBFRHltS2xub3NHQTJUNHdleUJmWGFyajg3R3B0bDhia0FWekwyajltZUpJRXV0WHR3dm15NG14djZoZnJzdmoyR0Nqd3Z4VkxGMmVHU2RwRTJGUVlBSFVKQ1NOSmpXal90QlM4cGhWZlBrUWNvR1NsNHpiWkIwa25aVEExVnRCck1MZHhU?oc=5"
+          },
+          {
+            "label": "SQ Magazine：Google DeepMind’s Lyria 4 Edits AI Songs Section by Section - SQ Magaz",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HMHZpeEVQOGpTcWFZV2lTZ19VelRtWTdJbExNMHhraUJTMjBvcldtR0Z2aTNiSDRhWk1SSDV5TzY1MXk3VXMwVUh3WC1lcEZsUVI4YUtrV1RRaERPbDl2MjVjekVCYVU?oc=5"
+          }
+        ],
+        "source": "Phys.org",
+        "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5odEJHVzFFZHZXQU0yTkx4WklwYUtMbmJHWnNUUWFheC1JWDdqNTZqQWw3d2RKamNwcU1hSlZvWm1nU3pEbEY1dTZFTXl0N0xnY1hjSVk2TkJIX0gyRnlldklGN21WZVp3YVZpZkt3aw?oc=5"
+      },
+      {
+        "slug": "ai-news-20261216-auto-2-93119d",
+        "title": "A vision-language",
+        "category": "AI新闻",
+        "date": "2026-12-16",
+        "summary": "A vision-language model that uses the trees to see",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "A vision-language 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "A vision-language model that uses the trees to see",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "A vision-language model that uses the trees to see",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Michigan Engineering News：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONlVWTlJaQ2R2aHhqZmxQWTE2UlBFRHltS2xub3NHQTJUNHdleUJmWGFyajg3R3B0bDhia0FWekwyajltZUpJRXV0WHR3dm15NG14djZoZnJzdmoyR0Nqd3Z4VkxGMmVHU2RwRTJGUVlBSFVKQ1NOSmpXal90QlM4cGhWZlBrUWNvR1NsNHpiWkIwa25aVEExVnRCck1MZHhU?oc=5"
+          },
+          {
+            "label": "Phys.org：A new map of EU research separates AI specialization from publication ",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5odEJHVzFFZHZXQU0yTkx4WklwYUtMbmJHWnNUUWFheC1JWDdqNTZqQWw3d2RKamNwcU1hSlZvWm1nU3pEbEY1dTZFTXl0N0xnY1hjSVk2TkJIX0gyRnlldklGN21WZVp3YVZpZkt3aw?oc=5"
+          },
+          {
+            "label": "SQ Magazine：Google DeepMind’s Lyria 4 Edits AI Songs Section by Section - SQ Magaz",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HMHZpeEVQOGpTcWFZV2lTZ19VelRtWTdJbExNMHhraUJTMjBvcldtR0Z2aTNiSDRhWk1SSDV5TzY1MXk3VXMwVUh3WC1lcEZsUVI4YUtrV1RRaERPbDl2MjVjekVCYVU?oc=5"
+          }
+        ],
+        "source": "Michigan Engineering News",
+        "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONlVWTlJaQ2R2aHhqZmxQWTE2UlBFRHltS2xub3NHQTJUNHdleUJmWGFyajg3R3B0bDhia0FWekwyajltZUpJRXV0WHR3dm15NG14djZoZnJzdmoyR0Nqd3Z4VkxGMmVHU2RwRTJGUVlBSFVKQ1NOSmpXal90QlM4cGhWZlBrUWNvR1NsNHpiWkIwa25aVEExVnRCck1MZHhU?oc=5"
+      },
+      {
         "slug": "ai-news-20261214-auto-1-3b1d84",
         "title": "Arbitration’s Next",
         "category": "AI新闻",
@@ -29515,6 +29631,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261216-auto-1-7b90aa",
+        "title": "IBM expands tools",
+        "category": "AI使用教程",
+        "date": "2026-12-16",
+        "summary": "IBM expands tools to help companies upgrade crypto",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "IBM expands tools 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "IBM expands tools to help companies upgrade crypto",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "IBM expands tools to help companies upgrade crypto",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "IBM：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb01JbXpGUDB2U2lydGRKcFE1aHJncXBycVVpMFJ1VTFiQm1oQWdGMzBMS050UVpuLWZqV2dRTFNQcUNNbzZweW5BTEdLb1QxMmVKU1ZsMFlXWnJYVVRkdHBIYWREbHpaLUZ0VWttMkpVSFNSQk5VcEFXX0hzQjJyLVZpV1RqMXlaQTNlNkpzX0xROEtIS2lZTXVHUQ?oc=5"
+          },
+          {
+            "label": "Pasquale Pillitteri：PostHog 遭攻击，329 个 OpenAI、Google 和 Anthropic API 密钥被盗 - Pasquale Pillit",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMk51X2xxdUE1RFhnYkNTWnZ5alJTR2Uwdm9rMTZFNVRPWTVPRDZPTC00Mk9Gc0t4dWRMMC1FbE1TZ0VPYXl1bGZkbEg1Z3hpMGFwQWJxV3NuTFRQLTFXUm8tTXBFU0JBdEZxeEx4U090NW94Z01zZjgyZ2JrV2xDRmtVSDgydw?oc=5"
+          },
+          {
+            "label": "PCWorld：ChatGPT’s new Skydive voice controls chew through a week’s usage in ho",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZVBuT3ZYU09vdVZ0eUtCSk11VU1WeEdXVHVQaERRNV80NTlzSjVRaE1fZ3Q5U1BsVDkyd281ZGpfakcwd1dLRV8xMDllcDNFbFE0eWZEdkZsaDV0U1ZCdkdnZVI4UXNpUDYtWmZNQ29YMks3X0VKNG56NGZsNEdGRWdJdTJYZ3Q1VHNLRVlZVEtGdXZ0U1Bod1NfVnlqczFFY0NhSEd1QVYzdkprMEFmZ3dMa2ZaSjA?oc=5"
+          }
+        ],
+        "source": "IBM",
+        "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb01JbXpGUDB2U2lydGRKcFE1aHJncXBycVVpMFJ1VTFiQm1oQWdGMzBMS050UVpuLWZqV2dRTFNQcUNNbzZweW5BTEdLb1QxMmVKU1ZsMFlXWnJYVVRkdHBIYWREbHpaLUZ0VWttMkpVSFNSQk5VcEFXX0hzQjJyLVZpV1RqMXlaQTNlNkpzX0xROEtIS2lZTXVHUQ?oc=5"
+      },
+      {
         "slug": "ai-guide-20261214-auto-1-bc8a6f",
         "title": "AI聊天记录被认定为淫秽物品，两名A",
         "category": "AI使用教程",
@@ -43695,6 +43869,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261216-auto-1-1bc00d",
+        "title": "NVIDIA Kumo-Labs T",
+        "category": "开源项目",
+        "date": "2026-12-16",
+        "summary": "NVIDIA Kumo-Labs TLP outperforms its TFM and LLM o",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "NVIDIA Kumo-Labs T 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "NVIDIA Kumo-Labs TLP outperforms its TFM and LLM o",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "NVIDIA Kumo-Labs TLP outperforms its TFM and LLM o",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "news.lavx.hu：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT1hHS0Q1Ui1TeVJTSnQ4bWt4UDQtM3JRekRFNjJSRGtSSE9udEU5LXFyQ1RjdlFtRUxjWEM1VzdTQlZsa1pTRkJXOEg3YTlreGg5ajRNOFU3Y1hJaWZrb1hqYkxab25ZNnVKVmJZaW80LS1ZbVd4TFlhODJtUVFCbHhTeEE4ZnpzWkh1RjUweTNjckJxMXcta2ZNUHRtbUlvSGdZVWtuZw?oc=5"
+          },
+          {
+            "label": "Michael West Media：China Syndrome. Who will help when AI agents go rogue? - Michael West ",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdmVsTW9TX1BBU01WWXFfWnBwOGptN29Eb0thNkk5OFk1a043X0tVZVV1cnhHNXJmV1ZHc0FPMzhBWF8xNENyTnhRRG93cXZmUUZhaThyaXN4MENrZlFwZjZRMzRhOWZjWmNMWkNGVmpTMnllb1llclBzSmZDbnk2SGZxUUp4d2M?oc=5"
+          },
+          {
+            "label": "OpenTools：AI tool updates, Dec 15 PM: Copilot code review Max and Adaptive go GA",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbVo1c0dNVHI3RWZmbldaWlRWU0xJMjlhME1IY3dnSkVYZWdqcW41cFBmLVd3M0xuNmhDMTBNS3ZZZmdlTmdUejE2NjFxOHpRVnJJTnpPRlVocHVVc3lPTlV0MDcwT3ZudHNtLWtjZl9acnZiSkZjaHI0MFlKd3dkdnd0bkx3enBSN1U1OGdLaVYwTEE?oc=5"
+          }
+        ],
+        "source": "news.lavx.hu",
+        "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT1hHS0Q1Ui1TeVJTSnQ4bWt4UDQtM3JRekRFNjJSRGtSSE9udEU5LXFyQ1RjdlFtRUxjWEM1VzdTQlZsa1pTRkJXOEg3YTlreGg5ajRNOFU3Y1hJaWZrb1hqYkxab25ZNnVKVmJZaW80LS1ZbVd4TFlhODJtUVFCbHhTeEE4ZnpzWkh1RjUweTNjckJxMXcta2ZNUHRtbUlvSGdZVWtuZw?oc=5"
+      },
+      {
+        "slug": "open-source-20261216-auto-2-832fdc",
+        "title": "China Syndrome. Wh",
+        "category": "开源项目",
+        "date": "2026-12-16",
+        "summary": "China Syndrome. Who will help when AI agents go ro",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "China Syndrome. Wh 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "China Syndrome. Who will help when AI agents go ro",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "China Syndrome. Who will help when AI agents go ro",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Michael West Media：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdmVsTW9TX1BBU01WWXFfWnBwOGptN29Eb0thNkk5OFk1a043X0tVZVV1cnhHNXJmV1ZHc0FPMzhBWF8xNENyTnhRRG93cXZmUUZhaThyaXN4MENrZlFwZjZRMzRhOWZjWmNMWkNGVmpTMnllb1llclBzSmZDbnk2SGZxUUp4d2M?oc=5"
+          },
+          {
+            "label": "news.lavx.hu：NVIDIA Kumo-Labs TLP outperforms its TFM and LLM on low-data classific",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT1hHS0Q1Ui1TeVJTSnQ4bWt4UDQtM3JRekRFNjJSRGtSSE9udEU5LXFyQ1RjdlFtRUxjWEM1VzdTQlZsa1pTRkJXOEg3YTlreGg5ajRNOFU3Y1hJaWZrb1hqYkxab25ZNnVKVmJZaW80LS1ZbVd4TFlhODJtUVFCbHhTeEE4ZnpzWkh1RjUweTNjckJxMXcta2ZNUHRtbUlvSGdZVWtuZw?oc=5"
+          },
+          {
+            "label": "OpenTools：AI tool updates, Dec 15 PM: Copilot code review Max and Adaptive go GA",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbVo1c0dNVHI3RWZmbldaWlRWU0xJMjlhME1IY3dnSkVYZWdqcW41cFBmLVd3M0xuNmhDMTBNS3ZZZmdlTmdUejE2NjFxOHpRVnJJTnpPRlVocHVVc3lPTlV0MDcwT3ZudHNtLWtjZl9acnZiSkZjaHI0MFlKd3dkdnd0bkx3enBSN1U1OGdLaVYwTEE?oc=5"
+          }
+        ],
+        "source": "Michael West Media",
+        "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdmVsTW9TX1BBU01WWXFfWnBwOGptN29Eb0thNkk5OFk1a043X0tVZVV1cnhHNXJmV1ZHc0FPMzhBWF8xNENyTnhRRG93cXZmUUZhaThyaXN4MENrZlFwZjZRMzRhOWZjWmNMWkNGVmpTMnllb1llclBzSmZDbnk2SGZxUUp4d2M?oc=5"
+      },
       {
         "slug": "open-source-20261214-auto-1-b22ae1",
         "title": "DeepSeek V4.1 Flas",
