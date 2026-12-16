@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261216-auto-1-d96cff",
+        "title": "Who Is the AI Fact",
+        "category": "AI新闻",
+        "date": "2026-12-16",
+        "summary": "Who Is the AI Factory Really Being Built For? Data",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Who Is the AI Fact 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Who Is the AI Factory Really Being Built For? Data",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Who Is the AI Factory Really Being Built For? Data",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Data Center Frontier：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa2ZtQ0dzZ0tSQWhMYUxxWjl2SE1WTm5zVlk4X1ZJcmZ5V2dRaDZzVEtLaEFJNmpQM2lGN3RlMV8xbzhzeWVMT1JPeUFZODduQ3RRTWNmS1plalZSekctZ3d2UkExMzNNT3VBQ0hOWGxnRHdHTFlzenRCMTVnOTNFc3NncUREYnN0cnk3LXgwOHZadG9kTWRxWnZ3OGlQYjVGazJ5akFjcHBtZld4d0MwSGthQXktUQ?oc=5"
+          },
+          {
+            "label": "MarketWatch：Inside the artificial-intelligence money loop: 97% of chip-makers’ rev",
+            "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZWZUaVJtM0h2Tm1RZnJJSzRCel9nT2Y4dVRGS0dvVWVLc3djbFVvcmpFZW1KWV9EQm5ObDVaZVg4THhUcGNob1MwbWdEdm53MF9mdmpkdHRnSE1NNnRIZmNYODVwMjdROUhkTUp6SS1hWVprLUExa0Zsay1WaElDREhaWEx2LVg5NEFmN3hMZVZuaUNpT3k0TlRSeFBSOVpiTE9qajlSSmI3VG5MY2ZKN0dla3E2MW0teDhRYkZCc0padFEzU0FoaWdFdzRwMzlCS0ZVSU9qQW5lZGlMNE81YXBmNnVxNGlYeG9maFEwNFpMSzNGbTBFTzVLMUlJVXFDNWU4Wg?oc=5"
+          },
+          {
+            "label": "STAT：GSK, hungry for data to fuel AI models of the immune system, strikes d",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zMWlnbVB6MWloN3A0VWVzUi1hNEZTYmkwdEkzNFloeUc0NC1uaXdsTWJtQi10bzc5TkFQbno3c1pEVlBwcWpoa1JqSUg3VWppYlg3U2dlRWQ3RmRvRWRvTk5aTUcxMlpMU0RyeUwzcVlXaWNST1JiRA?oc=5"
+          }
+        ],
+        "source": "Data Center Frontier",
+        "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa2ZtQ0dzZ0tSQWhMYUxxWjl2SE1WTm5zVlk4X1ZJcmZ5V2dRaDZzVEtLaEFJNmpQM2lGN3RlMV8xbzhzeWVMT1JPeUFZODduQ3RRTWNmS1plalZSekctZ3d2UkExMzNNT3VBQ0hOWGxnRHdHTFlzenRCMTVnOTNFc3NncUREYnN0cnk3LXgwOHZadG9kTWRxWnZ3OGlQYjVGazJ5akFjcHBtZld4d0MwSGthQXktUQ?oc=5"
+      },
+      {
+        "slug": "ai-news-20261216-auto-2-7abaa1",
+        "title": "Inside the artific",
+        "category": "AI新闻",
+        "date": "2026-12-16",
+        "summary": "Inside the artificial-intelligence money loop: 97%",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Inside the artific 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Inside the artificial-intelligence money loop: 97%",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Inside the artificial-intelligence money loop: 97%",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "MarketWatch：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZWZUaVJtM0h2Tm1RZnJJSzRCel9nT2Y4dVRGS0dvVWVLc3djbFVvcmpFZW1KWV9EQm5ObDVaZVg4THhUcGNob1MwbWdEdm53MF9mdmpkdHRnSE1NNnRIZmNYODVwMjdROUhkTUp6SS1hWVprLUExa0Zsay1WaElDREhaWEx2LVg5NEFmN3hMZVZuaUNpT3k0TlRSeFBSOVpiTE9qajlSSmI3VG5MY2ZKN0dla3E2MW0teDhRYkZCc0padFEzU0FoaWdFdzRwMzlCS0ZVSU9qQW5lZGlMNE81YXBmNnVxNGlYeG9maFEwNFpMSzNGbTBFTzVLMUlJVXFDNWU4Wg?oc=5"
+          },
+          {
+            "label": "Data Center Frontier：Who Is the AI Factory Really Being Built For? - Data Center Frontier",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa2ZtQ0dzZ0tSQWhMYUxxWjl2SE1WTm5zVlk4X1ZJcmZ5V2dRaDZzVEtLaEFJNmpQM2lGN3RlMV8xbzhzeWVMT1JPeUFZODduQ3RRTWNmS1plalZSekctZ3d2UkExMzNNT3VBQ0hOWGxnRHdHTFlzenRCMTVnOTNFc3NncUREYnN0cnk3LXgwOHZadG9kTWRxWnZ3OGlQYjVGazJ5akFjcHBtZld4d0MwSGthQXktUQ?oc=5"
+          },
+          {
+            "label": "STAT：GSK, hungry for data to fuel AI models of the immune system, strikes d",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zMWlnbVB6MWloN3A0VWVzUi1hNEZTYmkwdEkzNFloeUc0NC1uaXdsTWJtQi10bzc5TkFQbno3c1pEVlBwcWpoa1JqSUg3VWppYlg3U2dlRWQ3RmRvRWRvTk5aTUcxMlpMU0RyeUwzcVlXaWNST1JiRA?oc=5"
+          }
+        ],
+        "source": "MarketWatch",
+        "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZWZUaVJtM0h2Tm1RZnJJSzRCel9nT2Y4dVRGS0dvVWVLc3djbFVvcmpFZW1KWV9EQm5ObDVaZVg4THhUcGNob1MwbWdEdm53MF9mdmpkdHRnSE1NNnRIZmNYODVwMjdROUhkTUp6SS1hWVprLUExa0Zsay1WaElDREhaWEx2LVg5NEFmN3hMZVZuaUNpT3k0TlRSeFBSOVpiTE9qajlSSmI3VG5MY2ZKN0dla3E2MW0teDhRYkZCc0padFEzU0FoaWdFdzRwMzlCS0ZVSU9qQW5lZGlMNE81YXBmNnVxNGlYeG9maFEwNFpMSzNGbTBFTzVLMUlJVXFDNWU4Wg?oc=5"
+      },
+      {
         "slug": "ai-news-20261216-auto-1-6c857e",
         "title": "A new map of EU re",
         "category": "AI新闻",
@@ -29631,6 +29747,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261216-auto-1-1715ce",
+        "title": "AI发来购物清单，你会按“付款”吗？",
+        "category": "AI使用教程",
+        "date": "2026-12-16",
+        "summary": "AI发来购物清单，你会按“付款”吗？ ThePaper.cn",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "AI发来购物清单，你会按“付款”吗？ 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "AI发来购物清单，你会按“付款”吗？ ThePaper.cn",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "AI发来购物清单，你会按“付款”吗？ ThePaper.cn",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "ThePaper.cn：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VOVdlVlA1TDlsTllaX1J0TGlhNzFXaUd6QmpSTHJtcXJVakpWLWhXZ01WZjFLMlBZZHIzNDJNcTJwa19xMDQwWkRtSEdPNUt4MEJQSW1XbFFER29ickVGeQ?oc=5"
+          },
+          {
+            "label": "Fello AI：Best Free AI Video Generators 2026: Daily Credits Compared - Fello AI",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05R1VuQ3ZaMFdnZUJOZTVCc25ibHlfSWJIa0dfTHpabVlaVzdsUXVQeEhpY2VEQzd0b0pRV2dBQTFEUXB5MmVJemphaG1VWUFXY1VPblhOWlN1LUxZd0tn?oc=5"
+          },
+          {
+            "label": "LiveChennai：Vibe Coding Jobs in Chennai: Companies Hiring AI-Assisted Developers U",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qMHBPdzR4R1RkeDJVX1lZQ1ZScUUyMi1pRVJjdjJIbEtoOHFaOFhuRS1ZdXJJS3NxYWF3SkdpOFR6S3hxaHBZRXNJR2ZCTGsyVmtTTDNqaFRTb0s5RUtHMzYyQVZwd1ZENFVIcFBGQnZudw?oc=5"
+          }
+        ],
+        "source": "ThePaper.cn",
+        "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VOVdlVlA1TDlsTllaX1J0TGlhNzFXaUd6QmpSTHJtcXJVakpWLWhXZ01WZjFLMlBZZHIzNDJNcTJwa19xMDQwWkRtSEdPNUt4MEJQSW1XbFFER29ickVGeQ?oc=5"
+      },
+      {
         "slug": "ai-guide-20261216-auto-1-7b90aa",
         "title": "IBM expands tools",
         "category": "AI使用教程",
@@ -43869,6 +44043,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261216-auto-1-bb4620",
+        "title": "给5940亿开源模型戒掉说废话，Ba",
+        "category": "开源项目",
+        "date": "2026-12-16",
+        "summary": "给5940亿开源模型戒掉说废话，Baseten实验室开源Nibbling权重与强化学习配方 Bloc",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "给5940亿开源模型戒掉说废话，Ba 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "给5940亿开源模型戒掉说废话，Baseten实验室开源Nibbling权重与强化学习配方 Bloc",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "给5940亿开源模型戒掉说废话，Baseten实验室开源Nibbling权重与强化学习配方 Bloc",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "BlockBeats：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBRi00YUZGNnJMOEdRNW1QZ1NHYlFpT2w4T3RGcVY3a1BrN25QN0FSOVlISGlHZHBta3Z4bHpwMVhvVjZPeGZ5REwtT0hnSi1VM3JnSFln?oc=5"
+          },
+          {
+            "label": "36Kr：Former Google Chinese Female Engineer Leads 4-Person Team to Build 180",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtNWFpWXFkeVdEUnliUHlMTGpqeUtnaDhMSUd1Y0J6M0d5aW1lNUVxVTJRTnM3S1A5dFNSdmdNSjNlRm1zN2NxUmpOTGtKSGFKQ2xF?oc=5"
+          },
+          {
+            "label": "Sohu：实测美团Tabbit：AI浏览器是不是伪命题？ - Sohu",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQVM1QWpkUHlhQ1ZQSzd0ZW1Db0hFeVVRTHZVTzlmOGI4UUNEN0FESjBPWC1ZTFk5RHhxeVlpbzdtU2o4R01uVTduMW9QNnpoSEVOaDFDTHZuX2FBSFJlSThqU1FOQV9wdDhZTDBmcmxMaDFFejBKVk1PTHcyQUJHX3R5elZPTGEy?oc=5"
+          }
+        ],
+        "source": "BlockBeats",
+        "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBRi00YUZGNnJMOEdRNW1QZ1NHYlFpT2w4T3RGcVY3a1BrN25QN0FSOVlISGlHZHBta3Z4bHpwMVhvVjZPeGZ5REwtT0hnSi1VM3JnSFln?oc=5"
+      },
+      {
+        "slug": "open-source-20261216-auto-2-43acb4",
+        "title": "Former Google Chin",
+        "category": "开源项目",
+        "date": "2026-12-16",
+        "summary": "Former Google Chinese Female Engineer Leads 4-Pers",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Former Google Chin 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Former Google Chinese Female Engineer Leads 4-Pers",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Former Google Chinese Female Engineer Leads 4-Pers",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "36Kr：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtNWFpWXFkeVdEUnliUHlMTGpqeUtnaDhMSUd1Y0J6M0d5aW1lNUVxVTJRTnM3S1A5dFNSdmdNSjNlRm1zN2NxUmpOTGtKSGFKQ2xF?oc=5"
+          },
+          {
+            "label": "BlockBeats：给5940亿开源模型戒掉说废话，Baseten实验室开源Nibbling权重与强化学习配方 - BlockBeats",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBRi00YUZGNnJMOEdRNW1QZ1NHYlFpT2w4T3RGcVY3a1BrN25QN0FSOVlISGlHZHBta3Z4bHpwMVhvVjZPeGZ5REwtT0hnSi1VM3JnSFln?oc=5"
+          },
+          {
+            "label": "Sohu：实测美团Tabbit：AI浏览器是不是伪命题？ - Sohu",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQVM1QWpkUHlhQ1ZQSzd0ZW1Db0hFeVVRTHZVTzlmOGI4UUNEN0FESjBPWC1ZTFk5RHhxeVlpbzdtU2o4R01uVTduMW9QNnpoSEVOaDFDTHZuX2FBSFJlSThqU1FOQV9wdDhZTDBmcmxMaDFFejBKVk1PTHcyQUJHX3R5elZPTGEy?oc=5"
+          }
+        ],
+        "source": "36Kr",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtNWFpWXFkeVdEUnliUHlMTGpqeUtnaDhMSUd1Y0J6M0d5aW1lNUVxVTJRTnM3S1A5dFNSdmdNSjNlRm1zN2NxUmpOTGtKSGFKQ2xF?oc=5"
+      },
       {
         "slug": "open-source-20261216-auto-1-1bc00d",
         "title": "NVIDIA Kumo-Labs T",
