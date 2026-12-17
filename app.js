@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261217-auto-1-cae47c",
+        "title": "The AI gap is most",
+        "category": "AI新闻",
+        "date": "2026-12-17",
+        "summary": "The AI gap is mostly an internet gap, Google's 60m",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "The AI gap is most 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "The AI gap is mostly an internet gap, Google's 60m",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "The AI gap is mostly an internet gap, Google's 60m",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "PPC Land：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVERSMkp1eFo0WFEtSGpRZXpXYzFMaXpWUDJCRGhIWWI3alhjRVh6TjAyV0o3RUEtMW53NUl1NU42T3JUTWp5UXl5dE1UcUNEX0Y2NEdYUVp6TnNKdTR2U3ItWlZaVkJTa2FrQjdMQWlhNVdxWWw3Ni1YMlJicFlwY0pkNXVjUUIwbEJmMFFzbHo?oc=5"
+          },
+          {
+            "label": "TERI：Can Artificial Intelligence Predict Where Restoration Will Fail? - TER",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLW1FSV9VNEFFWVZNRUtJS0J5SkZfZVl3Y29Fc3lUakpDVW5iakZ1VWZzUFpTdy0wTTdvM3hNYml3NFVRN2xmNm5OUm5TQ0VQQWVBY20yWldvZnlFN3A3TmtRS1gxaDViYlI4M1g2V2R1MWk2RmhGVThwRXJaV3dCVW9YWUlvc0pMenlxaHJReXlTU1VaZm5aeERR?oc=5"
+          },
+          {
+            "label": "中华网：AI无界 · 创未来｜2026 TMA盛典圆满举办，共绘智能时代营销增长新图景 - 中华网",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14V1hDWndtemVEMjBseW10aVNRN3pyMktYVzZ2ZFhUVUJQQ1lPZXMtSVhUTWJFWlN2VTM1eTlJV1h6bGhpRXhNTUotUk1zNGxyaEIyR3hyaVM2bmM4TlZxVnFSYXFIeTY1eVZnNQ?oc=5"
+          }
+        ],
+        "source": "PPC Land",
+        "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVERSMkp1eFo0WFEtSGpRZXpXYzFMaXpWUDJCRGhIWWI3alhjRVh6TjAyV0o3RUEtMW53NUl1NU42T3JUTWp5UXl5dE1UcUNEX0Y2NEdYUVp6TnNKdTR2U3ItWlZaVkJTa2FrQjdMQWlhNVdxWWw3Ni1YMlJicFlwY0pkNXVjUUIwbEJmMFFzbHo?oc=5"
+      },
+      {
+        "slug": "ai-news-20261217-auto-2-9c69ff",
+        "title": "Can Artificial Int",
+        "category": "AI新闻",
+        "date": "2026-12-17",
+        "summary": "Can Artificial Intelligence Predict Where Restorat",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Can Artificial Int 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Can Artificial Intelligence Predict Where Restorat",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Can Artificial Intelligence Predict Where Restorat",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "TERI：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLW1FSV9VNEFFWVZNRUtJS0J5SkZfZVl3Y29Fc3lUakpDVW5iakZ1VWZzUFpTdy0wTTdvM3hNYml3NFVRN2xmNm5OUm5TQ0VQQWVBY20yWldvZnlFN3A3TmtRS1gxaDViYlI4M1g2V2R1MWk2RmhGVThwRXJaV3dCVW9YWUlvc0pMenlxaHJReXlTU1VaZm5aeERR?oc=5"
+          },
+          {
+            "label": "PPC Land：The AI gap is mostly an internet gap, Google's 60m interactions sugges",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVERSMkp1eFo0WFEtSGpRZXpXYzFMaXpWUDJCRGhIWWI3alhjRVh6TjAyV0o3RUEtMW53NUl1NU42T3JUTWp5UXl5dE1UcUNEX0Y2NEdYUVp6TnNKdTR2U3ItWlZaVkJTa2FrQjdMQWlhNVdxWWw3Ni1YMlJicFlwY0pkNXVjUUIwbEJmMFFzbHo?oc=5"
+          },
+          {
+            "label": "中华网：AI无界 · 创未来｜2026 TMA盛典圆满举办，共绘智能时代营销增长新图景 - 中华网",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14V1hDWndtemVEMjBseW10aVNRN3pyMktYVzZ2ZFhUVUJQQ1lPZXMtSVhUTWJFWlN2VTM1eTlJV1h6bGhpRXhNTUotUk1zNGxyaEIyR3hyaVM2bmM4TlZxVnFSYXFIeTY1eVZnNQ?oc=5"
+          }
+        ],
+        "source": "TERI",
+        "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLW1FSV9VNEFFWVZNRUtJS0J5SkZfZVl3Y29Fc3lUakpDVW5iakZ1VWZzUFpTdy0wTTdvM3hNYml3NFVRN2xmNm5OUm5TQ0VQQWVBY20yWldvZnlFN3A3TmtRS1gxaDViYlI4M1g2V2R1MWk2RmhGVThwRXJaV3dCVW9YWUlvc0pMenlxaHJReXlTU1VaZm5aeERR?oc=5"
+      },
+      {
         "slug": "ai-news-20261216-auto-1-d96cff",
         "title": "Who Is the AI Fact",
         "category": "AI新闻",
@@ -29747,6 +29863,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261217-auto-1-d30fd3",
+        "title": "36氪AI测评开启圈子达人招募：七个",
+        "category": "AI使用教程",
+        "date": "2026-12-17",
+        "summary": "36氪AI测评开启圈子达人招募：七个AI圈子，把真正用AI的人聚起来 rceo.cn",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "36氪AI测评开启圈子达人招募：七个 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "36氪AI测评开启圈子达人招募：七个AI圈子，把真正用AI的人聚起来 rceo.cn",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "36氪AI测评开启圈子达人招募：七个AI圈子，把真正用AI的人聚起来 rceo.cn",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "rceo.cn：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1VQ0Jpd2VPSC13Y2s2Yl9ZVVRzeWQ0dzFMMXVmZ2JGeWN2SEVYTWxJdndicV9BRDgweUNVSVJPNA?oc=5"
+          },
+          {
+            "label": "中华网：Photoshop 是什么 Photoshop 教程及新版中文版下载介绍 - 中华网",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03YThzVFJZbW1kQXEzMlotbVBFSHNGNkVkc1pIOThMTXJ6Z2V0NTBnT2ZqLU9Fc1BLR1YyUHBhUHpUdmdJczZDekl5TVhDMjM3cm1XR0YxSW82SExwTjdCNFF5R2lQYlU?oc=5"
+          },
+          {
+            "label": "Eurasia Review：Beyond The AI Hype In The Workplace – Analysis - Eurasia Review",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM2tZVWJoNklSTmFTeTNmVGVOUWNhVjJ4eFpmQ1NhOHlKb0t3MEJuMUpIZGFwSXBWRjVYMk9iR1BubHZ4Wm5KSlFpUEdlX3NVeUt5bFp2MkJ1NzU0TndGMEg3c2NPT2laWkptVkpaeWVndERNVEFEcjBPVFY3aGxqVWZUcGd4NXN3R0tCSg?oc=5"
+          }
+        ],
+        "source": "rceo.cn",
+        "source_url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1VQ0Jpd2VPSC13Y2s2Yl9ZVVRzeWQ0dzFMMXVmZ2JGeWN2SEVYTWxJdndicV9BRDgweUNVSVJPNA?oc=5"
+      },
+      {
         "slug": "ai-guide-20261216-auto-1-1715ce",
         "title": "AI发来购物清单，你会按“付款”吗？",
         "category": "AI使用教程",
@@ -44043,6 +44217,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261217-auto-1-23146b",
+        "title": "Perplexity release",
+        "category": "开源项目",
+        "date": "2026-12-17",
+        "summary": "Perplexity releases Hydra 1 Flash with open weight",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Perplexity release 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Perplexity releases Hydra 1 Flash with open weight",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Perplexity releases Hydra 1 Flash with open weight",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Superpower Daily：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT3JZZ2RyMFZTSVpfMFlHRlU4dWpMTjM3MVowb0NKb01VbVNZaWE2VjdyTnJBUmpYMjF0RzNkUXhHTjdranFVd09BeFlEdWpiMHFJNXIwWmllYURIb1VNVVNBQVRERE0zRzZ0Y05RNm1fZUVMZ2QwVmJHOS1fSVNiTTBmM0JXWVpEaExEV3Y4Mjh5YTZyaGdIaDEyeGc4TTFybDM1VmJfUjFhUEc5MzdUU2dvQVZEbmppcUJYMA?oc=5"
+          },
+          {
+            "label": "news.lavx.hu：Redis attackers stole credentials and 8.4 MB of backups from 26 databa",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUjBRaFREeUhJVHpnNThhUnlBNndIa0ZSdmFBaDNtQUlTMlpEYmk3UHVYQnl3c3g1WUpuQkN3OVRQVnZYR2x5NUcwaEZPUVcwemJEbGhmX0ZQcjBEMHNoUnEyN213MlNfYlM5REVDZkY3eHZhMWJtb2k3YTJSS3BURDlvdGxZbmJUTWM4UWc4dy1RdVpTSUhDQ01OdjhSXzVKT1ZjQw?oc=5"
+          },
+          {
+            "label": "Online Tech Tips：Geardox launches as an open-source DOS emulator with game-specific PC ",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMXFqNlBaYUt3Rk5zQnR2Rld5VXhUNGtBd0dWZ1h0aHlSZkdtb0ZBSzZTcDN1N3lrdmtDRm5iZ1V4MEMwM3UtS045LVNpSDNhbkpLU3BzLVpuQWprNGpQVXBEeXJIY3lTdHo3bWVkdG5sWW1sRERuTmFJdnFfdXlvZ1pXclNoTEtybEw3ZW5uaWhRMWd0S2psNWQ2a2JvTGs?oc=5"
+          }
+        ],
+        "source": "Superpower Daily",
+        "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT3JZZ2RyMFZTSVpfMFlHRlU4dWpMTjM3MVowb0NKb01VbVNZaWE2VjdyTnJBUmpYMjF0RzNkUXhHTjdranFVd09BeFlEdWpiMHFJNXIwWmllYURIb1VNVVNBQVRERE0zRzZ0Y05RNm1fZUVMZ2QwVmJHOS1fSVNiTTBmM0JXWVpEaExEV3Y4Mjh5YTZyaGdIaDEyeGc4TTFybDM1VmJfUjFhUEc5MzdUU2dvQVZEbmppcUJYMA?oc=5"
+      },
+      {
+        "slug": "open-source-20261217-auto-2-303e21",
+        "title": "Redis attackers st",
+        "category": "开源项目",
+        "date": "2026-12-17",
+        "summary": "Redis attackers stole credentials and 8.4 MB of ba",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Redis attackers st 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Redis attackers stole credentials and 8.4 MB of ba",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Redis attackers stole credentials and 8.4 MB of ba",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "news.lavx.hu：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUjBRaFREeUhJVHpnNThhUnlBNndIa0ZSdmFBaDNtQUlTMlpEYmk3UHVYQnl3c3g1WUpuQkN3OVRQVnZYR2x5NUcwaEZPUVcwemJEbGhmX0ZQcjBEMHNoUnEyN213MlNfYlM5REVDZkY3eHZhMWJtb2k3YTJSS3BURDlvdGxZbmJUTWM4UWc4dy1RdVpTSUhDQ01OdjhSXzVKT1ZjQw?oc=5"
+          },
+          {
+            "label": "Superpower Daily：Perplexity releases Hydra 1 Flash with open weights and tools for rese",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT3JZZ2RyMFZTSVpfMFlHRlU4dWpMTjM3MVowb0NKb01VbVNZaWE2VjdyTnJBUmpYMjF0RzNkUXhHTjdranFVd09BeFlEdWpiMHFJNXIwWmllYURIb1VNVVNBQVRERE0zRzZ0Y05RNm1fZUVMZ2QwVmJHOS1fSVNiTTBmM0JXWVpEaExEV3Y4Mjh5YTZyaGdIaDEyeGc4TTFybDM1VmJfUjFhUEc5MzdUU2dvQVZEbmppcUJYMA?oc=5"
+          },
+          {
+            "label": "Online Tech Tips：Geardox launches as an open-source DOS emulator with game-specific PC ",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMXFqNlBaYUt3Rk5zQnR2Rld5VXhUNGtBd0dWZ1h0aHlSZkdtb0ZBSzZTcDN1N3lrdmtDRm5iZ1V4MEMwM3UtS045LVNpSDNhbkpLU3BzLVpuQWprNGpQVXBEeXJIY3lTdHo3bWVkdG5sWW1sRERuTmFJdnFfdXlvZ1pXclNoTEtybEw3ZW5uaWhRMWd0S2psNWQ2a2JvTGs?oc=5"
+          }
+        ],
+        "source": "news.lavx.hu",
+        "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUjBRaFREeUhJVHpnNThhUnlBNndIa0ZSdmFBaDNtQUlTMlpEYmk3UHVYQnl3c3g1WUpuQkN3OVRQVnZYR2x5NUcwaEZPUVcwemJEbGhmX0ZQcjBEMHNoUnEyN213MlNfYlM5REVDZkY3eHZhMWJtb2k3YTJSS3BURDlvdGxZbmJUTWM4UWc4dy1RdVpTSUhDQ01OdjhSXzVKT1ZjQw?oc=5"
+      },
       {
         "slug": "open-source-20261216-auto-1-bb4620",
         "title": "给5940亿开源模型戒掉说废话，Ba",
