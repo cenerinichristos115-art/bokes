@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261218-auto-1-076c10",
+        "title": "Meet the new Gemin",
+        "category": "AI新闻",
+        "date": "2026-12-18",
+        "summary": "Meet the new Gemini agent, built to stay steps ahe",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Meet the new Gemin 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Meet the new Gemini agent, built to stay steps ahe",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Meet the new Gemini agent, built to stay steps ahe",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "blog.google：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5"
+          },
+          {
+            "label": "Reuters：EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory s",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5"
+          },
+          {
+            "label": "AgeClub：从脑机接口到人工智能：武汉城投·银发科技产业园锚定未来产业，诚邀科技先锋入驻 - AgeClub",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxck1RS0pucFVDdmRPMHNndEQ1TW11UzJZNGV3ZFlnSDhodzNmZllXQ1VyNGFLd2JVMW1hWkw3MUZmX3hVbjRVRGI2dTNDNVNZb1haalA1UQ?oc=5"
+          }
+        ],
+        "source": "blog.google",
+        "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5"
+      },
+      {
+        "slug": "ai-news-20261218-auto-2-31ac76",
+        "title": "EXCLUSIVE: Huawei",
+        "category": "AI新闻",
+        "date": "2026-12-18",
+        "summary": "EXCLUSIVE: Huawei targets over 2 million AI chips",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "EXCLUSIVE: Huawei 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "EXCLUSIVE: Huawei targets over 2 million AI chips",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "EXCLUSIVE: Huawei targets over 2 million AI chips",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Reuters：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5"
+          },
+          {
+            "label": "blog.google：Meet the new Gemini agent, built to stay steps ahead - blog.google",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5"
+          },
+          {
+            "label": "AgeClub：从脑机接口到人工智能：武汉城投·银发科技产业园锚定未来产业，诚邀科技先锋入驻 - AgeClub",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxck1RS0pucFVDdmRPMHNndEQ1TW11UzJZNGV3ZFlnSDhodzNmZllXQ1VyNGFLd2JVMW1hWkw3MUZmX3hVbjRVRGI2dTNDNVNZb1haalA1UQ?oc=5"
+          }
+        ],
+        "source": "Reuters",
+        "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5"
+      },
+      {
         "slug": "ai-news-20261217-auto-1-cae47c",
         "title": "The AI gap is most",
         "category": "AI新闻",
@@ -29863,6 +29979,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261218-auto-1-6ae695",
+        "title": "Rising Star: Anubh",
+        "category": "AI使用教程",
+        "date": "2026-12-18",
+        "summary": "Rising Star: Anubha Jain on choosing assignments s",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Rising Star: Anubh 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Rising Star: Anubha Jain on choosing assignments s",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Rising Star: Anubha Jain on choosing assignments s",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "HR Katha：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRnZpNnJfUm9ITjN5enhrVV9kTzBBclFva09wRmNUeEtOeU1uU2NrcVNLR1FpdVpzZVNDWG9CcUxKa1FfZjYtZWhQRmFlZURSbjVYM1k1TVd4TTZQT25MOWVfbXNMTm1rUmNSWFhnaTJNZzRTMmpvNE1zQVhYMkk1c2ZaSFFqZDl4bjhPUHV4dTN1LWxDUUZyb05rRkNLeUwtNHJiS2dwaFdRamN6YkFHRFNycXBhOGhGakN2UFRESQ?oc=5"
+          },
+          {
+            "label": "爱范儿：2026 年度单词：AI 时代，我们更需要「能动性」 - 爱范儿",
+            "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1NUWNXQm05TWdYVUJveE9abGl6YUR0WEFKLWFtRGVDUGJGTndfSWFVWjM3NEdKWGVZSVBocTQ1WGJZWG8?oc=5"
+          },
+          {
+            "label": "手机新浪网：告别重复提示词：Gemini技能打造专属AI工作流 - 手机新浪网",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1feVJFZ1VQSU9YcEhwQjI2WW9hakxzY1Y2QXlhbkN3WERFcmxGaWlPWnlKSHlNM3JmU2tQOTl5dUpaSExjV01fbUNwRUotQ0xwNmF5aDVCSXl4SEc3Q3E2TlBYeFRvbnRWb29XZ1NMaks?oc=5"
+          }
+        ],
+        "source": "HR Katha",
+        "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRnZpNnJfUm9ITjN5enhrVV9kTzBBclFva09wRmNUeEtOeU1uU2NrcVNLR1FpdVpzZVNDWG9CcUxKa1FfZjYtZWhQRmFlZURSbjVYM1k1TVd4TTZQT25MOWVfbXNMTm1rUmNSWFhnaTJNZzRTMmpvNE1zQVhYMkk1c2ZaSFFqZDl4bjhPUHV4dTN1LWxDUUZyb05rRkNLeUwtNHJiS2dwaFdRamN6YkFHRFNycXBhOGhGakN2UFRESQ?oc=5"
+      },
+      {
         "slug": "ai-guide-20261217-auto-1-d30fd3",
         "title": "36氪AI测评开启圈子达人招募：七个",
         "category": "AI使用教程",
@@ -44217,6 +44391,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261218-auto-1-efe294",
+        "title": "BharatGen launches",
+        "category": "开源项目",
+        "date": "2026-12-18",
+        "summary": "BharatGen launches open-weight AI model for multil",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "BharatGen launches 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "BharatGen launches open-weight AI model for multil",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "BharatGen launches open-weight AI model for multil",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "DQ：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaWRfelFxbjlTR1l1TndNVGM3cGw3TFpIWlpkMUhYWWZTMDFQOXJOWW5tZ0Q5UnE5bWNaNHN1Wmh3b1RkQmZrNHhVcFBIS0lsZGdSVXZMLVB4cFlJLUpXOUdiTlZ3WEFrOHJFcHhWa3RJWGNCR2pIVnZBbXRxWTZOaUlLMkI0QW5sTElZY2s2OENWZVFESzZSSU52WG5oNGVwbVVoSjdraXQ5ZXdE0gGsAUFVX3lxTFBpZF96UXFuOVNHWXVOd01UYzdwbDdMWkhaWmQxSFhZZlMwMVA5ck5Zbm1nRDlScTltY1o0c3VaaHdvVGRCZms0eFVwUEhLSWxkZ1JVdkwtUHhwWUktSlc5R2JOVndYQWs4ckVweFZrdElYY0JHakhWdkFtdHFZNk5pSUsyQjRBbmxMSVljazY4Q1ZlUURLNlJJTnZYbmg0ZXBtVWhKN2tpdDlld0Q?oc=5"
+          },
+          {
+            "label": "CSDN：“开源开放，共创Agent AI新时代”论坛举行 - CSDN",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rQ1dNdEtIQ3dsOW40bE40eUNHa2FTUFJCYU1tbDg2MG5idVVpRUxRWHhoZTZxUW9lS25YRlkzLUo1WjhHUkJIcHd5NUF1YWhUcWpyNk40TzR4SGZwZEE?oc=5"
+          },
+          {
+            "label": "PANews：Principia Research: 从 Psyche 到 Hermes Agent，Nous Research 的去 Web3 化 - ",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTVozVnVfNTVXNVAwTlBnTlhpS1Y1RFd1Q2JJblhocXZJSGxHcXNkbGM1WWtFbEsweGNMZFp3bFU2R3pTRF8tOGY0OGdOY3hLeFoyU0lkZ1lQNGY3NE90WEZ5SEowc0JrR0tFaTZkTzgtMVZ1ZGxId1JGSjktMDQtaEdWWjJlQQ?oc=5"
+          }
+        ],
+        "source": "DQ",
+        "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaWRfelFxbjlTR1l1TndNVGM3cGw3TFpIWlpkMUhYWWZTMDFQOXJOWW5tZ0Q5UnE5bWNaNHN1Wmh3b1RkQmZrNHhVcFBIS0lsZGdSVXZMLVB4cFlJLUpXOUdiTlZ3WEFrOHJFcHhWa3RJWGNCR2pIVnZBbXRxWTZOaUlLMkI0QW5sTElZY2s2OENWZVFESzZSSU52WG5oNGVwbVVoSjdraXQ5ZXdE0gGsAUFVX3lxTFBpZF96UXFuOVNHWXVOd01UYzdwbDdMWkhaWmQxSFhZZlMwMVA5ck5Zbm1nRDlScTltY1o0c3VaaHdvVGRCZms0eFVwUEhLSWxkZ1JVdkwtUHhwWUktSlc5R2JOVndYQWs4ckVweFZrdElYY0JHakhWdkFtdHFZNk5pSUsyQjRBbmxMSVljazY4Q1ZlUURLNlJJTnZYbmg0ZXBtVWhKN2tpdDlld0Q?oc=5"
+      },
+      {
+        "slug": "open-source-20261218-auto-2-01c864",
+        "title": "“开源开放，共创Agent AI新时",
+        "category": "开源项目",
+        "date": "2026-12-18",
+        "summary": "“开源开放，共创Agent AI新时代”论坛举行 CSDN",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "“开源开放，共创Agent AI新时 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "“开源开放，共创Agent AI新时代”论坛举行 CSDN",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "“开源开放，共创Agent AI新时代”论坛举行 CSDN",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "CSDN：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rQ1dNdEtIQ3dsOW40bE40eUNHa2FTUFJCYU1tbDg2MG5idVVpRUxRWHhoZTZxUW9lS25YRlkzLUo1WjhHUkJIcHd5NUF1YWhUcWpyNk40TzR4SGZwZEE?oc=5"
+          },
+          {
+            "label": "DQ：BharatGen launches open-weight AI model for multilingual search - DQ",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaWRfelFxbjlTR1l1TndNVGM3cGw3TFpIWlpkMUhYWWZTMDFQOXJOWW5tZ0Q5UnE5bWNaNHN1Wmh3b1RkQmZrNHhVcFBIS0lsZGdSVXZMLVB4cFlJLUpXOUdiTlZ3WEFrOHJFcHhWa3RJWGNCR2pIVnZBbXRxWTZOaUlLMkI0QW5sTElZY2s2OENWZVFESzZSSU52WG5oNGVwbVVoSjdraXQ5ZXdE0gGsAUFVX3lxTFBpZF96UXFuOVNHWXVOd01UYzdwbDdMWkhaWmQxSFhZZlMwMVA5ck5Zbm1nRDlScTltY1o0c3VaaHdvVGRCZms0eFVwUEhLSWxkZ1JVdkwtUHhwWUktSlc5R2JOVndYQWs4ckVweFZrdElYY0JHakhWdkFtdHFZNk5pSUsyQjRBbmxMSVljazY4Q1ZlUURLNlJJTnZYbmg0ZXBtVWhKN2tpdDlld0Q?oc=5"
+          },
+          {
+            "label": "PANews：Principia Research: 从 Psyche 到 Hermes Agent，Nous Research 的去 Web3 化 - ",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTVozVnVfNTVXNVAwTlBnTlhpS1Y1RFd1Q2JJblhocXZJSGxHcXNkbGM1WWtFbEsweGNMZFp3bFU2R3pTRF8tOGY0OGdOY3hLeFoyU0lkZ1lQNGY3NE90WEZ5SEowc0JrR0tFaTZkTzgtMVZ1ZGxId1JGSjktMDQtaEdWWjJlQQ?oc=5"
+          }
+        ],
+        "source": "CSDN",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rQ1dNdEtIQ3dsOW40bE40eUNHa2FTUFJCYU1tbDg2MG5idVVpRUxRWHhoZTZxUW9lS25YRlkzLUo1WjhHUkJIcHd5NUF1YWhUcWpyNk40TzR4SGZwZEE?oc=5"
+      },
       {
         "slug": "open-source-20261217-auto-1-23146b",
         "title": "Perplexity release",
