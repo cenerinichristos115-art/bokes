@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261219-auto-1-0031fb",
+        "title": "Artificial intelli",
+        "category": "AI新闻",
+        "date": "2026-12-19",
+        "summary": "Artificial intelligence breaks into the treasures",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Artificial intelli 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Artificial intelligence breaks into the treasures",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Artificial intelligence breaks into the treasures",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "صوت الإمارات：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOXzVaVXlqOU9DWTZmUm5vQjZWWjZYeWhFWkY5dmwwMzhFVTFjVW5PLUJBOHpybkd2UTlFZW13SGlCRGZYS1dHWWpMUTc2RlFfVGhycmlUTGtIQmtXa0RZNkszb3lBSkVObXo5UXctSU41MzY0aTlXb1FIMnRIdVR4WkhHSHRNNXBsbkI2YzBRcktEYlhYZDJFeWVXSkJoOXVEVlJTYUJYWEdXSE9FUzQ0N2s5UXVQMFh5MkdIT2lsWWtLV0VPYjU4dUxHM21aNTkyeDZCM0dIM2Z1bHRkclBRbS1CMjU4TWFVR1NkYU0tMTRXSHJTTE1OLUx4Rkg?oc=5"
+          },
+          {
+            "label": "ABC News - Breaking News, Latest News and Videos：Why does Nvidia matter? It's a pillar of the AI industry, Wall Street ",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaFZ3R3pGZnEtS1JtamxzbVVGTmdKRlQtRGZxWlJQXzVUN0dZZmlfY21lSGtfN1QwMXNrcGxZU1NmVVdOMWlNMHF6SDJyYnJsNi1SbmV4MGdIUTRhTUJGYW1RVHpYeDZDYWExd1JmRG04Zjl1bnhTbTFxSG5wU2dQUlBGNjQyRm5mN3BwZGdFVnYzdUw40gGaAUFVX3lxTFA3Unp3ZDlYaHV2eHJQV0ZhNkcwYjlkbHFCSmNLcmQ0WERVWFl3Q3g1ZHFhTFF4N3dTRG1jXzluVUVlUjhjQ0xCWmFFQ1N0ZXpVWWVhRDFXNFlUNUN3RlkycjdJVk43aDFlaGFRNlozV1ZJZjZJQm1sZU1MU0VmYUFad2k0aHpITDMyVHNGekc2Q191LVRuQ21uX2c?oc=5"
+          },
+          {
+            "label": "FourWeekMBA：Anthropic’s Hidden Frontier: Next Opus to Block 5 AI Areas - FourWeekM",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObUMwd19xdTdpN1JRNXBNZFNDMlYwZE03Vm1pU2VsazI1MDNfcFVITGM4Tk9EMm9oMjQ5Qks2QXNUazBFeFQ1T3FyMHFoVU1ObkZxMEsyRHM2bE1mQ3hxdGcwVlFWNmxLQWcyQ2hLUUYzV1IzaWdVNDRCRGVFenM3ZGNVQVNvaUZNcXFKZg?oc=5"
+          }
+        ],
+        "source": "صوت الإمارات",
+        "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOXzVaVXlqOU9DWTZmUm5vQjZWWjZYeWhFWkY5dmwwMzhFVTFjVW5PLUJBOHpybkd2UTlFZW13SGlCRGZYS1dHWWpMUTc2RlFfVGhycmlUTGtIQmtXa0RZNkszb3lBSkVObXo5UXctSU41MzY0aTlXb1FIMnRIdVR4WkhHSHRNNXBsbkI2YzBRcktEYlhYZDJFeWVXSkJoOXVEVlJTYUJYWEdXSE9FUzQ0N2s5UXVQMFh5MkdIT2lsWWtLV0VPYjU4dUxHM21aNTkyeDZCM0dIM2Z1bHRkclBRbS1CMjU4TWFVR1NkYU0tMTRXSHJTTE1OLUx4Rkg?oc=5"
+      },
+      {
+        "slug": "ai-news-20261219-auto-2-04b1e5",
+        "title": "Why does Nvidia ma",
+        "category": "AI新闻",
+        "date": "2026-12-19",
+        "summary": "Why does Nvidia matter? It's a pillar of the AI in",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Why does Nvidia ma 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Why does Nvidia matter? It's a pillar of the AI in",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Why does Nvidia matter? It's a pillar of the AI in",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "ABC News - Breaking News, Latest News an：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaFZ3R3pGZnEtS1JtamxzbVVGTmdKRlQtRGZxWlJQXzVUN0dZZmlfY21lSGtfN1QwMXNrcGxZU1NmVVdOMWlNMHF6SDJyYnJsNi1SbmV4MGdIUTRhTUJGYW1RVHpYeDZDYWExd1JmRG04Zjl1bnhTbTFxSG5wU2dQUlBGNjQyRm5mN3BwZGdFVnYzdUw40gGaAUFVX3lxTFA3Unp3ZDlYaHV2eHJQV0ZhNkcwYjlkbHFCSmNLcmQ0WERVWFl3Q3g1ZHFhTFF4N3dTRG1jXzluVUVlUjhjQ0xCWmFFQ1N0ZXpVWWVhRDFXNFlUNUN3RlkycjdJVk43aDFlaGFRNlozV1ZJZjZJQm1sZU1MU0VmYUFad2k0aHpITDMyVHNGekc2Q191LVRuQ21uX2c?oc=5"
+          },
+          {
+            "label": "صوت الإمارات：Artificial intelligence breaks into the treasures of Arab heritage.. C",
+            "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOXzVaVXlqOU9DWTZmUm5vQjZWWjZYeWhFWkY5dmwwMzhFVTFjVW5PLUJBOHpybkd2UTlFZW13SGlCRGZYS1dHWWpMUTc2RlFfVGhycmlUTGtIQmtXa0RZNkszb3lBSkVObXo5UXctSU41MzY0aTlXb1FIMnRIdVR4WkhHSHRNNXBsbkI2YzBRcktEYlhYZDJFeWVXSkJoOXVEVlJTYUJYWEdXSE9FUzQ0N2s5UXVQMFh5MkdIT2lsWWtLV0VPYjU4dUxHM21aNTkyeDZCM0dIM2Z1bHRkclBRbS1CMjU4TWFVR1NkYU0tMTRXSHJTTE1OLUx4Rkg?oc=5"
+          },
+          {
+            "label": "FourWeekMBA：Anthropic’s Hidden Frontier: Next Opus to Block 5 AI Areas - FourWeekM",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObUMwd19xdTdpN1JRNXBNZFNDMlYwZE03Vm1pU2VsazI1MDNfcFVITGM4Tk9EMm9oMjQ5Qks2QXNUazBFeFQ1T3FyMHFoVU1ObkZxMEsyRHM2bE1mQ3hxdGcwVlFWNmxLQWcyQ2hLUUYzV1IzaWdVNDRCRGVFenM3ZGNVQVNvaUZNcXFKZg?oc=5"
+          }
+        ],
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaFZ3R3pGZnEtS1JtamxzbVVGTmdKRlQtRGZxWlJQXzVUN0dZZmlfY21lSGtfN1QwMXNrcGxZU1NmVVdOMWlNMHF6SDJyYnJsNi1SbmV4MGdIUTRhTUJGYW1RVHpYeDZDYWExd1JmRG04Zjl1bnhTbTFxSG5wU2dQUlBGNjQyRm5mN3BwZGdFVnYzdUw40gGaAUFVX3lxTFA3Unp3ZDlYaHV2eHJQV0ZhNkcwYjlkbHFCSmNLcmQ0WERVWFl3Q3g1ZHFhTFF4N3dTRG1jXzluVUVlUjhjQ0xCWmFFQ1N0ZXpVWWVhRDFXNFlUNUN3RlkycjdJVk43aDFlaGFRNlozV1ZJZjZJQm1sZU1MU0VmYUFad2k0aHpITDMyVHNGekc2Q191LVRuQ21uX2c?oc=5"
+      },
+      {
         "slug": "ai-news-20261218-auto-1-076c10",
         "title": "Meet the new Gemin",
         "category": "AI新闻",
@@ -29979,6 +30095,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261219-auto-1-da1006",
+        "title": "法甲直播_法甲直播在线观看_法甲免费",
+        "category": "AI使用教程",
+        "date": "2026-12-19",
+        "summary": "法甲直播_法甲直播在线观看_法甲免费实时高清直播_体育最新报道_英超热点快讯 - 球迷屋 爱搞机",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "法甲直播_法甲直播在线观看_法甲免费 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "法甲直播_法甲直播在线观看_法甲免费实时高清直播_体育最新报道_英超热点快讯 - 球迷屋 爱搞机",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "法甲直播_法甲直播在线观看_法甲免费实时高清直播_体育最新报道_英超热点快讯 - 球迷屋 爱搞机",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "爱搞机：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoYTFISnptbFowOWx1QTNBX1VBUmVfdzdSSHRiSE9wNlpsRS1aYUJSR0hmNzJ0Y2JkeXZ1TmdiRF9GQ3RwYkx6N1hNU2hJU2VadWZ1SUFLMlpRVWw2?oc=5"
+          },
+          {
+            "label": "爱搞机：国际足球比赛实况直播_国际足球比赛实况直播免费在线观看高清直播-CCTV5直播 - 爱搞机",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nbVRMampiQ2pBSExHaTBWQjMwa01SM3ZpZkNtTHZ2QTJIU05Nd3pLdTdkcTJFdW81MWZuYnRpN2k4TF9SRnlHX09yRDNZS1FNRy1FZXlDa0o?oc=5"
+          },
+          {
+            "label": "爱搞机：nba新赛季揭幕在哪看直播回放视频教程比赛免费视频观看_nba新赛季揭幕在哪看直播回放视频教程高清无插件在线播放_24直播网 - 爱搞机",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MLUJFTWlPOXhlX3FnaTQ3dGtIRGszNWYzdXY3VXR2c2dPN1hqOFd4a00xU282eXdhaHFYalZ4MjVIbmxKZ0l2T1JtTXBRRU11SzlxZV9vaHM?oc=5"
+          }
+        ],
+        "source": "爱搞机",
+        "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoYTFISnptbFowOWx1QTNBX1VBUmVfdzdSSHRiSE9wNlpsRS1aYUJSR0hmNzJ0Y2JkeXZ1TmdiRF9GQ3RwYkx6N1hNU2hJU2VadWZ1SUFLMlpRVWw2?oc=5"
+      },
+      {
         "slug": "ai-guide-20261218-auto-1-6ae695",
         "title": "Rising Star: Anubh",
         "category": "AI使用教程",
@@ -44391,6 +44565,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261219-auto-1-857ddf",
+        "title": "OpenWrt cuts secur",
+        "category": "开源项目",
+        "date": "2026-12-19",
+        "summary": "OpenWrt cuts security support to one stable releas",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "OpenWrt cuts secur 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "OpenWrt cuts security support to one stable releas",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "OpenWrt cuts security support to one stable releas",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "news.lavx.hu：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbjh0RXpxOWFuOHZaT0VJSXMyWElZamRJMVc3SC1odk1KRXNpRER5TF9pdWhmYzhTY0JOalE2NXJCdldlSXgwMy1iUlNyUmhsUVpkTFd3cnlGSWJJUHFsTTB5TGJ1eW4xczZrbTY2SVdqVEVycWQ1Zk1zVEU5N0wtR2VUbUs4V1YzQkJtWkdYdTU?oc=5"
+          },
+          {
+            "label": "GIGAZINE：Opensky is an open-source tool that does the same thing as OpenAI's Sk",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JSV9rMmQ4anpyS1BvQ1J2UGx4TUZUYjVYZ3pXX3BSbzBPSGFoelFSZDNneWtmNmM5TEUzQnNWcWNYNk5FUVZjRXFXcFg1T3ZYbTYzLU1QVmxsV21QV1JN?oc=5"
+          },
+          {
+            "label": "Snowflake：What Apache Iceberg™ and Delta Lake Teach Us About Choosing Your Catal",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdklYMFg2dGROaVFxYVBvcVRIcTM1RHlIVWo3X3RSbi1TS192QUd1ZkdTQVBES2IxcUpBQ1V0UktxMmdJRnJxRGtoWG9nWWoxR2Q1aERwcmFSWE1oSzZVcHUxRGVwRG9qT2swcm5YYUhESkItOXNDM3Z6SGg2aUtMZElieDNaWGM?oc=5"
+          }
+        ],
+        "source": "news.lavx.hu",
+        "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbjh0RXpxOWFuOHZaT0VJSXMyWElZamRJMVc3SC1odk1KRXNpRER5TF9pdWhmYzhTY0JOalE2NXJCdldlSXgwMy1iUlNyUmhsUVpkTFd3cnlGSWJJUHFsTTB5TGJ1eW4xczZrbTY2SVdqVEVycWQ1Zk1zVEU5N0wtR2VUbUs4V1YzQkJtWkdYdTU?oc=5"
+      },
+      {
+        "slug": "open-source-20261219-auto-2-6240f8",
+        "title": "Opensky is an open",
+        "category": "开源项目",
+        "date": "2026-12-19",
+        "summary": "Opensky is an open-source tool that does the same",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Opensky is an open 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Opensky is an open-source tool that does the same",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Opensky is an open-source tool that does the same",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "GIGAZINE：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JSV9rMmQ4anpyS1BvQ1J2UGx4TUZUYjVYZ3pXX3BSbzBPSGFoelFSZDNneWtmNmM5TEUzQnNWcWNYNk5FUVZjRXFXcFg1T3ZYbTYzLU1QVmxsV21QV1JN?oc=5"
+          },
+          {
+            "label": "news.lavx.hu：OpenWrt cuts security support to one stable release series - news.lavx",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbjh0RXpxOWFuOHZaT0VJSXMyWElZamRJMVc3SC1odk1KRXNpRER5TF9pdWhmYzhTY0JOalE2NXJCdldlSXgwMy1iUlNyUmhsUVpkTFd3cnlGSWJJUHFsTTB5TGJ1eW4xczZrbTY2SVdqVEVycWQ1Zk1zVEU5N0wtR2VUbUs4V1YzQkJtWkdYdTU?oc=5"
+          },
+          {
+            "label": "Snowflake：What Apache Iceberg™ and Delta Lake Teach Us About Choosing Your Catal",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdklYMFg2dGROaVFxYVBvcVRIcTM1RHlIVWo3X3RSbi1TS192QUd1ZkdTQVBES2IxcUpBQ1V0UktxMmdJRnJxRGtoWG9nWWoxR2Q1aERwcmFSWE1oSzZVcHUxRGVwRG9qT2swcm5YYUhESkItOXNDM3Z6SGg2aUtMZElieDNaWGM?oc=5"
+          }
+        ],
+        "source": "GIGAZINE",
+        "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JSV9rMmQ4anpyS1BvQ1J2UGx4TUZUYjVYZ3pXX3BSbzBPSGFoelFSZDNneWtmNmM5TEUzQnNWcWNYNk5FUVZjRXFXcFg1T3ZYbTYzLU1QVmxsV21QV1JN?oc=5"
+      },
       {
         "slug": "open-source-20261218-auto-1-efe294",
         "title": "BharatGen launches",
