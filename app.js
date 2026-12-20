@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261220-auto-1-ea1319",
+        "title": "Santa Barbara Coun",
+        "category": "AI新闻",
+        "date": "2026-12-20",
+        "summary": "Santa Barbara County Schools Welcome Google Revers",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Santa Barbara Coun 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Santa Barbara County Schools Welcome Google Revers",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Santa Barbara County Schools Welcome Google Revers",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Noozhawk：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSlhnem9PLXJuRnpuUzJ5ZEFibVFvV0FFRGdOZVg1N3lIc1VPY25KbHliMWpHM0Y4YmZRUzdDMkxDaWszRjlrWTdubnhMclBTSy1WcFEtTnZjLUJlcU1tUHJ5aVZXcE1idm4zVzUwQmhzWFAyTVVqSHhESUoyeVBoSmpzV29VUzdwNGhDV09qTU1TXy1oLUdlNncxRmtlbU1DMFE5OUFlbGdWT3d1dVBz?oc=5"
+          },
+          {
+            "label": "上观新闻：在上海，他们看到了人工智能走进生活的模样 - 上观新闻",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85TzZESU5GLThkM09LTDZiamU2b3ZaeU00Y3Y5Rmg5SW1xUVFXNFAtZG5hM2lvdkFBYnluR29TVGtHN0g5bDd6MjE1XzR5Y28wbUhpNm1NSDJCa1VDZ0E?oc=5"
+          },
+          {
+            "label": "PhoneArena：AI in trouble again as Mom sues Google over Gemini's attempt to brainw",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORXBRQ0FpLW0zZWVLOEFtMDdKV3BfQW0wWkEySkllUWw5ek8yYVh4Ri10cE5BUkpMWjFKRzhfQXlDQVp3NU54bWhtLTdwUlNjM3BURW9vanZyQWZiQ3VuMi1pUTdaT3diUXNVd1pXNU1JazE5XzZ3V0xGbHpkSHYzUnNRXzhyLTdLaUc5U3YtMUlHN3d6NXIzNGZsc09QTlRqSDc4dEhn?oc=5"
+          }
+        ],
+        "source": "Noozhawk",
+        "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSlhnem9PLXJuRnpuUzJ5ZEFibVFvV0FFRGdOZVg1N3lIc1VPY25KbHliMWpHM0Y4YmZRUzdDMkxDaWszRjlrWTdubnhMclBTSy1WcFEtTnZjLUJlcU1tUHJ5aVZXcE1idm4zVzUwQmhzWFAyTVVqSHhESUoyeVBoSmpzV29VUzdwNGhDV09qTU1TXy1oLUdlNncxRmtlbU1DMFE5OUFlbGdWT3d1dVBz?oc=5"
+      },
+      {
+        "slug": "ai-news-20261220-auto-2-73004c",
+        "title": "在上海，他们看到了人工智能走进生活的",
+        "category": "AI新闻",
+        "date": "2026-12-20",
+        "summary": "在上海，他们看到了人工智能走进生活的模样 上观新闻",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "在上海，他们看到了人工智能走进生活的 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "在上海，他们看到了人工智能走进生活的模样 上观新闻",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "在上海，他们看到了人工智能走进生活的模样 上观新闻",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "上观新闻：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85TzZESU5GLThkM09LTDZiamU2b3ZaeU00Y3Y5Rmg5SW1xUVFXNFAtZG5hM2lvdkFBYnluR29TVGtHN0g5bDd6MjE1XzR5Y28wbUhpNm1NSDJCa1VDZ0E?oc=5"
+          },
+          {
+            "label": "Noozhawk：Santa Barbara County Schools Welcome Google Reversing AI Ultimatum Fol",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSlhnem9PLXJuRnpuUzJ5ZEFibVFvV0FFRGdOZVg1N3lIc1VPY25KbHliMWpHM0Y4YmZRUzdDMkxDaWszRjlrWTdubnhMclBTSy1WcFEtTnZjLUJlcU1tUHJ5aVZXcE1idm4zVzUwQmhzWFAyTVVqSHhESUoyeVBoSmpzV29VUzdwNGhDV09qTU1TXy1oLUdlNncxRmtlbU1DMFE5OUFlbGdWT3d1dVBz?oc=5"
+          },
+          {
+            "label": "PhoneArena：AI in trouble again as Mom sues Google over Gemini's attempt to brainw",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORXBRQ0FpLW0zZWVLOEFtMDdKV3BfQW0wWkEySkllUWw5ek8yYVh4Ri10cE5BUkpMWjFKRzhfQXlDQVp3NU54bWhtLTdwUlNjM3BURW9vanZyQWZiQ3VuMi1pUTdaT3diUXNVd1pXNU1JazE5XzZ3V0xGbHpkSHYzUnNRXzhyLTdLaUc5U3YtMUlHN3d6NXIzNGZsc09QTlRqSDc4dEhn?oc=5"
+          }
+        ],
+        "source": "上观新闻",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85TzZESU5GLThkM09LTDZiamU2b3ZaeU00Y3Y5Rmg5SW1xUVFXNFAtZG5hM2lvdkFBYnluR29TVGtHN0g5bDd6MjE1XzR5Y28wbUhpNm1NSDJCa1VDZ0E?oc=5"
+      },
+      {
         "slug": "ai-news-20261219-auto-1-0031fb",
         "title": "Artificial intelli",
         "category": "AI新闻",
@@ -30095,6 +30211,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261220-auto-1-a98e0c",
+        "title": "178体育赛事直播在线观看_免费高清",
+        "category": "AI使用教程",
+        "date": "2026-12-20",
+        "summary": "178体育赛事直播在线观看_免费高清体育直播平台_178体育 爱搞机",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "178体育赛事直播在线观看_免费高清 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "178体育赛事直播在线观看_免费高清体育直播平台_178体育 爱搞机",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "178体育赛事直播在线观看_免费高清体育直播平台_178体育 爱搞机",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "爱搞机：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oR21FZng1OXBfZm1aWmN4Zk1TZ1ZiajJ2a0E4YlFsbmZUWHk0ajVTaWd2OExwWGtjYWx6Mko3VkhDQXpseFFwSHJxejV2dnl1aTdqQ0hpeXZJNmdxWkVz?oc=5"
+          },
+          {
+            "label": "凤凰网科技：万字盘点AI安全赛道：为什么说2027年最大的机会，藏在权限和认证里 - 凤凰网科技",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tcFZTbXp0ZU4yQVZFNEpqVGl5OEpJMlB4cTdyZlFVSUpFY3h2OGZWbWpOLXRRbFhlbmRyMmVfRDRFZUpVNGtUdDRxc0s?oc=5"
+          },
+          {
+            "label": "CSDN：AI为何拒绝回答？解读安全对齐与风险判断机制 - CSDN",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvVkMtZEYwdElVWUlTc21sMS1SZTVaSkhPbkpGSHFwTWhpSzVJQmRlVUV5R3FfdEs5emo0RThYU3BYWHNaNmgyMlJja3RXclVyRkFPNWtnNjE4ZGpHXzNN?oc=5"
+          }
+        ],
+        "source": "爱搞机",
+        "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oR21FZng1OXBfZm1aWmN4Zk1TZ1ZiajJ2a0E4YlFsbmZUWHk0ajVTaWd2OExwWGtjYWx6Mko3VkhDQXpseFFwSHJxejV2dnl1aTdqQ0hpeXZJNmdxWkVz?oc=5"
+      },
+      {
         "slug": "ai-guide-20261219-auto-1-da1006",
         "title": "法甲直播_法甲直播在线观看_法甲免费",
         "category": "AI使用教程",
@@ -44565,6 +44739,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261220-auto-1-bba205",
+        "title": "安卓跑iOS开源项目更新 小米17丢",
+        "category": "开源项目",
+        "date": "2026-12-20",
+        "summary": "安卓跑iOS开源项目更新 小米17丢帧率降约65% www.itsdw.cn",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "安卓跑iOS开源项目更新 小米17丢 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "安卓跑iOS开源项目更新 小米17丢帧率降约65% www.itsdw.cn",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "安卓跑iOS开源项目更新 小米17丢帧率降约65% www.itsdw.cn",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "www.itsdw.cn：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxQWNLOEJmLWlOSnROand6NHVIY2JfUmlxNkZ6RTAwel9id1o0TW9XV3NRUGZUb0R4TlFFTGdQSExVV0UxNkJjNVpHWW0?oc=5"
+          },
+          {
+            "label": "shattered.io：Meta Muse Glimmer 1.5: 30B Model for Local Coding - shattered.io",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSmxIdTlYdmhPT2NrTGd5WGJJZjFFVEdMU2tSalM1UFM4bzVGU3VUOXp0cy00RUV1NjZLUmJSRVg3eWVROGpFYXNWWDBnc0RDaWtHdmx0cTZxOHNHbDI0TTFxVncyckVSbnktSE9ONkFPdXNuLU01RWZCUVFjdkFGYXlhc3BRZzBIa0tWOHZn?oc=5"
+          },
+          {
+            "label": "CSDN：OpenCode Go不是开源项目：商业AI编程助手的安装与避坑指南 - CSDN",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtTjVjaVlzWi1OZjFERjNZMTZOZy04NzBKZE11TlBZOUVCMzE5YUpUa1lCOUpPbGlKVTg3MmtWa0tiS291YzVGY0dNbVEzSmVFcGZEdzhkNjQyd1h5YWNz?oc=5"
+          }
+        ],
+        "source": "www.itsdw.cn",
+        "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxQWNLOEJmLWlOSnROand6NHVIY2JfUmlxNkZ6RTAwel9id1o0TW9XV3NRUGZUb0R4TlFFTGdQSExVV0UxNkJjNVpHWW0?oc=5"
+      },
+      {
+        "slug": "open-source-20261220-auto-2-dc9325",
+        "title": "Meta Muse Glimmer",
+        "category": "开源项目",
+        "date": "2026-12-20",
+        "summary": "Meta Muse Glimmer 1.5: 30B Model for Local Coding",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Meta Muse Glimmer 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Meta Muse Glimmer 1.5: 30B Model for Local Coding",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Meta Muse Glimmer 1.5: 30B Model for Local Coding",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "shattered.io：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSmxIdTlYdmhPT2NrTGd5WGJJZjFFVEdMU2tSalM1UFM4bzVGU3VUOXp0cy00RUV1NjZLUmJSRVg3eWVROGpFYXNWWDBnc0RDaWtHdmx0cTZxOHNHbDI0TTFxVncyckVSbnktSE9ONkFPdXNuLU01RWZCUVFjdkFGYXlhc3BRZzBIa0tWOHZn?oc=5"
+          },
+          {
+            "label": "www.itsdw.cn：安卓跑iOS开源项目更新 小米17丢帧率降约65% - www.itsdw.cn",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxQWNLOEJmLWlOSnROand6NHVIY2JfUmlxNkZ6RTAwel9id1o0TW9XV3NRUGZUb0R4TlFFTGdQSExVV0UxNkJjNVpHWW0?oc=5"
+          },
+          {
+            "label": "CSDN：OpenCode Go不是开源项目：商业AI编程助手的安装与避坑指南 - CSDN",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtTjVjaVlzWi1OZjFERjNZMTZOZy04NzBKZE11TlBZOUVCMzE5YUpUa1lCOUpPbGlKVTg3MmtWa0tiS291YzVGY0dNbVEzSmVFcGZEdzhkNjQyd1h5YWNz?oc=5"
+          }
+        ],
+        "source": "shattered.io",
+        "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSmxIdTlYdmhPT2NrTGd5WGJJZjFFVEdMU2tSalM1UFM4bzVGU3VUOXp0cy00RUV1NjZLUmJSRVg3eWVROGpFYXNWWDBnc0RDaWtHdmx0cTZxOHNHbDI0TTFxVncyckVSbnktSE9ONkFPdXNuLU01RWZCUVFjdkFGYXlhc3BRZzBIa0tWOHZn?oc=5"
+      },
       {
         "slug": "open-source-20261219-auto-1-857ddf",
         "title": "OpenWrt cuts secur",
