@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261221-auto-1-10f75a",
+        "title": "校党委召开2026年第十一次理论学习",
+        "category": "AI新闻",
+        "date": "2026-12-21",
+        "summary": "校党委召开2026年第十一次理论学习中心组学习（扩大）会 对外经济贸易大学新闻网",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "校党委召开2026年第十一次理论学习 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "校党委召开2026年第十一次理论学习中心组学习（扩大）会 对外经济贸易大学新闻网",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "校党委召开2026年第十一次理论学习中心组学习（扩大）会 对外经济贸易大学新闻网",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "对外经济贸易大学新闻网：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hSWk4UnhiRDhSTkU4M3hUTGtOeTlKd0I1OW5QN2drbHR6b3dIbWM5WFUzTnBMak93NE9kUThhWlZMNG45M2thNU4xT2VUOFd3ZnJRNW9UajI?oc=5"
+          },
+          {
+            "label": "电子科技大学：经管学院方佳明教授团队在国际高水平期刊Journal of Business Ethics 发表人工智能营销伦理研究成果 - 电子科技大学",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUQ2dYTWY2TW44ck9sUG5LNE9jX2huZHBkc21VQ1d4SWpPV1g2VVEyOU5CVGxtZmJBd0hrd0ZaMDllX1RZNFd0M0trNjZwUVpjaFFYZFB1QWw?oc=5"
+          },
+          {
+            "label": "Bioengineer.org：Nutrition Experts Back AI Imaging as a Support Tool, With Caveats - Bi",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOGhpdkY3dmhGTnA5YmhVYWpoa0tnN1I5QUNteGVkaTZmaVZCVmFZUzVHWV9HbjdNVENsaEtSQnUta0R1MmZHZXFDVmYxWGZoUEVncVBLMlhIMTl1c2tRbDBJaXVrOWZ3dzVxUGpFWm5JZWNIdlAyNWhHYkVtVGtsc0ZnSWRFdExmbmdPeGlGUGdJTWc?oc=5"
+          }
+        ],
+        "source": "对外经济贸易大学新闻网",
+        "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hSWk4UnhiRDhSTkU4M3hUTGtOeTlKd0I1OW5QN2drbHR6b3dIbWM5WFUzTnBMak93NE9kUThhWlZMNG45M2thNU4xT2VUOFd3ZnJRNW9UajI?oc=5"
+      },
+      {
+        "slug": "ai-news-20261221-auto-2-d4581a",
+        "title": "经管学院方佳明教授团队在国际高水平期",
+        "category": "AI新闻",
+        "date": "2026-12-21",
+        "summary": "经管学院方佳明教授团队在国际高水平期刊Journal of Business Ethics 发表人工",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "经管学院方佳明教授团队在国际高水平期 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "经管学院方佳明教授团队在国际高水平期刊Journal of Business Ethics 发表人工",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "经管学院方佳明教授团队在国际高水平期刊Journal of Business Ethics 发表人工",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "电子科技大学：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUQ2dYTWY2TW44ck9sUG5LNE9jX2huZHBkc21VQ1d4SWpPV1g2VVEyOU5CVGxtZmJBd0hrd0ZaMDllX1RZNFd0M0trNjZwUVpjaFFYZFB1QWw?oc=5"
+          },
+          {
+            "label": "对外经济贸易大学新闻网：校党委召开2026年第十一次理论学习中心组学习（扩大）会 - 对外经济贸易大学新闻网",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hSWk4UnhiRDhSTkU4M3hUTGtOeTlKd0I1OW5QN2drbHR6b3dIbWM5WFUzTnBMak93NE9kUThhWlZMNG45M2thNU4xT2VUOFd3ZnJRNW9UajI?oc=5"
+          },
+          {
+            "label": "Bioengineer.org：Nutrition Experts Back AI Imaging as a Support Tool, With Caveats - Bi",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOGhpdkY3dmhGTnA5YmhVYWpoa0tnN1I5QUNteGVkaTZmaVZCVmFZUzVHWV9HbjdNVENsaEtSQnUta0R1MmZHZXFDVmYxWGZoUEVncVBLMlhIMTl1c2tRbDBJaXVrOWZ3dzVxUGpFWm5JZWNIdlAyNWhHYkVtVGtsc0ZnSWRFdExmbmdPeGlGUGdJTWc?oc=5"
+          }
+        ],
+        "source": "电子科技大学",
+        "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUQ2dYTWY2TW44ck9sUG5LNE9jX2huZHBkc21VQ1d4SWpPV1g2VVEyOU5CVGxtZmJBd0hrd0ZaMDllX1RZNFd0M0trNjZwUVpjaFFYZFB1QWw?oc=5"
+      },
+      {
         "slug": "ai-news-20261220-auto-1-ea1319",
         "title": "Santa Barbara Coun",
         "category": "AI新闻",
@@ -30211,6 +30327,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261221-auto-1-d62ad2",
+        "title": "横店被杀死了吗 - 新浪财经_金融信",
+        "category": "AI使用教程",
+        "date": "2026-12-21",
+        "summary": "横店被杀死了吗 新浪财经_金融信息服务商",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "横店被杀死了吗 - 新浪财经_金融信 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "横店被杀死了吗 新浪财经_金融信息服务商",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "横店被杀死了吗 新浪财经_金融信息服务商",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "新浪财经_金融信息服务商：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaXhkd0RMeENKZnY0ZW1QS3BYYkQxcklKT2NpWHJ3SmlmRWNudHFuemYyaDVsckVjUDdjVER4dEgzU0ptMkpNRTJ0R05IUko3YVhMOV9jS2ZmNnUtTWczeHpkVjFCWEpPdkRwVlZPQXZRdGxReVpoUG9TTm1HaUZ2eVk2WFphYjRJbHUw?oc=5"
+          },
+          {
+            "label": "디지털투데이：Denis Villeneuve称《Dune: Part 3》未使用AI，反对取代人类创作 - 디지털투데이",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbFVnV1VOTTF3STBBVHFSdEtqTTNhZktlTkVxRkNaOGRrQ21VMkQ5UVNwNnBOVER5cWpFVDhNNXRyUE1pQmlPUVZmd1hYSVV5MjNCNFhwUF9pUm9NS1pOUlZsQTg4dUNHc3hFY3R6ZXpVTDRQRUZaSTFfQWE4cUM2UUN5MC1CLV8ySG9FRU11MUVTSW10QndLN21JaVZDMllORURRdW9iTFU0Rm11dEVZbThDZUNHQ0M3RFF3OF83MzhFbUJ1UGYzWGtHaUhZUTVG?oc=5"
+          },
+          {
+            "label": "CSDN：AI时代，软件基本功反而更重要：工程判断力是核心壁垒 - CSDN",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tbDVIUHVPRXVKcWpFYUJ0Z1FpVmFCZGFrMHVaSlJ6dkJwaWYtRTRnclhMNXNEQzdOZGFHUnMxVHRfVTBKTmJJbFdKVzZlN1ZwTTg0aldWVWtsc3B1NVRJ?oc=5"
+          }
+        ],
+        "source": "新浪财经_金融信息服务商",
+        "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaXhkd0RMeENKZnY0ZW1QS3BYYkQxcklKT2NpWHJ3SmlmRWNudHFuemYyaDVsckVjUDdjVER4dEgzU0ptMkpNRTJ0R05IUko3YVhMOV9jS2ZmNnUtTWczeHpkVjFCWEpPdkRwVlZPQXZRdGxReVpoUG9TTm1HaUZ2eVk2WFphYjRJbHUw?oc=5"
+      },
+      {
         "slug": "ai-guide-20261220-auto-1-a98e0c",
         "title": "178体育赛事直播在线观看_免费高清",
         "category": "AI使用教程",
@@ -44739,6 +44913,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261221-auto-1-15bf07",
+        "title": "TaichuAI Open-Sour",
+        "category": "开源项目",
+        "date": "2026-12-21",
+        "summary": "TaichuAI Open-Sources ZDTaichu5.1-4B Multimodal Em",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "TaichuAI Open-Sour 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "TaichuAI Open-Sources ZDTaichu5.1-4B Multimodal Em",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "TaichuAI Open-Sources ZDTaichu5.1-4B Multimodal Em",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Pandaily：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbXpBSk5temotWHVMLXVvdkpVdG50aTlTZ2s0Q3hQNmFXVGc4aXMzdEd4ODVrYmNwYkVTaEhqSHVFOUZuZEtaS01aQzNPYkRyTlljaG9aelhWcWZwejA1NC1EbnZURjhoaGhHVENfcWxwbXItYXk1cDMxcFBDelRKV0Y3LWtIcDVKdkYwNEg4X3lLUDhzZW5oUA?oc=5"
+          },
+          {
+            "label": "36Kr：终结“写给人看的代码”：Anthropic开源新语言Rattle，目标是比Rust快10倍 - 36Kr",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hbEg3TVAtakVOckVfUTlkTUFPcE5UZllwUXAxTFY4X29MYVVWSzE4dHBudEFNamlLTVJNVGpEQ2dYUDBvWWFCZGQ5TE5GQQ?oc=5"
+          },
+          {
+            "label": "Help Net Security：RedAmon: Open-source AI penetration testing - Help Net Security",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdEE3RXB2NjA0RFJiMGN0VlJHRHFfSG83WGptcURaNXhFbjI0N0x0WlpXOWNuazZkMHI1UllsdVY0TV9QZmhBaExZWnBjOWNzQW1fbEd5QUw1clZFN3Y2S3ZGVkczblZVTy1HNU1CdmhoWWUxYUx2TWtXOFBJdnRFTWpCRnpiRVRjRVRvbDloaw?oc=5"
+          }
+        ],
+        "source": "Pandaily",
+        "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbXpBSk5temotWHVMLXVvdkpVdG50aTlTZ2s0Q3hQNmFXVGc4aXMzdEd4ODVrYmNwYkVTaEhqSHVFOUZuZEtaS01aQzNPYkRyTlljaG9aelhWcWZwejA1NC1EbnZURjhoaGhHVENfcWxwbXItYXk1cDMxcFBDelRKV0Y3LWtIcDVKdkYwNEg4X3lLUDhzZW5oUA?oc=5"
+      },
+      {
+        "slug": "open-source-20261221-auto-2-df8c82",
+        "title": "终结“写给人看的代码”：Anthro",
+        "category": "开源项目",
+        "date": "2026-12-21",
+        "summary": "终结“写给人看的代码”：Anthropic开源新语言Rattle，目标是比Rust快10倍 36Kr",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "终结“写给人看的代码”：Anthro 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "终结“写给人看的代码”：Anthropic开源新语言Rattle，目标是比Rust快10倍 36Kr",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "终结“写给人看的代码”：Anthropic开源新语言Rattle，目标是比Rust快10倍 36Kr",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "36Kr：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hbEg3TVAtakVOckVfUTlkTUFPcE5UZllwUXAxTFY4X29MYVVWSzE4dHBudEFNamlLTVJNVGpEQ2dYUDBvWWFCZGQ5TE5GQQ?oc=5"
+          },
+          {
+            "label": "Pandaily：TaichuAI Open-Sources ZDTaichu5.1-4B Multimodal Embodied Foundation Mo",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbXpBSk5temotWHVMLXVvdkpVdG50aTlTZ2s0Q3hQNmFXVGc4aXMzdEd4ODVrYmNwYkVTaEhqSHVFOUZuZEtaS01aQzNPYkRyTlljaG9aelhWcWZwejA1NC1EbnZURjhoaGhHVENfcWxwbXItYXk1cDMxcFBDelRKV0Y3LWtIcDVKdkYwNEg4X3lLUDhzZW5oUA?oc=5"
+          },
+          {
+            "label": "Help Net Security：RedAmon: Open-source AI penetration testing - Help Net Security",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdEE3RXB2NjA0RFJiMGN0VlJHRHFfSG83WGptcURaNXhFbjI0N0x0WlpXOWNuazZkMHI1UllsdVY0TV9QZmhBaExZWnBjOWNzQW1fbEd5QUw1clZFN3Y2S3ZGVkczblZVTy1HNU1CdmhoWWUxYUx2TWtXOFBJdnRFTWpCRnpiRVRjRVRvbDloaw?oc=5"
+          }
+        ],
+        "source": "36Kr",
+        "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hbEg3TVAtakVOckVfUTlkTUFPcE5UZllwUXAxTFY4X29MYVVWSzE4dHBudEFNamlLTVJNVGpEQ2dYUDBvWWFCZGQ5TE5GQQ?oc=5"
+      },
       {
         "slug": "open-source-20261220-auto-1-bba205",
         "title": "安卓跑iOS开源项目更新 小米17丢",
