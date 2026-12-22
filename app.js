@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261222-auto-1-c3e43b",
+        "title": "面对“AI”首案，司法机关怎么办？",
+        "category": "AI新闻",
+        "date": "2026-12-22",
+        "summary": "面对“AI”首案，司法机关怎么办？ 求是",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "面对“AI”首案，司法机关怎么办？ 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "面对“AI”首案，司法机关怎么办？ 求是",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "面对“AI”首案，司法机关怎么办？ 求是",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "求是：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MNWhNeUh4LWJXaTVuOFE0YmpTTGg5T204OFpjeUljR1lOZGhWRFBRaThBN3RvQnNscnBCLUpJRmRzWUVJYU9Yc0tjM1BXSmVmcW1Yd28yOExFWU5nMWlhOXlwN2UyYVp5RDZ6czFDOWxqblNILWJDcExWblI?oc=5"
+          },
+          {
+            "label": "新京报：微软CEO警告：AI降低网络攻击门槛 - 新京报",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TWk90T0o1aTJFVkNHMW5rTnJpV0J6NmQwMEpSYk5XS0UzWUdLdUptWU1KcnN0WlQ1NFpTTzJPd1dTdV9OVGo3dm80Y3A5bjZFbzVfS1FPSi1QNDdOM3hIVXpxVmo?oc=5"
+          },
+          {
+            "label": "The Boston Globe：BPS should go further in protecting students from Google’s clutches - ",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb2NPQ3djcXdUNE50cUFiR1JEdU1PWlhhVDlzQVhWVGRpLUR6b2xZYlY2NWZrckhBYzJfMTRsZVhlMnBXREVqMjctXzNOalk2b1MzSHhmcndPd19veGRzTFhzU21fcjVCa1EydnUzbHc1bkxJM3JFRDhEVW5VeENKaXhvbGlTYW8?oc=5"
+          }
+        ],
+        "source": "求是",
+        "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MNWhNeUh4LWJXaTVuOFE0YmpTTGg5T204OFpjeUljR1lOZGhWRFBRaThBN3RvQnNscnBCLUpJRmRzWUVJYU9Yc0tjM1BXSmVmcW1Yd28yOExFWU5nMWlhOXlwN2UyYVp5RDZ6czFDOWxqblNILWJDcExWblI?oc=5"
+      },
+      {
+        "slug": "ai-news-20261222-auto-2-9bc278",
+        "title": "微软CEO警告：AI降低网络攻击门槛",
+        "category": "AI新闻",
+        "date": "2026-12-22",
+        "summary": "微软CEO警告：AI降低网络攻击门槛 新京报",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "微软CEO警告：AI降低网络攻击门槛 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "微软CEO警告：AI降低网络攻击门槛 新京报",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "微软CEO警告：AI降低网络攻击门槛 新京报",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "新京报：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TWk90T0o1aTJFVkNHMW5rTnJpV0J6NmQwMEpSYk5XS0UzWUdLdUptWU1KcnN0WlQ1NFpTTzJPd1dTdV9OVGo3dm80Y3A5bjZFbzVfS1FPSi1QNDdOM3hIVXpxVmo?oc=5"
+          },
+          {
+            "label": "求是：面对“AI”首案，司法机关怎么办？ - 求是",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MNWhNeUh4LWJXaTVuOFE0YmpTTGg5T204OFpjeUljR1lOZGhWRFBRaThBN3RvQnNscnBCLUpJRmRzWUVJYU9Yc0tjM1BXSmVmcW1Yd28yOExFWU5nMWlhOXlwN2UyYVp5RDZ6czFDOWxqblNILWJDcExWblI?oc=5"
+          },
+          {
+            "label": "The Boston Globe：BPS should go further in protecting students from Google’s clutches - ",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb2NPQ3djcXdUNE50cUFiR1JEdU1PWlhhVDlzQVhWVGRpLUR6b2xZYlY2NWZrckhBYzJfMTRsZVhlMnBXREVqMjctXzNOalk2b1MzSHhmcndPd19veGRzTFhzU21fcjVCa1EydnUzbHc1bkxJM3JFRDhEVW5VeENKaXhvbGlTYW8?oc=5"
+          }
+        ],
+        "source": "新京报",
+        "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TWk90T0o1aTJFVkNHMW5rTnJpV0J6NmQwMEpSYk5XS0UzWUdLdUptWU1KcnN0WlQ1NFpTTzJPd1dTdV9OVGo3dm80Y3A5bjZFbzVfS1FPSi1QNDdOM3hIVXpxVmo?oc=5"
+      },
+      {
         "slug": "ai-news-20261221-auto-1-10f75a",
         "title": "校党委召开2026年第十一次理论学习",
         "category": "AI新闻",
@@ -30327,6 +30443,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261222-auto-1-90e3ed",
+        "title": "Best Free AI Video",
+        "category": "AI使用教程",
+        "date": "2026-12-22",
+        "summary": "Best Free AI Video Generators 2026: Daily Credits",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Best Free AI Video 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Best Free AI Video Generators 2026: Daily Credits",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Best Free AI Video Generators 2026: Daily Credits",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Fello AI：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05R1VuQ3ZaMFdnZUJOZTVCc25ibHlfSWJIa0dfTHpabVlaVzdsUXVQeEhpY2VEQzd0b0pRV2dBQTFEUXB5MmVJemphaG1VWUFXY1VPblhOWlN1LUxZd0tn?oc=5"
+          },
+          {
+            "label": "手机新浪网：纠正 AI 别急着改提示词，试试这句软件工程老话|lauren|winhok|AI 编程 Agent|shift left|提示词_新浪新闻",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wQmVVOXpvcUppanVmTXFEWmxxU1hybE5XM1VqZU90eTQ4V0IzRE1uS2FpNnFuTnV5VEFiVldkRklmbXMtR05BcnVFdkpLTW5vZ25LNmNqSXRUS3hkWllhT2w3RQ?oc=5"
+          },
+          {
+            "label": "CSDN：从提示词大全到可复现AI工作流：how-to手册实践 - CSDN",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84YUlkRWY3RUp6YmhteThPQnlGdDduVE03b3ptSW02Y1psdU5Ub1A1WnFZTTVmUWhSTVdUMm5NeERmTVNqWWtHR2UtTVl2REVSTmVlb2xUbE9kY052VUk0?oc=5"
+          }
+        ],
+        "source": "Fello AI",
+        "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05R1VuQ3ZaMFdnZUJOZTVCc25ibHlfSWJIa0dfTHpabVlaVzdsUXVQeEhpY2VEQzd0b0pRV2dBQTFEUXB5MmVJemphaG1VWUFXY1VPblhOWlN1LUxZd0tn?oc=5"
+      },
+      {
         "slug": "ai-guide-20261221-auto-1-d62ad2",
         "title": "横店被杀死了吗 - 新浪财经_金融信",
         "category": "AI使用教程",
@@ -44913,6 +45087,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261222-auto-1-4d475b",
+        "title": "Reflection AI open",
+        "category": "开源项目",
+        "date": "2026-12-22",
+        "summary": "Reflection AI opens gated access to 839B-parameter",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Reflection AI open 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Reflection AI opens gated access to 839B-parameter",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Reflection AI opens gated access to 839B-parameter",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "news.lavx.hu：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQndRVFdpVXJzZ3FkbDRhZ3ljT0tHWEdjZnlEYWhLVkgteTF3N1NuOXNMdjEtUWJmWUNXMmxGMmJjZGtzMjhWNVFCVUFuSkpoM0FkNzBieUJlOEtJVkgtRllnR1cwOEZkSE5seVIyd2FzbVdRRW9nbTZEVWs3Tl9xcGlEcTItSGJMaGQtN1JyWmtKRTVlSHVfVk9uaTRwVDJG?oc=5"
+          },
+          {
+            "label": "Fello AI：Mistral Voxtral: Models, Prices, Voice Rank and Mac Use - Fello AI",
+            "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1hYjBLWnN1dzRHUDhqYjhqVXVJb3A3NXI4OEY4MkpIaFhJYk1IUUNUREtITlVqdFl2NlZ4LVpmTEhYQQ?oc=5"
+          },
+          {
+            "label": "MLQ.ai：Google open-sources GNM 3D digital human engine under Apache 2.0 - MLQ",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMldudFVDMFFMazNrSkxrcE5IMS1FX3RlTzF6eTJod0tXREYtWmhKV29mNUtjUGVXcm9ybGdvQTlGTUJLZlYwMVhjTlhsV0Rnd1dMN3hpajVFQ1E2OC1rZHRsdXZmdDZsYWxEWFVrZTlpRV9sdmVwaXJHSGtUS3ZYVEdZa3NrcHFfTFZYYw?oc=5"
+          }
+        ],
+        "source": "news.lavx.hu",
+        "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQndRVFdpVXJzZ3FkbDRhZ3ljT0tHWEdjZnlEYWhLVkgteTF3N1NuOXNMdjEtUWJmWUNXMmxGMmJjZGtzMjhWNVFCVUFuSkpoM0FkNzBieUJlOEtJVkgtRllnR1cwOEZkSE5seVIyd2FzbVdRRW9nbTZEVWs3Tl9xcGlEcTItSGJMaGQtN1JyWmtKRTVlSHVfVk9uaTRwVDJG?oc=5"
+      },
+      {
+        "slug": "open-source-20261222-auto-2-5710b2",
+        "title": "Mistral Voxtral: M",
+        "category": "开源项目",
+        "date": "2026-12-22",
+        "summary": "Mistral Voxtral: Models, Prices, Voice Rank and Ma",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Mistral Voxtral: M 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Mistral Voxtral: Models, Prices, Voice Rank and Ma",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Mistral Voxtral: Models, Prices, Voice Rank and Ma",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Fello AI：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1hYjBLWnN1dzRHUDhqYjhqVXVJb3A3NXI4OEY4MkpIaFhJYk1IUUNUREtITlVqdFl2NlZ4LVpmTEhYQQ?oc=5"
+          },
+          {
+            "label": "news.lavx.hu：Reflection AI opens gated access to 839B-parameter Beam 2.0 Base model",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQndRVFdpVXJzZ3FkbDRhZ3ljT0tHWEdjZnlEYWhLVkgteTF3N1NuOXNMdjEtUWJmWUNXMmxGMmJjZGtzMjhWNVFCVUFuSkpoM0FkNzBieUJlOEtJVkgtRllnR1cwOEZkSE5seVIyd2FzbVdRRW9nbTZEVWs3Tl9xcGlEcTItSGJMaGQtN1JyWmtKRTVlSHVfVk9uaTRwVDJG?oc=5"
+          },
+          {
+            "label": "MLQ.ai：Google open-sources GNM 3D digital human engine under Apache 2.0 - MLQ",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMldudFVDMFFMazNrSkxrcE5IMS1FX3RlTzF6eTJod0tXREYtWmhKV29mNUtjUGVXcm9ybGdvQTlGTUJLZlYwMVhjTlhsV0Rnd1dMN3hpajVFQ1E2OC1rZHRsdXZmdDZsYWxEWFVrZTlpRV9sdmVwaXJHSGtUS3ZYVEdZa3NrcHFfTFZYYw?oc=5"
+          }
+        ],
+        "source": "Fello AI",
+        "source_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1hYjBLWnN1dzRHUDhqYjhqVXVJb3A3NXI4OEY4MkpIaFhJYk1IUUNUREtITlVqdFl2NlZ4LVpmTEhYQQ?oc=5"
+      },
       {
         "slug": "open-source-20261221-auto-1-15bf07",
         "title": "TaichuAI Open-Sour",
