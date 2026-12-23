@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261223-auto-1-96db80",
+        "title": "ST恒信新设科技子公司，含多项AI业",
+        "category": "AI新闻",
+        "date": "2026-12-23",
+        "summary": "ST恒信新设科技子公司，含多项AI业务 东方财富",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "ST恒信新设科技子公司，含多项AI业 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "ST恒信新设科技子公司，含多项AI业务 东方财富",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "ST恒信新设科技子公司，含多项AI业务 东方财富",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "东方财富：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KNHNjdEdISXNQdVNaTFlvYklkWEtMME93NTdpODNNTXBDNGkxZm1UUEJLcGxSSjRHbngyeHRLTk45Z3dnNHpHRFozM0ladTBXNUt1NnY3UDk3U3pwcF9VZ3c2Zw?oc=5"
+          },
+          {
+            "label": "Business Insider：A Google DeepMind Leader Explains His Beef With Personal AI Agents - B",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYWMzUmpLbVhBbWpiZk1faVBNdWJKQzJ5OXVseEdPODR0dElFVHZBS3o5YmpnMlAwTU1qaWZRUkdrdDcxR2U4MkhZZFRZLTMxUjJSTDR6emswcGEtak5NQWw1QVVWblRRWDFSQnZEZ05qQUl0aXZwT2llS1hjOVJtUTRzR29Ld2dDX3dmSGRYRFc1di1VZndIVGMtc3pZNnBKRUh2VlU5RjJtZG80bHc?oc=5"
+          },
+          {
+            "label": "AFR：Instagram and Canva clash over where human design ends and AI begins -",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONEc0VVR3TFhWZU12clQ1UW1VLUt5dFRkV0RFQUJKUHVBOU5CREphc1h5RUtIcjZjNjlLNG1vQm5UZGktRDlrYXhqWGhSVkdITmp0Q09qQm9rTzFyQ0VmRld1S0EydmE5aXZteHVwRm9ldmFFeV9ONGFuTkNHaHM2bzRXM25wY0QzOXhmb0IybUZ2LU9zUVN3eWJWZXV6cFlfcFBJUDEyNnZCTlk5dW5laWF2UzVrdw?oc=5"
+          }
+        ],
+        "source": "东方财富",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KNHNjdEdISXNQdVNaTFlvYklkWEtMME93NTdpODNNTXBDNGkxZm1UUEJLcGxSSjRHbngyeHRLTk45Z3dnNHpHRFozM0ladTBXNUt1NnY3UDk3U3pwcF9VZ3c2Zw?oc=5"
+      },
+      {
+        "slug": "ai-news-20261223-auto-2-72ac27",
+        "title": "A Google DeepMind",
+        "category": "AI新闻",
+        "date": "2026-12-23",
+        "summary": "A Google DeepMind Leader Explains His Beef With Pe",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "A Google DeepMind 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "A Google DeepMind Leader Explains His Beef With Pe",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "A Google DeepMind Leader Explains His Beef With Pe",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Business Insider：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYWMzUmpLbVhBbWpiZk1faVBNdWJKQzJ5OXVseEdPODR0dElFVHZBS3o5YmpnMlAwTU1qaWZRUkdrdDcxR2U4MkhZZFRZLTMxUjJSTDR6emswcGEtak5NQWw1QVVWblRRWDFSQnZEZ05qQUl0aXZwT2llS1hjOVJtUTRzR29Ld2dDX3dmSGRYRFc1di1VZndIVGMtc3pZNnBKRUh2VlU5RjJtZG80bHc?oc=5"
+          },
+          {
+            "label": "东方财富：ST恒信新设科技子公司，含多项AI业务 - 东方财富",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KNHNjdEdISXNQdVNaTFlvYklkWEtMME93NTdpODNNTXBDNGkxZm1UUEJLcGxSSjRHbngyeHRLTk45Z3dnNHpHRFozM0ladTBXNUt1NnY3UDk3U3pwcF9VZ3c2Zw?oc=5"
+          },
+          {
+            "label": "AFR：Instagram and Canva clash over where human design ends and AI begins -",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONEc0VVR3TFhWZU12clQ1UW1VLUt5dFRkV0RFQUJKUHVBOU5CREphc1h5RUtIcjZjNjlLNG1vQm5UZGktRDlrYXhqWGhSVkdITmp0Q09qQm9rTzFyQ0VmRld1S0EydmE5aXZteHVwRm9ldmFFeV9ONGFuTkNHaHM2bzRXM25wY0QzOXhmb0IybUZ2LU9zUVN3eWJWZXV6cFlfcFBJUDEyNnZCTlk5dW5laWF2UzVrdw?oc=5"
+          }
+        ],
+        "source": "Business Insider",
+        "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYWMzUmpLbVhBbWpiZk1faVBNdWJKQzJ5OXVseEdPODR0dElFVHZBS3o5YmpnMlAwTU1qaWZRUkdrdDcxR2U4MkhZZFRZLTMxUjJSTDR6emswcGEtak5NQWw1QVVWblRRWDFSQnZEZ05qQUl0aXZwT2llS1hjOVJtUTRzR29Ld2dDX3dmSGRYRFc1di1VZndIVGMtc3pZNnBKRUh2VlU5RjJtZG80bHc?oc=5"
+      },
+      {
         "slug": "ai-news-20261222-auto-1-c3e43b",
         "title": "面对“AI”首案，司法机关怎么办？",
         "category": "AI新闻",
@@ -30443,6 +30559,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261223-auto-1-16c319",
+        "title": "谷歌DeepMind推出安全监督智能",
+        "category": "AI使用教程",
+        "date": "2026-12-23",
+        "summary": "谷歌DeepMind推出安全监督智能体 可减少约三分之二提示词注入攻击 www.itsdw.cn",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "谷歌DeepMind推出安全监督智能 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "谷歌DeepMind推出安全监督智能体 可减少约三分之二提示词注入攻击 www.itsdw.cn",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "谷歌DeepMind推出安全监督智能体 可减少约三分之二提示词注入攻击 www.itsdw.cn",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "www.itsdw.cn：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQZnl2N1htMmxnXzB6Rld3MWpZTGI2c3JwN0wxdlJYeXh6ZUYzZnpZSk9ZZFVHUmtfQ09ZWlV5UnQ1NGFlaThKeHk2Y1I?oc=5"
+          },
+          {
+            "label": "https://zgeo.net/：Claude Code之父宣布「软件奇点」已至：AI编程逼近100%，GEO搜索排名逻辑面临重构 - https://zgeo.net/",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEUnAwZ01JbVhMZ0E4WWZBN1RLR3lFOEVLM3BaTkVpMWVXWGVsaUlVOUJ2WXZ4MXFoXy1uTFUtMENud0RJVnZKRmFjMDQ5ZDdMeWRmNzRqbHZ3Z3VIdjVPOHZUbTFRNFl5ZkFKanJDWDJRZw?oc=5"
+          },
+          {
+            "label": "LiveChennai：Vibe Coding Jobs in Chennai: Companies Hiring AI-Assisted Developers U",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iUUdCMk9iRmdIbVJBclVteXVUd0l1VFRhZ0NhTktIQU1WWjlscUFWanpaQS1kWGdOZEhadzRJcDRBeUpVRXhELWRpREtBWVlBc1NvYXhPLWRLN1UzWklPU0tMVE8wZm1nU2Z6ZFctVXlOQQ?oc=5"
+          }
+        ],
+        "source": "www.itsdw.cn",
+        "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQZnl2N1htMmxnXzB6Rld3MWpZTGI2c3JwN0wxdlJYeXh6ZUYzZnpZSk9ZZFVHUmtfQ09ZWlV5UnQ1NGFlaThKeHk2Y1I?oc=5"
+      },
+      {
         "slug": "ai-guide-20261222-auto-1-90e3ed",
         "title": "Best Free AI Video",
         "category": "AI使用教程",
@@ -45087,6 +45261,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261223-auto-1-26e586",
+        "title": "MiniSkydive Open-S",
+        "category": "开源项目",
+        "date": "2026-12-23",
+        "summary": "MiniSkydive Open-Source Agent Reports 47.5% on OSW",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "MiniSkydive Open-S 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "MiniSkydive Open-Source Agent Reports 47.5% on OSW",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "MiniSkydive Open-Source Agent Reports 47.5% on OSW",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Emergent：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82cWVrZ0dZemVVVXhncmRHZ3NoSlNqV3NwQ0FrS0g1OWN0V3JkYmsyNVM2eHRyaDlYc210MVREbmNyTEhTTVByYWtwellQb2FpTS1fdkx3VjZRcDRaUnNMaWNTTmRIcnBYZ0hNT1gwdnExZTV5Y0lBbHRn?oc=5"
+          },
+          {
+            "label": "Fello AI：Claude Code Alternatives: 10 Options Checked for 2026 - Fello AI",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YRi1zbjRteEQ2cV9USklzRFp3bWV3bmZJZTdWYlkxTng4Mk1meVdNZHZWbDhRNHNxZUtwdGUwZV83MmJiYXNCdjA1YmEyakhQUmtEOHFjdDQ?oc=5"
+          },
+          {
+            "label": "CyberSecurityNews：Anthropic's AI Scanner Flags 85,000 Security Issues Across 594 Open-So",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tVDB0azNJWkNiMUkzejROR19ua09QTkFySEhUam9SNlhKWDNxMkNRTmZqX2RHeURLaEdXLTROZVRoTWs0aDRqSnRmZ2tUSEk3UnIzNUFwcW1uNVNwZkdVbGVFZHNvVjBMSVHSAW9BVV95cUxPMDI2bGNvVk9oSzJtUm1rMWhkTTliMDRkYjVacmxHU3NmQ3dFdGVXSUtPMEVncXhuMndCdVRRc1BTbWRqU0ttVy1hZXF5SmoxVDRDeW1USDFBTWF6VDBfRXVndjc2dmJ0TkZCbm8wNlU?oc=5"
+          }
+        ],
+        "source": "Emergent",
+        "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82cWVrZ0dZemVVVXhncmRHZ3NoSlNqV3NwQ0FrS0g1OWN0V3JkYmsyNVM2eHRyaDlYc210MVREbmNyTEhTTVByYWtwellQb2FpTS1fdkx3VjZRcDRaUnNMaWNTTmRIcnBYZ0hNT1gwdnExZTV5Y0lBbHRn?oc=5"
+      },
+      {
+        "slug": "open-source-20261223-auto-2-68120a",
+        "title": "Claude Code Altern",
+        "category": "开源项目",
+        "date": "2026-12-23",
+        "summary": "Claude Code Alternatives: 10 Options Checked for 2",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Claude Code Altern 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Claude Code Alternatives: 10 Options Checked for 2",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Claude Code Alternatives: 10 Options Checked for 2",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Fello AI：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YRi1zbjRteEQ2cV9USklzRFp3bWV3bmZJZTdWYlkxTng4Mk1meVdNZHZWbDhRNHNxZUtwdGUwZV83MmJiYXNCdjA1YmEyakhQUmtEOHFjdDQ?oc=5"
+          },
+          {
+            "label": "Emergent：MiniSkydive Open-Source Agent Reports 47.5% on OSWorld-Verified - Emer",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82cWVrZ0dZemVVVXhncmRHZ3NoSlNqV3NwQ0FrS0g1OWN0V3JkYmsyNVM2eHRyaDlYc210MVREbmNyTEhTTVByYWtwellQb2FpTS1fdkx3VjZRcDRaUnNMaWNTTmRIcnBYZ0hNT1gwdnExZTV5Y0lBbHRn?oc=5"
+          },
+          {
+            "label": "CyberSecurityNews：Anthropic's AI Scanner Flags 85,000 Security Issues Across 594 Open-So",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tVDB0azNJWkNiMUkzejROR19ua09QTkFySEhUam9SNlhKWDNxMkNRTmZqX2RHeURLaEdXLTROZVRoTWs0aDRqSnRmZ2tUSEk3UnIzNUFwcW1uNVNwZkdVbGVFZHNvVjBMSVHSAW9BVV95cUxPMDI2bGNvVk9oSzJtUm1rMWhkTTliMDRkYjVacmxHU3NmQ3dFdGVXSUtPMEVncXhuMndCdVRRc1BTbWRqU0ttVy1hZXF5SmoxVDRDeW1USDFBTWF6VDBfRXVndjc2dmJ0TkZCbm8wNlU?oc=5"
+          }
+        ],
+        "source": "Fello AI",
+        "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YRi1zbjRteEQ2cV9USklzRFp3bWV3bmZJZTdWYlkxTng4Mk1meVdNZHZWbDhRNHNxZUtwdGUwZV83MmJiYXNCdjA1YmEyakhQUmtEOHFjdDQ?oc=5"
+      },
       {
         "slug": "open-source-20261222-auto-1-4d475b",
         "title": "Reflection AI open",
