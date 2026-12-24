@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261224-auto-1-e4d325",
+        "title": "日照职业技术大学获批2项山东省“人工",
+        "category": "AI新闻",
+        "date": "2026-12-24",
+        "summary": "日照职业技术大学获批2项山东省“人工智能+教育”创新研究与专用大模型垂直应用揭榜挂帅项目 中国网",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "日照职业技术大学获批2项山东省“人工 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "日照职业技术大学获批2项山东省“人工智能+教育”创新研究与专用大模型垂直应用揭榜挂帅项目 中国网",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "日照职业技术大学获批2项山东省“人工智能+教育”创新研究与专用大模型垂直应用揭榜挂帅项目 中国网",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "中国网：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iWktoVWJVTGlnbDEwaFRBU0JGLU1fS3h5QkFOMW5ka29rWHhnVGdBYzNyZmVQTllYZ19iTjRUYkFlZFZtVmVLTzF3ZGNKcGI2aTdWZnZwYW9FbWRDOWVzeHhCUU5SenFO?oc=5"
+          },
+          {
+            "label": "新浪网：媒体评“懂你意思”成B站年度弹幕：AI时代，人的独特价值愈发珍贵 - 新浪网",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OVkpKVkNtMTVFR01fNHhRb0ROeUd4T1FESi1ETTlxbWl4WERPWlNPdGxFckx2RDhqM2tiRkxDVk9hS21lX21zQld2QUdIN2NoLXZZY2FYaFNNdUh3aF9IZm4wUk9pcDY1ZnJzZDR4LXV6UjFzZEpGUDVOMXR6LWM?oc=5"
+          },
+          {
+            "label": "新浪网：安徽：抢抓人工智能重大机遇，统筹算力基础设施建设布局 - 新浪网",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE03NzFuTFRxMm9fNUNZUU1SWS1Rd0JBWWJIWnQzNmtYZE5qQ3V2STI0aHFKdi1ONFRuMEZfOGFJOWF0cXh0eWJrVTF0ZUpiTnc?oc=5"
+          }
+        ],
+        "source": "中国网",
+        "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iWktoVWJVTGlnbDEwaFRBU0JGLU1fS3h5QkFOMW5ka29rWHhnVGdBYzNyZmVQTllYZ19iTjRUYkFlZFZtVmVLTzF3ZGNKcGI2aTdWZnZwYW9FbWRDOWVzeHhCUU5SenFO?oc=5"
+      },
+      {
+        "slug": "ai-news-20261224-auto-2-386128",
+        "title": "媒体评“懂你意思”成B站年度弹幕：A",
+        "category": "AI新闻",
+        "date": "2026-12-24",
+        "summary": "媒体评“懂你意思”成B站年度弹幕：AI时代，人的独特价值愈发珍贵 新浪网",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "媒体评“懂你意思”成B站年度弹幕：A 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "媒体评“懂你意思”成B站年度弹幕：AI时代，人的独特价值愈发珍贵 新浪网",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "媒体评“懂你意思”成B站年度弹幕：AI时代，人的独特价值愈发珍贵 新浪网",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "新浪网：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OVkpKVkNtMTVFR01fNHhRb0ROeUd4T1FESi1ETTlxbWl4WERPWlNPdGxFckx2RDhqM2tiRkxDVk9hS21lX21zQld2QUdIN2NoLXZZY2FYaFNNdUh3aF9IZm4wUk9pcDY1ZnJzZDR4LXV6UjFzZEpGUDVOMXR6LWM?oc=5"
+          },
+          {
+            "label": "中国网：日照职业技术大学获批2项山东省“人工智能+教育”创新研究与专用大模型垂直应用揭榜挂帅项目 - 中国网",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iWktoVWJVTGlnbDEwaFRBU0JGLU1fS3h5QkFOMW5ka29rWHhnVGdBYzNyZmVQTllYZ19iTjRUYkFlZFZtVmVLTzF3ZGNKcGI2aTdWZnZwYW9FbWRDOWVzeHhCUU5SenFO?oc=5"
+          },
+          {
+            "label": "新浪网：安徽：抢抓人工智能重大机遇，统筹算力基础设施建设布局 - 新浪网",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE03NzFuTFRxMm9fNUNZUU1SWS1Rd0JBWWJIWnQzNmtYZE5qQ3V2STI0aHFKdi1ONFRuMEZfOGFJOWF0cXh0eWJrVTF0ZUpiTnc?oc=5"
+          }
+        ],
+        "source": "新浪网",
+        "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OVkpKVkNtMTVFR01fNHhRb0ROeUd4T1FESi1ETTlxbWl4WERPWlNPdGxFckx2RDhqM2tiRkxDVk9hS21lX21zQld2QUdIN2NoLXZZY2FYaFNNdUh3aF9IZm4wUk9pcDY1ZnJzZDR4LXV6UjFzZEpGUDVOMXR6LWM?oc=5"
+      },
+      {
         "slug": "ai-news-20261223-auto-1-96db80",
         "title": "ST恒信新设科技子公司，含多项AI业",
         "category": "AI新闻",
@@ -30559,6 +30675,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261224-auto-1-071647",
+        "title": "自动化学院科协开展AI科普创意挑战赛",
+        "category": "AI使用教程",
+        "date": "2026-12-24",
+        "summary": "自动化学院科协开展AI科普创意挑战赛 南京信息工程大学",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "自动化学院科协开展AI科普创意挑战赛 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "自动化学院科协开展AI科普创意挑战赛 南京信息工程大学",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "自动化学院科协开展AI科普创意挑战赛 南京信息工程大学",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "南京信息工程大学：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42QlZwTVJkOGZOLWctRm1fQXBITkF2LWtvYWRNUEF3RG9SUDE0aGdLTzZrd2hvTVhraDJJemplamNsZnF3c1laY3kxWWVlVFVKZ3NIV2prYnRYQQ?oc=5"
+          },
+          {
+            "label": "智源社区：在线教程| 0.9B识别模型搭配全新版面分析，PaddleOCR-VL-1.8攻克拍照畸变/生僻字与复杂表格解析 - 智源社区",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTN0d3dk05UHQxYloyYzRhR0t6YXZiSFE4dU4yYXhadlpUcU0yTlRlS3lJdldkbTVNMVhFUWNialB3alMzRmdfTw?oc=5"
+          },
+          {
+            "label": "36Kr：告别无效忙碌：用“约束理论”5步揪出人生短板（附AI自测提示词） - 36Kr",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UTXh2elBrZjlPandQS25MZDRvUHpQMXY5R3BxYzhOb0cyQzk3dUpGcG1IRHRaMHBZZ3Ztd25BWDFfeTh2WWo2VG01Y3VsN2FO?oc=5"
+          }
+        ],
+        "source": "南京信息工程大学",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42QlZwTVJkOGZOLWctRm1fQXBITkF2LWtvYWRNUEF3RG9SUDE0aGdLTzZrd2hvTVhraDJJemplamNsZnF3c1laY3kxWWVlVFVKZ3NIV2prYnRYQQ?oc=5"
+      },
+      {
         "slug": "ai-guide-20261223-auto-1-16c319",
         "title": "谷歌DeepMind推出安全监督智能",
         "category": "AI使用教程",
@@ -45261,6 +45435,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261224-auto-1-4bf9b4",
+        "title": "Best Free AI for C",
+        "category": "开源项目",
+        "date": "2026-12-24",
+        "summary": "Best Free AI for Coding in 2026: DeepSeek V4 Pro,",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Best Free AI for C 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Best Free AI for Coding in 2026: DeepSeek V4 Pro,",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Best Free AI for Coding in 2026: DeepSeek V4 Pro,",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Fello AI：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OQ0wxTkJuMzZjN2toSklxNXFNVmJGVjZWUGxRc2NpWUU5U3FTaUhpNmhhT0o0Ujk3WEVxdGRnWDJ5QVNjaGRIVlM0OHNPbWlJOUJ5MW02dw?oc=5"
+          },
+          {
+            "label": "astig.ph：Track hidden AI costs offline with the new agent-cost-audit tool - ast",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03bkw4V2dudmVvUHg3djVYbzV3UDFVakJ0YWRWR191T3F6MGlFQ2hMQ21DaHhEeU1CQ0tuUE9LR0p6clM3SnYxS2szelB5OWs4bXVpSlFoVFdJdE5Qd2FKZ2NOMDdySF9ycDNr?oc=5"
+          },
+          {
+            "label": "Blockchain News：Open-Source AI Tool for UI/UX Design Surges on GitHub with v2.0 Update",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PM1dxajlmZ1ZkUElxajh2dFh0WDdxNER1SW1obDNrNGl5NlVncnJ4RG55UlYzbUJKcmpQaU5PNXAyVHlVZWVHUkoyUXU5Vk5jRHNIMTFvZkVSd0VmN01tVVlwQlhhU2psUHlPcWxpeWE1RUFCWm9NRldWeG4?oc=5"
+          }
+        ],
+        "source": "Fello AI",
+        "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OQ0wxTkJuMzZjN2toSklxNXFNVmJGVjZWUGxRc2NpWUU5U3FTaUhpNmhhT0o0Ujk3WEVxdGRnWDJ5QVNjaGRIVlM0OHNPbWlJOUJ5MW02dw?oc=5"
+      },
+      {
+        "slug": "open-source-20261224-auto-2-5c587b",
+        "title": "Track hidden AI co",
+        "category": "开源项目",
+        "date": "2026-12-24",
+        "summary": "Track hidden AI costs offline with the new agent-c",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Track hidden AI co 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Track hidden AI costs offline with the new agent-c",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Track hidden AI costs offline with the new agent-c",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "astig.ph：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03bkw4V2dudmVvUHg3djVYbzV3UDFVakJ0YWRWR191T3F6MGlFQ2hMQ21DaHhEeU1CQ0tuUE9LR0p6clM3SnYxS2szelB5OWs4bXVpSlFoVFdJdE5Qd2FKZ2NOMDdySF9ycDNr?oc=5"
+          },
+          {
+            "label": "Fello AI：Best Free AI for Coding in 2026: DeepSeek V4 Pro, Qwen 3.6 & Kimi K2.6",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OQ0wxTkJuMzZjN2toSklxNXFNVmJGVjZWUGxRc2NpWUU5U3FTaUhpNmhhT0o0Ujk3WEVxdGRnWDJ5QVNjaGRIVlM0OHNPbWlJOUJ5MW02dw?oc=5"
+          },
+          {
+            "label": "Blockchain News：Open-Source AI Tool for UI/UX Design Surges on GitHub with v2.0 Update",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PM1dxajlmZ1ZkUElxajh2dFh0WDdxNER1SW1obDNrNGl5NlVncnJ4RG55UlYzbUJKcmpQaU5PNXAyVHlVZWVHUkoyUXU5Vk5jRHNIMTFvZkVSd0VmN01tVVlwQlhhU2psUHlPcWxpeWE1RUFCWm9NRldWeG4?oc=5"
+          }
+        ],
+        "source": "astig.ph",
+        "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03bkw4V2dudmVvUHg3djVYbzV3UDFVakJ0YWRWR191T3F6MGlFQ2hMQ21DaHhEeU1CQ0tuUE9LR0p6clM3SnYxS2szelB5OWs4bXVpSlFoVFdJdE5Qd2FKZ2NOMDdySF9ycDNr?oc=5"
+      },
       {
         "slug": "open-source-20261223-auto-1-26e586",
         "title": "MiniSkydive Open-S",
