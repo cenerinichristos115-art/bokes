@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261225-auto-1-f6b31a",
+        "title": "我国生成式AI用户超7亿人 技术赋能",
+        "category": "AI新闻",
+        "date": "2026-12-25",
+        "summary": "我国生成式AI用户超7亿人 技术赋能产业升级激活数字消费 新浪网",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "我国生成式AI用户超7亿人 技术赋能 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "我国生成式AI用户超7亿人 技术赋能产业升级激活数字消费 新浪网",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "我国生成式AI用户超7亿人 技术赋能产业升级激活数字消费 新浪网",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "新浪网：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrbGdfWXhqQUY3cUU1bFBxSVpGMnZnUVVpUnVsdU5qNkcxaDhvYTZvNVZOajlEbGRNY1d6TTBpamFrTklrd1NHV01oM1UtdnE4M1Q0VmNzMWVXMFVaU0VkYWNmSDRhSU1RdEZEZUt0NG9iUkE?oc=5"
+          },
+          {
+            "label": "紫牛新闻：像小侦探一样寻找AI秘密，南林大携手北小红山分校开展“AI赋能”示范活动 - 紫牛新闻",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sdmN5UE9ZQWJUZVlEOEN4YmpXMVJkZ2w2WG91RDhCbzMwc3BZV2tQT2JkYnY3OUtNcWdCa3JhT2NrXzhLV3QyOThkV1B1SjJ2N3dLeGYtMFB2TEdldVFPYVBmOEhRZlBR?oc=5"
+          },
+          {
+            "label": "凤凰网：一天罚70万后，Meta智能眼镜遭荷兰禁售与全球隐私围剿 - 凤凰网",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QSjZJbnRiamN1ZDZ6SjlieVhIMzlIQTh0S3BCeE9hTFNieXE5TUhhRlhmS1diLTRTWm5JVl8yaHllTTVEQ0Q3aWxocjJPMnJNQXc?oc=5"
+          }
+        ],
+        "source": "新浪网",
+        "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrbGdfWXhqQUY3cUU1bFBxSVpGMnZnUVVpUnVsdU5qNkcxaDhvYTZvNVZOajlEbGRNY1d6TTBpamFrTklrd1NHV01oM1UtdnE4M1Q0VmNzMWVXMFVaU0VkYWNmSDRhSU1RdEZEZUt0NG9iUkE?oc=5"
+      },
+      {
+        "slug": "ai-news-20261225-auto-2-f2a829",
+        "title": "像小侦探一样寻找AI秘密，南林大携手",
+        "category": "AI新闻",
+        "date": "2026-12-25",
+        "summary": "像小侦探一样寻找AI秘密，南林大携手北小红山分校开展“AI赋能”示范活动 紫牛新闻",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "像小侦探一样寻找AI秘密，南林大携手 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "像小侦探一样寻找AI秘密，南林大携手北小红山分校开展“AI赋能”示范活动 紫牛新闻",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "像小侦探一样寻找AI秘密，南林大携手北小红山分校开展“AI赋能”示范活动 紫牛新闻",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "紫牛新闻：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sdmN5UE9ZQWJUZVlEOEN4YmpXMVJkZ2w2WG91RDhCbzMwc3BZV2tQT2JkYnY3OUtNcWdCa3JhT2NrXzhLV3QyOThkV1B1SjJ2N3dLeGYtMFB2TEdldVFPYVBmOEhRZlBR?oc=5"
+          },
+          {
+            "label": "新浪网：我国生成式AI用户超7亿人 技术赋能产业升级激活数字消费 - 新浪网",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrbGdfWXhqQUY3cUU1bFBxSVpGMnZnUVVpUnVsdU5qNkcxaDhvYTZvNVZOajlEbGRNY1d6TTBpamFrTklrd1NHV01oM1UtdnE4M1Q0VmNzMWVXMFVaU0VkYWNmSDRhSU1RdEZEZUt0NG9iUkE?oc=5"
+          },
+          {
+            "label": "凤凰网：一天罚70万后，Meta智能眼镜遭荷兰禁售与全球隐私围剿 - 凤凰网",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QSjZJbnRiamN1ZDZ6SjlieVhIMzlIQTh0S3BCeE9hTFNieXE5TUhhRlhmS1diLTRTWm5JVl8yaHllTTVEQ0Q3aWxocjJPMnJNQXc?oc=5"
+          }
+        ],
+        "source": "紫牛新闻",
+        "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sdmN5UE9ZQWJUZVlEOEN4YmpXMVJkZ2w2WG91RDhCbzMwc3BZV2tQT2JkYnY3OUtNcWdCa3JhT2NrXzhLV3QyOThkV1B1SjJ2N3dLeGYtMFB2TEdldVFPYVBmOEhRZlBR?oc=5"
+      },
+      {
         "slug": "ai-news-20261224-auto-1-e4d325",
         "title": "日照职业技术大学获批2项山东省“人工",
         "category": "AI新闻",
@@ -30675,6 +30791,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261225-auto-1-be1f59",
+        "title": "ChatGPT排名无秘密提示词三大平",
+        "category": "AI使用教程",
+        "date": "2026-12-25",
+        "summary": "ChatGPT排名无秘密提示词三大平台文档口径一致- 业界 亿邦动力网",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "ChatGPT排名无秘密提示词三大平 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "ChatGPT排名无秘密提示词三大平台文档口径一致- 业界 亿邦动力网",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "ChatGPT排名无秘密提示词三大平台文档口径一致- 业界 亿邦动力网",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "亿邦动力网：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoeDMxVHFXbDFMV3kxMFNxd19oZ2ttNjZmTlcxY1ZUbjJGTVhvRlFJdUhlUmZGWVh5UXYtdTBBNmg3QVNZd1lPQ3lnQjhFenFTRFFFRDdB?oc=5"
+          },
+          {
+            "label": "TechGig：Testing AI systems requires shifting from pass/fail to statistics, say",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdktubGJkb25KRWVlaEJGWDNJQk55R2R0TmFuN05Jb3liOUUzam9VS2M2WTk5MGdWam5JM3ZjcUZlOWw2Sk5SSV9MRG5yNUZWdkctSDVnSV9oak9OWVJDb2EtTjZvZHE2alZYWk1SYzFXZl9vQzlfUk1nUWZNNll1d1lsUXM5a2pCZklpUFVnZzhKY3lpOHNFTVRFRlV5SVpidlhUUDUxTkhRU1lxRW9zeHFOcHNONkx6SWhIdFlud2xfVWVESU9vRGZnR1BWRTRhUVlSeWR4UdIB3AFBVV95cUxPZVhOR2RYaXdpMlZINnpQa1cwU0FtXy03WmF5Y0lSUkVMazZyUlZGRTlRakdFWVFvWmNGMmJOdDZjcEJkYzB4RU9ZYlpqN3JTcFA4Zk1uYnJ1RmJWN0ZFa1Vha2NWWkgwb3BsdHFjQ2tkQXVmYXViMDVtRThkWTNoVmUxUUViY2tjcGFud1g2WTg3bWR4cFE5am9GVm5uMk52R0JsdXMzUU5jSHhCMHlYQnhRNU5ZZGp4YnhUWmxYNWd6N0RFdUZQWjNXZEx4UFVzcWlEVHdkMjVPOERn?oc=5"
+          },
+          {
+            "label": "https://guan.media/：上海报业集团举行AI视觉、视频表达进阶培训 - https://guan.media/",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PWnduOVY3NlEtTTVpT2R1Q21WR3BFUkdjMWZUQVcyNjFta1ZtMjZHU1RDYldaelZBOGp3Wl96WVhnMGlzWmVrQ29jWGI3bjlCWm9Z?oc=5"
+          }
+        ],
+        "source": "亿邦动力网",
+        "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoeDMxVHFXbDFMV3kxMFNxd19oZ2ttNjZmTlcxY1ZUbjJGTVhvRlFJdUhlUmZGWVh5UXYtdTBBNmg3QVNZd1lPQ3lnQjhFenFTRFFFRDdB?oc=5"
+      },
+      {
         "slug": "ai-guide-20261224-auto-1-071647",
         "title": "自动化学院科协开展AI科普创意挑战赛",
         "category": "AI使用教程",
@@ -45435,6 +45609,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261225-auto-1-25197b",
+        "title": "协议数突破 40+: uniTerm",
+        "category": "开源项目",
+        "date": "2026-12-25",
+        "summary": "协议数突破 40+: uniTerm v2.3 发布, 新增 WinRM 与宏命令, AI 支持多会",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "协议数突破 40+: uniTerm 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "协议数突破 40+: uniTerm v2.3 发布, 新增 WinRM 与宏命令, AI 支持多会",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "协议数突破 40+: uniTerm v2.3 发布, 新增 WinRM 与宏命令, AI 支持多会",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "OSCHINA：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XYjQ3MzNCZGJ1aWxJd2NpUUtQbFRBRTYySTB5eHNBQ1hOWVc3VFR5TGx3WkwzSFlmdmZZOWI5bHNRNTNYQU4taHc0RQ?oc=5"
+          },
+          {
+            "label": "Pandaily：Zhipu AI Releases Open Weights for GLM-5.4, a 754B Loop Transformer Fl",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zaW5kRVNJeFVuLWl2QlVGNkpjVm5icEpybnFad3V5N1I1OUpCb2llRWQwR3NqOW1hMVZKWjZRMHdlWkd1LVNyZHlRcXpnVDZtcXlxd3l6dkpXTk1KUF9FZlJVcHFhZGpzUFFGUXFtTExqb2Mwc2R2Ry1Xb3E?oc=5"
+          },
+          {
+            "label": "cnBeta.COM：蚂蚁集团旗下AI团队发布的新模型采用MITNC许可证禁止A社使用- AI 人工智能 - cnBeta.COM",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsLVNNOU1iZG9SRWh1NUNWbjRENVowVk1NMUNqQjdJYjYycGJpTVhPVzlQcHFkMklmNm5XN3dVbGpOaHRmNjJRQ1IxRGxYekVSM2wzMHZmdXZNQm85S0R0cQ?oc=5"
+          }
+        ],
+        "source": "OSCHINA",
+        "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XYjQ3MzNCZGJ1aWxJd2NpUUtQbFRBRTYySTB5eHNBQ1hOWVc3VFR5TGx3WkwzSFlmdmZZOWI5bHNRNTNYQU4taHc0RQ?oc=5"
+      },
+      {
+        "slug": "open-source-20261225-auto-2-a4d15c",
+        "title": "Zhipu AI Releases",
+        "category": "开源项目",
+        "date": "2026-12-25",
+        "summary": "Zhipu AI Releases Open Weights for GLM-5.4, a 754B",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Zhipu AI Releases 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Zhipu AI Releases Open Weights for GLM-5.4, a 754B",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Zhipu AI Releases Open Weights for GLM-5.4, a 754B",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Pandaily：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zaW5kRVNJeFVuLWl2QlVGNkpjVm5icEpybnFad3V5N1I1OUpCb2llRWQwR3NqOW1hMVZKWjZRMHdlWkd1LVNyZHlRcXpnVDZtcXlxd3l6dkpXTk1KUF9FZlJVcHFhZGpzUFFGUXFtTExqb2Mwc2R2Ry1Xb3E?oc=5"
+          },
+          {
+            "label": "OSCHINA：协议数突破 40+: uniTerm v2.3 发布, 新增 WinRM 与宏命令, AI 支持多会话 - OSCHINA",
+            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XYjQ3MzNCZGJ1aWxJd2NpUUtQbFRBRTYySTB5eHNBQ1hOWVc3VFR5TGx3WkwzSFlmdmZZOWI5bHNRNTNYQU4taHc0RQ?oc=5"
+          },
+          {
+            "label": "cnBeta.COM：蚂蚁集团旗下AI团队发布的新模型采用MITNC许可证禁止A社使用- AI 人工智能 - cnBeta.COM",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsLVNNOU1iZG9SRWh1NUNWbjRENVowVk1NMUNqQjdJYjYycGJpTVhPVzlQcHFkMklmNm5XN3dVbGpOaHRmNjJRQ1IxRGxYekVSM2wzMHZmdXZNQm85S0R0cQ?oc=5"
+          }
+        ],
+        "source": "Pandaily",
+        "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zaW5kRVNJeFVuLWl2QlVGNkpjVm5icEpybnFad3V5N1I1OUpCb2llRWQwR3NqOW1hMVZKWjZRMHdlWkd1LVNyZHlRcXpnVDZtcXlxd3l6dkpXTk1KUF9FZlJVcHFhZGpzUFFGUXFtTExqb2Mwc2R2Ry1Xb3E?oc=5"
+      },
       {
         "slug": "open-source-20261224-auto-1-4bf9b4",
         "title": "Best Free AI for C",
