@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261226-auto-1-b330b3",
+        "title": "一人公司从哪三方面发力？2026中关",
+        "category": "AI新闻",
+        "date": "2026-12-26",
+        "summary": "一人公司从哪三方面发力？2026中关村人工智能OPC创业者大会答题 京报网",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "一人公司从哪三方面发力？2026中关 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "一人公司从哪三方面发力？2026中关村人工智能OPC创业者大会答题 京报网",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "一人公司从哪三方面发力？2026中关村人工智能OPC创业者大会答题 京报网",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "京报网：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9taDFCTU9yYldvNF9XbkJvTld2d21UT2stQ2kyWGEzZVp5S3U4Q1A1TFQzenNtTmZQQm5PdUZwZHdWUHBMdS1QbkxNZi1CMER0Si1ydHdGX05rWGR2Tmc?oc=5"
+          },
+          {
+            "label": "Euronews.com：Europe lost the AI race - can quantum be its second chance? - Euronews",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT19CQlE5b1JfZW5LNlVQdlFWNmZqSElRQzVjekVNRVI5TnF2UklYSXhkbmdqSGtPNzFqTHZYMEE0VTBqWDROMUxSV0Jlc2lyNl8wVkszaFFBdXpvaUs4Y05ma0lUaWxDdUhZTmRGRm95WjRlVXdUOHRVZ2FTeE1HX0VGRUtlNy1vcTNaUFJMX3NQMEowUGVn?oc=5"
+          },
+          {
+            "label": "ThePaper.cn：什么是OPC？与传统个体户有何不同？十个问题读懂“一人公司” - ThePaper.cn",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zbFdWUGZycEZxX21OOEZTZnluTC14YkNIR1Jsb1lCS3JlQ29FQmhvMExUNHFoVS1hdEhEVVZxSXVmOHgxOW9IdEdkQi1udmM3ZmJhWHpLT2FWQlpuTmVqUw?oc=5"
+          }
+        ],
+        "source": "京报网",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9taDFCTU9yYldvNF9XbkJvTld2d21UT2stQ2kyWGEzZVp5S3U4Q1A1TFQzenNtTmZQQm5PdUZwZHdWUHBMdS1QbkxNZi1CMER0Si1ydHdGX05rWGR2Tmc?oc=5"
+      },
+      {
+        "slug": "ai-news-20261226-auto-2-d8a9d7",
+        "title": "Europe lost the AI",
+        "category": "AI新闻",
+        "date": "2026-12-26",
+        "summary": "Europe lost the AI race - can quantum be its secon",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Europe lost the AI 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Europe lost the AI race - can quantum be its secon",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Europe lost the AI race - can quantum be its secon",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Euronews.com：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT19CQlE5b1JfZW5LNlVQdlFWNmZqSElRQzVjekVNRVI5TnF2UklYSXhkbmdqSGtPNzFqTHZYMEE0VTBqWDROMUxSV0Jlc2lyNl8wVkszaFFBdXpvaUs4Y05ma0lUaWxDdUhZTmRGRm95WjRlVXdUOHRVZ2FTeE1HX0VGRUtlNy1vcTNaUFJMX3NQMEowUGVn?oc=5"
+          },
+          {
+            "label": "京报网：一人公司从哪三方面发力？2026中关村人工智能OPC创业者大会答题 - 京报网",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9taDFCTU9yYldvNF9XbkJvTld2d21UT2stQ2kyWGEzZVp5S3U4Q1A1TFQzenNtTmZQQm5PdUZwZHdWUHBMdS1QbkxNZi1CMER0Si1ydHdGX05rWGR2Tmc?oc=5"
+          },
+          {
+            "label": "ThePaper.cn：什么是OPC？与传统个体户有何不同？十个问题读懂“一人公司” - ThePaper.cn",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zbFdWUGZycEZxX21OOEZTZnluTC14YkNIR1Jsb1lCS3JlQ29FQmhvMExUNHFoVS1hdEhEVVZxSXVmOHgxOW9IdEdkQi1udmM3ZmJhWHpLT2FWQlpuTmVqUw?oc=5"
+          }
+        ],
+        "source": "Euronews.com",
+        "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT19CQlE5b1JfZW5LNlVQdlFWNmZqSElRQzVjekVNRVI5TnF2UklYSXhkbmdqSGtPNzFqTHZYMEE0VTBqWDROMUxSV0Jlc2lyNl8wVkszaFFBdXpvaUs4Y05ma0lUaWxDdUhZTmRGRm95WjRlVXdUOHRVZ2FTeE1HX0VGRUtlNy1vcTNaUFJMX3NQMEowUGVn?oc=5"
+      },
+      {
         "slug": "ai-news-20261225-auto-1-f6b31a",
         "title": "我国生成式AI用户超7亿人 技术赋能",
         "category": "AI新闻",
@@ -30791,6 +30907,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261226-auto-1-dcba5f",
+        "title": "AI New Year Resolu",
+        "category": "AI使用教程",
+        "date": "2026-12-26",
+        "summary": "AI New Year Resolutions 2027: 10 Small Habits expl",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "AI New Year Resolu 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "AI New Year Resolutions 2027: 10 Small Habits expl",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "AI New Year Resolutions 2027: 10 Small Habits expl",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "explainx.ai：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11N0FtNjZxVW9xRUx4bDZXNzlPbEFBSUdYTEJxWUdaUWtfZFFRbjNwcnN6TnY5Ml9fTkxpLUFkaEk1c0Q1XzZWbjlQNm8ySVVxaFl2UUhFSXFjUkZPc0xhT04wQQ?oc=5"
+          },
+          {
+            "label": "第一电动网：光会写提示词难求职！雇主更看重批判性思维和判断力 - 第一电动网",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54ZktVUkVLdlpkdDVJOFBMTVZTNFpMZjU5RVdaMVZoQzQzeHlLdFpERnFQcUI0ZVpKOWw0NUFiTXEwajI1OEEtRm9TckRWZw?oc=5"
+          },
+          {
+            "label": "Pasquale Pillitteri：Ruby 4.1发布，ZJIT可用于生产环境 - Pasquale Pillitteri",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WeEduUjA5MndpblF3eF94QVJkU2JKelpwMGgwMndzQ19IVUxVa1hpVWRmYXM3R2ZmVVVvV25Id0Z0a21VV2RiWGY1Y3hqVEdfY1dzaFRQVWxEdVFLREs0Q2syQU5qUE5UTUJBYmw0SzhsRGVUcXhxeVJGZWVzWms?oc=5"
+          }
+        ],
+        "source": "explainx.ai",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11N0FtNjZxVW9xRUx4bDZXNzlPbEFBSUdYTEJxWUdaUWtfZFFRbjNwcnN6TnY5Ml9fTkxpLUFkaEk1c0Q1XzZWbjlQNm8ySVVxaFl2UUhFSXFjUkZPc0xhT04wQQ?oc=5"
+      },
+      {
         "slug": "ai-guide-20261225-auto-1-be1f59",
         "title": "ChatGPT排名无秘密提示词三大平",
         "category": "AI使用教程",
@@ -45609,6 +45783,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261226-auto-1-ecc31f",
+        "title": "Japan's small open",
+        "category": "开源项目",
+        "date": "2026-12-26",
+        "summary": "Japan's small open model beats its own flagship af",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Japan's small open 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Japan's small open model beats its own flagship af",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Japan's small open model beats its own flagship af",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Business Upturn：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdXFTdW9qaFN1TE9iT1FzazVoMzhoRXpFOUhrZjZ2MkItZkJXdnNtVDhTQWxlcUxXb2lVUm9penRjZXU5b2gwZGRDbE9IU1dIa01CdURsTHF0RGlLc01CTGFweWdvQXM1NlpPQThubHhrY0NlbFAwRF90YldtZEpuVGFRclYxOEo3V1EyUjh0VlM2OFpvTGFrWU5jdGxlUnFzeE14aEVzV0h3R3FKQzZuWGdkdHE?oc=5"
+          },
+          {
+            "label": "www.itsdw.cn：前纳德拉顾问称WinUI执念正拖累微软Win11生态 - www.itsdw.cn",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TMXhrNjJ0cnZOSnhyck85dm5HXzd4dEtWRk1HMzZZU3c5Skp2dHA1em9rMFFZTnBRYzJsTllfWE9GQS1ldUJMS0xUajY?oc=5"
+          },
+          {
+            "label": "CEO Economy：微软GraphRAG:不只定位文档位置,更绘制企业文档间的关联图谱 - CEO Economy",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN1FySUFnYWdHWWdCbmRFMUE1UzhrWnlTbUY3MVIwZ24tMDJJcUVxNDhtYmVzclhpa1p0U0ZBc2t2bmhqeG5fRHZXWXRMWVFHYkpxNDFqZkdTUjNCdXVxWWJHTWZHbF83dnhiYXZOelFQbUtSZW11TUhVaFZ0eS00S1dvbGlhMU1RLTNMNGJNaTZlZU9pbUlZTUJn?oc=5"
+          }
+        ],
+        "source": "Business Upturn",
+        "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdXFTdW9qaFN1TE9iT1FzazVoMzhoRXpFOUhrZjZ2MkItZkJXdnNtVDhTQWxlcUxXb2lVUm9penRjZXU5b2gwZGRDbE9IU1dIa01CdURsTHF0RGlLc01CTGFweWdvQXM1NlpPQThubHhrY0NlbFAwRF90YldtZEpuVGFRclYxOEo3V1EyUjh0VlM2OFpvTGFrWU5jdGxlUnFzeE14aEVzV0h3R3FKQzZuWGdkdHE?oc=5"
+      },
+      {
+        "slug": "open-source-20261226-auto-2-24b4c3",
+        "title": "前纳德拉顾问称WinUI执念正拖累微",
+        "category": "开源项目",
+        "date": "2026-12-26",
+        "summary": "前纳德拉顾问称WinUI执念正拖累微软Win11生态 www.itsdw.cn",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "前纳德拉顾问称WinUI执念正拖累微 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "前纳德拉顾问称WinUI执念正拖累微软Win11生态 www.itsdw.cn",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "前纳德拉顾问称WinUI执念正拖累微软Win11生态 www.itsdw.cn",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "www.itsdw.cn：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TMXhrNjJ0cnZOSnhyck85dm5HXzd4dEtWRk1HMzZZU3c5Skp2dHA1em9rMFFZTnBRYzJsTllfWE9GQS1ldUJMS0xUajY?oc=5"
+          },
+          {
+            "label": "Business Upturn：Japan's small open model beats its own flagship after a training rewri",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdXFTdW9qaFN1TE9iT1FzazVoMzhoRXpFOUhrZjZ2MkItZkJXdnNtVDhTQWxlcUxXb2lVUm9penRjZXU5b2gwZGRDbE9IU1dIa01CdURsTHF0RGlLc01CTGFweWdvQXM1NlpPQThubHhrY0NlbFAwRF90YldtZEpuVGFRclYxOEo3V1EyUjh0VlM2OFpvTGFrWU5jdGxlUnFzeE14aEVzV0h3R3FKQzZuWGdkdHE?oc=5"
+          },
+          {
+            "label": "CEO Economy：微软GraphRAG:不只定位文档位置,更绘制企业文档间的关联图谱 - CEO Economy",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN1FySUFnYWdHWWdCbmRFMUE1UzhrWnlTbUY3MVIwZ24tMDJJcUVxNDhtYmVzclhpa1p0U0ZBc2t2bmhqeG5fRHZXWXRMWVFHYkpxNDFqZkdTUjNCdXVxWWJHTWZHbF83dnhiYXZOelFQbUtSZW11TUhVaFZ0eS00S1dvbGlhMU1RLTNMNGJNaTZlZU9pbUlZTUJn?oc=5"
+          }
+        ],
+        "source": "www.itsdw.cn",
+        "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TMXhrNjJ0cnZOSnhyck85dm5HXzd4dEtWRk1HMzZZU3c5Skp2dHA1em9rMFFZTnBRYzJsTllfWE9GQS1ldUJMS0xUajY?oc=5"
+      },
       {
         "slug": "open-source-20261225-auto-1-25197b",
         "title": "协议数突破 40+: uniTerm",
