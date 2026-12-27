@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261227-auto-1-85224f",
+        "title": "高盛报告：今年全球存储芯片价格已暴涨",
+        "category": "AI新闻",
+        "date": "2026-12-27",
+        "summary": "高盛报告：今年全球存储芯片价格已暴涨300% 预计2028年转跌 新浪网",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "高盛报告：今年全球存储芯片价格已暴涨 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "高盛报告：今年全球存储芯片价格已暴涨300% 预计2028年转跌 新浪网",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "高盛报告：今年全球存储芯片价格已暴涨300% 预计2028年转跌 新浪网",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "新浪网：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ1lkM2UtQzdRcW1DTndRWVlMVW1kaXMtU0lvVHg5V3FuT2VhN0gtWEtHWjQtZVByR3Q4aHJNR21mTGJ5RHIxYVVpcGdqWXBUQVQ5eHdWWi0xbDNaUkV3dWZhNEw0T3o4RFNUdE5LSXFoanpQNXZzSVh6ZGlZMGZkaEZJOA?oc=5"
+          },
+          {
+            "label": "联合早报：消息：黑客利用AI攻击中国50多家支付机构 - 联合早报",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQZEIySFg3RjFzVXp0OU91S1o4YXhUYTI0bGdOZWFObGo2Wm0wVnZ2NDhlZFFuc1FHLUozc3U2NHppMmtFMDAxNTRmcGVPaHFtNFk2Z0EwTldKdTlKM1lrUDRTT3dtNThBeV9n?oc=5"
+          },
+          {
+            "label": "中安在线：英媒警示2027 年全球经济五大风险 - 中安在线",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZV1pFdlpDSDQyaGZJZXEzRHl1cE9wWUNqSmwwald2bzZ2QlRxSDV1a2pyUkpXcFVxYzZRSU9lOTBoNTkwVVFtRFRmZGVWTTF2NDMtWGRfMm1jQQ?oc=5"
+          }
+        ],
+        "source": "新浪网",
+        "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ1lkM2UtQzdRcW1DTndRWVlMVW1kaXMtU0lvVHg5V3FuT2VhN0gtWEtHWjQtZVByR3Q4aHJNR21mTGJ5RHIxYVVpcGdqWXBUQVQ5eHdWWi0xbDNaUkV3dWZhNEw0T3o4RFNUdE5LSXFoanpQNXZzSVh6ZGlZMGZkaEZJOA?oc=5"
+      },
+      {
+        "slug": "ai-news-20261227-auto-2-deaa11",
+        "title": "消息：黑客利用AI攻击中国50多家支",
+        "category": "AI新闻",
+        "date": "2026-12-27",
+        "summary": "消息：黑客利用AI攻击中国50多家支付机构 联合早报",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "消息：黑客利用AI攻击中国50多家支 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "消息：黑客利用AI攻击中国50多家支付机构 联合早报",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "消息：黑客利用AI攻击中国50多家支付机构 联合早报",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "联合早报：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQZEIySFg3RjFzVXp0OU91S1o4YXhUYTI0bGdOZWFObGo2Wm0wVnZ2NDhlZFFuc1FHLUozc3U2NHppMmtFMDAxNTRmcGVPaHFtNFk2Z0EwTldKdTlKM1lrUDRTT3dtNThBeV9n?oc=5"
+          },
+          {
+            "label": "新浪网：高盛报告：今年全球存储芯片价格已暴涨300% 预计2028年转跌 - 新浪网",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ1lkM2UtQzdRcW1DTndRWVlMVW1kaXMtU0lvVHg5V3FuT2VhN0gtWEtHWjQtZVByR3Q4aHJNR21mTGJ5RHIxYVVpcGdqWXBUQVQ5eHdWWi0xbDNaUkV3dWZhNEw0T3o4RFNUdE5LSXFoanpQNXZzSVh6ZGlZMGZkaEZJOA?oc=5"
+          },
+          {
+            "label": "中安在线：英媒警示2027 年全球经济五大风险 - 中安在线",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZV1pFdlpDSDQyaGZJZXEzRHl1cE9wWUNqSmwwald2bzZ2QlRxSDV1a2pyUkpXcFVxYzZRSU9lOTBoNTkwVVFtRFRmZGVWTTF2NDMtWGRfMm1jQQ?oc=5"
+          }
+        ],
+        "source": "联合早报",
+        "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQZEIySFg3RjFzVXp0OU91S1o4YXhUYTI0bGdOZWFObGo2Wm0wVnZ2NDhlZFFuc1FHLUozc3U2NHppMmtFMDAxNTRmcGVPaHFtNFk2Z0EwTldKdTlKM1lrUDRTT3dtNThBeV9n?oc=5"
+      },
+      {
         "slug": "ai-news-20261226-auto-1-b330b3",
         "title": "一人公司从哪三方面发力？2026中关",
         "category": "AI新闻",
@@ -30907,6 +31023,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261227-auto-1-b5d859",
+        "title": "乒乓比赛直播_乒乓球赛事在线直播_乒",
+        "category": "AI使用教程",
+        "date": "2026-12-27",
+        "summary": "乒乓比赛直播_乒乓球赛事在线直播_乒乓球比赛视频回放_最新乒乓赛事 亿邦动力网",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "乒乓比赛直播_乒乓球赛事在线直播_乒 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "乒乓比赛直播_乒乓球赛事在线直播_乒乓球比赛视频回放_最新乒乓赛事 亿邦动力网",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "乒乓比赛直播_乒乓球赛事在线直播_乒乓球比赛视频回放_最新乒乓赛事 亿邦动力网",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "亿邦动力网：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wU3daaHl2X2xKYzlmazFWelh6LXpsM1JjblNOcTJpcTRaS2xrdkJ6VGViWjNkeW5rTFJIUEI1Mi10R3BfVDlBTzJKSE5Qc1Y0NDRYeVpGcXAxZ2t1TENNdHl3VTJxc0U?oc=5"
+          },
+          {
+            "label": "亿邦动力网：阿森纳直播_阿森纳在线直播_阿森纳免费比赛直播-2265安卓网 - 亿邦动力网",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFWnA3cEs3TlZQdDFXclpMamw0UnFmNVlrY2tIdXhVb1BWazZMSUVyTE5JMmtGeUZhU3B0TTI1VENkaG0zOWVsVy1wNHNjYnNTLU9mUTZKTlBhVVd5WUlfdmg0VnVseHZLLXc?oc=5"
+          },
+          {
+            "label": "亿邦动力网：# 中央5套CCTV5现场直播在线免费观看-24直播网 - 亿邦动力网",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96WFlYR2M5X2F3OV9LSHZNd0JqN1pOc2NlY0lnS0tmZHZvSnk2TXpOcUhydVV2TEZnTWR0ZGd4WjJ3U1lWa1JHQXF1Z2gwTzNKY0l5SkV1SjluS2tsbXhCUDNfYUFPcjQ?oc=5"
+          }
+        ],
+        "source": "亿邦动力网",
+        "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wU3daaHl2X2xKYzlmazFWelh6LXpsM1JjblNOcTJpcTRaS2xrdkJ6VGViWjNkeW5rTFJIUEI1Mi10R3BfVDlBTzJKSE5Qc1Y0NDRYeVpGcXAxZ2t1TENNdHl3VTJxc0U?oc=5"
+      },
+      {
         "slug": "ai-guide-20261226-auto-1-dcba5f",
         "title": "AI New Year Resolu",
         "category": "AI使用教程",
@@ -45783,6 +45957,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261227-auto-1-74e022",
+        "title": "Best AI Code Revie",
+        "category": "开源项目",
+        "date": "2026-12-27",
+        "summary": "Best AI Code Review Tools in 2026: Cubic, Copilot,",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Best AI Code Revie 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Best AI Code Review Tools in 2026: Cubic, Copilot,",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Best AI Code Review Tools in 2026: Cubic, Copilot,",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "MarkTechPost：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1NdFNnVkp1dUtJVFZUNC14UmZ3Qkc1LTBrZ2FJTVQtTG14MjlkMHg4aVhMNWJSeTZMM3VrR1ZldjhaN1VpYUlrV2wzMUNDT2EtSURJZGRhUm0zal9tQy1TTjNTQzRDV0hWNHBELXZ4ZDZtNlpialduSWVOWjPSAXxBVV95cUxNTXRTZ1ZKdXVLSVRWVDQteFJmd0JHNS0wa2dhSU1ULUxteDI5ZDB4OGlYTDViUnk2TDN1a0dWZXY4WjdVaWFJa1dsMzFDQ09hLUlESWRkYVJtM2pfbUMtU04zU0M0Q1dIVjRwRC12eGQ2bTZaYmpXbkllTloz?oc=5"
+          },
+          {
+            "label": "GameGPU：Video card GeForce RTX 3060 gets 87% boost in AI tasks after removing ",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNElmTmJyb29MQV9rZEpYMmhOZ1ZkX1VfV2dtVGhPeW5qV2VLUkZnM09TOWl5TXpPOHE3M2tTbDEzdFZwS2NDUEtJS3lWczZRTzF2dnNFM1B6X19rZ3NUNmw4VlI4c0xqZWtaemt5MkZmbXVTelpXZjc3RzQxMG5tWjd1WUFmZzE4MWs1RnR3NFVvVUtuUmpBSGN1RW9NT1hxcldlY0ltRkNlSmZjRnotNmtsMWpia0hvNTBiV0tLd1VnRUE0cjN6UUs5VEc4aWFpMWtN?oc=5"
+          },
+          {
+            "label": "新浪网：30位AI青年获奖 张江更早发现创新锋芒 - 新浪网",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKRVdVTURsQjM4Q2NVZ3ZiLWlGLXljVU9oZktvWU5CVEdiMkNBaDdkTGdrZExDVjNZMnNGYXNzT3lFTUI5N1BRam1Qb0xMdV9QaVlTZ2t1ckRNeWVIay1FRk1fYlRnNUx4TTJUeFBXRmJLZw?oc=5"
+          }
+        ],
+        "source": "MarkTechPost",
+        "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1NdFNnVkp1dUtJVFZUNC14UmZ3Qkc1LTBrZ2FJTVQtTG14MjlkMHg4aVhMNWJSeTZMM3VrR1ZldjhaN1VpYUlrV2wzMUNDT2EtSURJZGRhUm0zal9tQy1TTjNTQzRDV0hWNHBELXZ4ZDZtNlpialduSWVOWjPSAXxBVV95cUxNTXRTZ1ZKdXVLSVRWVDQteFJmd0JHNS0wa2dhSU1ULUxteDI5ZDB4OGlYTDViUnk2TDN1a0dWZXY4WjdVaWFJa1dsMzFDQ09hLUlESWRkYVJtM2pfbUMtU04zU0M0Q1dIVjRwRC12eGQ2bTZaYmpXbkllTloz?oc=5"
+      },
+      {
+        "slug": "open-source-20261227-auto-2-5d54a2",
+        "title": "Video card GeForce",
+        "category": "开源项目",
+        "date": "2026-12-27",
+        "summary": "Video card GeForce RTX 3060 gets 87% boost in AI t",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Video card GeForce 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Video card GeForce RTX 3060 gets 87% boost in AI t",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Video card GeForce RTX 3060 gets 87% boost in AI t",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "GameGPU：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNElmTmJyb29MQV9rZEpYMmhOZ1ZkX1VfV2dtVGhPeW5qV2VLUkZnM09TOWl5TXpPOHE3M2tTbDEzdFZwS2NDUEtJS3lWczZRTzF2dnNFM1B6X19rZ3NUNmw4VlI4c0xqZWtaemt5MkZmbXVTelpXZjc3RzQxMG5tWjd1WUFmZzE4MWs1RnR3NFVvVUtuUmpBSGN1RW9NT1hxcldlY0ltRkNlSmZjRnotNmtsMWpia0hvNTBiV0tLd1VnRUE0cjN6UUs5VEc4aWFpMWtN?oc=5"
+          },
+          {
+            "label": "MarkTechPost：Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo an",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1NdFNnVkp1dUtJVFZUNC14UmZ3Qkc1LTBrZ2FJTVQtTG14MjlkMHg4aVhMNWJSeTZMM3VrR1ZldjhaN1VpYUlrV2wzMUNDT2EtSURJZGRhUm0zal9tQy1TTjNTQzRDV0hWNHBELXZ4ZDZtNlpialduSWVOWjPSAXxBVV95cUxNTXRTZ1ZKdXVLSVRWVDQteFJmd0JHNS0wa2dhSU1ULUxteDI5ZDB4OGlYTDViUnk2TDN1a0dWZXY4WjdVaWFJa1dsMzFDQ09hLUlESWRkYVJtM2pfbUMtU04zU0M0Q1dIVjRwRC12eGQ2bTZaYmpXbkllTloz?oc=5"
+          },
+          {
+            "label": "新浪网：30位AI青年获奖 张江更早发现创新锋芒 - 新浪网",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKRVdVTURsQjM4Q2NVZ3ZiLWlGLXljVU9oZktvWU5CVEdiMkNBaDdkTGdrZExDVjNZMnNGYXNzT3lFTUI5N1BRam1Qb0xMdV9QaVlTZ2t1ckRNeWVIay1FRk1fYlRnNUx4TTJUeFBXRmJLZw?oc=5"
+          }
+        ],
+        "source": "GameGPU",
+        "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNElmTmJyb29MQV9rZEpYMmhOZ1ZkX1VfV2dtVGhPeW5qV2VLUkZnM09TOWl5TXpPOHE3M2tTbDEzdFZwS2NDUEtJS3lWczZRTzF2dnNFM1B6X19rZ3NUNmw4VlI4c0xqZWtaemt5MkZmbXVTelpXZjc3RzQxMG5tWjd1WUFmZzE4MWs1RnR3NFVvVUtuUmpBSGN1RW9NT1hxcldlY0ltRkNlSmZjRnotNmtsMWpia0hvNTBiV0tLd1VnRUE0cjN6UUs5VEc4aWFpMWtN?oc=5"
+      },
       {
         "slug": "open-source-20261226-auto-1-ecc31f",
         "title": "Japan's small open",
