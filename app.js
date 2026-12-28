@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261228-auto-1-ecd65b",
+        "title": "中国人寿联合复旦发布AI保险报告：三",
+        "category": "AI新闻",
+        "date": "2026-12-28",
+        "summary": "中国人寿联合复旦发布AI保险报告：三重拐点叠加，AI从效率工具转向战略基础设施 鲁网",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "中国人寿联合复旦发布AI保险报告：三 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "中国人寿联合复旦发布AI保险报告：三重拐点叠加，AI从效率工具转向战略基础设施 鲁网",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "中国人寿联合复旦发布AI保险报告：三重拐点叠加，AI从效率工具转向战略基础设施 鲁网",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "鲁网：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWQmV1WTlHZm5RM1U5M1FzSEIyNUY1WHAtdGFLTVNwSEs1NnNlbVZ6dkNsRkNjbzcybXlWT0U3X1JVbjk0LUhMMGYxQ0ZnOFZJWm41MVBJc3FocURvX0pFWFdXc3FJS2M3VFE?oc=5"
+          },
+          {
+            "label": "Bioengineer.org：AI for Reproductive Health Needs Justice Beyond Digital Access - Bioen",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZkFkcXg4WFh0cTBMd216bE1JZVRtUXljcmNWeWpfTFdXMGRwTHVmOE5fLXJCQjFTMlZfMDZhTDMtb2htRkdIYThtMUlvMDhMUnlqM1BOTzZKNi1scWRJVlluNS1yRUYydDhINnlCRGtlNHpXZGFWbTVqc2xMVVZuZXFMY1RWVlNDU0I0NkdFWHM?oc=5"
+          },
+          {
+            "label": "The Korea Times：'AI for All' service is not meant to sideline US tech firms: Cheong Wa",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd004RjFBSDEtZjdlcWtBbkNWb3lkcl9kVlhscG5YdF9EZk9aQWxYcFJJRXF1LWZDTnBFX0pjLThhUklyRzVfU0NHcXVkR1BXei1ndTRLN1FaWjlaUXJ3MzdjYV8tdFJXWEJxalc2LW9TNkpmTXh0eFNDcVR5bkY5eVZVbDh2VDdRaDVPSHZEc1ZRSmdtOUFuSEdueWtfNFhWb21LcEtCQkMxaWNiNk1zcFZwcDNEcTU5TDVOUnFJSVBNbWZ0YmVra9IBzgFBVV95cUxNMW5HSDV4QmhnMXZocWd5aUJReFM4Tk1vbDhOZjM3VEV5bGxsUE5MUTJGNllHTDd0cEVrX1ptUFY1dE9tSFJLdVV2dlo3enl2LWlteEJxY05SSWdWZC1nT25LQWE5VDl3WTRJM0hYUml3MWdmbkpaNTdHVU95WGhyZDZaTEVYOWx3eDR3US10UGg0VG5hUDhfc0hONm5JdEpOY19nOUhQUmRlNVV5YnRNcEVGakU1aG9WdHB6dEJBLU9yNVVjUnVYR25Bc09oZw?oc=5"
+          }
+        ],
+        "source": "鲁网",
+        "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWQmV1WTlHZm5RM1U5M1FzSEIyNUY1WHAtdGFLTVNwSEs1NnNlbVZ6dkNsRkNjbzcybXlWT0U3X1JVbjk0LUhMMGYxQ0ZnOFZJWm41MVBJc3FocURvX0pFWFdXc3FJS2M3VFE?oc=5"
+      },
+      {
+        "slug": "ai-news-20261228-auto-2-62036f",
+        "title": "AI for Reproductiv",
+        "category": "AI新闻",
+        "date": "2026-12-28",
+        "summary": "AI for Reproductive Health Needs Justice Beyond Di",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "AI for Reproductiv 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "AI for Reproductive Health Needs Justice Beyond Di",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "AI for Reproductive Health Needs Justice Beyond Di",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Bioengineer.org：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZkFkcXg4WFh0cTBMd216bE1JZVRtUXljcmNWeWpfTFdXMGRwTHVmOE5fLXJCQjFTMlZfMDZhTDMtb2htRkdIYThtMUlvMDhMUnlqM1BOTzZKNi1scWRJVlluNS1yRUYydDhINnlCRGtlNHpXZGFWbTVqc2xMVVZuZXFMY1RWVlNDU0I0NkdFWHM?oc=5"
+          },
+          {
+            "label": "鲁网：中国人寿联合复旦发布AI保险报告：三重拐点叠加，AI从效率工具转向战略基础设施 - 鲁网",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWQmV1WTlHZm5RM1U5M1FzSEIyNUY1WHAtdGFLTVNwSEs1NnNlbVZ6dkNsRkNjbzcybXlWT0U3X1JVbjk0LUhMMGYxQ0ZnOFZJWm41MVBJc3FocURvX0pFWFdXc3FJS2M3VFE?oc=5"
+          },
+          {
+            "label": "The Korea Times：'AI for All' service is not meant to sideline US tech firms: Cheong Wa",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd004RjFBSDEtZjdlcWtBbkNWb3lkcl9kVlhscG5YdF9EZk9aQWxYcFJJRXF1LWZDTnBFX0pjLThhUklyRzVfU0NHcXVkR1BXei1ndTRLN1FaWjlaUXJ3MzdjYV8tdFJXWEJxalc2LW9TNkpmTXh0eFNDcVR5bkY5eVZVbDh2VDdRaDVPSHZEc1ZRSmdtOUFuSEdueWtfNFhWb21LcEtCQkMxaWNiNk1zcFZwcDNEcTU5TDVOUnFJSVBNbWZ0YmVra9IBzgFBVV95cUxNMW5HSDV4QmhnMXZocWd5aUJReFM4Tk1vbDhOZjM3VEV5bGxsUE5MUTJGNllHTDd0cEVrX1ptUFY1dE9tSFJLdVV2dlo3enl2LWlteEJxY05SSWdWZC1nT25LQWE5VDl3WTRJM0hYUml3MWdmbkpaNTdHVU95WGhyZDZaTEVYOWx3eDR3US10UGg0VG5hUDhfc0hONm5JdEpOY19nOUhQUmRlNVV5YnRNcEVGakU1aG9WdHB6dEJBLU9yNVVjUnVYR25Bc09oZw?oc=5"
+          }
+        ],
+        "source": "Bioengineer.org",
+        "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZkFkcXg4WFh0cTBMd216bE1JZVRtUXljcmNWeWpfTFdXMGRwTHVmOE5fLXJCQjFTMlZfMDZhTDMtb2htRkdIYThtMUlvMDhMUnlqM1BOTzZKNi1scWRJVlluNS1yRUYydDhINnlCRGtlNHpXZGFWbTVqc2xMVVZuZXFMY1RWVlNDU0I0NkdFWHM?oc=5"
+      },
+      {
         "slug": "ai-news-20261227-auto-1-85224f",
         "title": "高盛报告：今年全球存储芯片价格已暴涨",
         "category": "AI新闻",
@@ -31023,6 +31139,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261228-auto-1-a5a66c",
+        "title": "Innotium推出AI信息泄露防护",
+        "category": "AI使用教程",
+        "date": "2026-12-28",
+        "summary": "Innotium推出AI信息泄露防护解决方案“Jikion” 아시아경제",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Innotium推出AI信息泄露防护 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Innotium推出AI信息泄露防护解决方案“Jikion” 아시아경제",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Innotium推出AI信息泄露防护解决方案“Jikion” 아시아경제",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "아시아경제：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14V05aeEctT2hXWGIxLWlVYlV3ZmN1S3YyWm9Wcy1KWjU5Z2MyQVdaQTFYZ1Ixa1RxRUYzR19HQjdlenFZZGpibWN5UWRyVmZPZjZCUUs5S3E2SFk1Y2p5VjRTY3g?oc=5"
+          },
+          {
+            "label": "Online Tech Tips：Perplexity reports 37% faster session switching after agent-assisted f",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTldQM19xcW50Y2o2dHJTOGVrX2VhWVE4ZzY5YWNBdDJ5ZXpGaF9Pc1ZQdV9pdFZza0N2VDNQS20wQWxsN3ltMmJ1UjNMNzVoOVJJMEZwMHg0YVNQbm05SEZfU2xIakxfdXEta2dWblBXb2tkVlF4djIxOXFqVlBBNU5KWnBHUEE4QVdMWE1XNVJyUE83?oc=5"
+          },
+          {
+            "label": "梅花网：斯诺克比赛直播_高清免费观看_斯诺克比赛在线直播无插件-2265安卓网 - 梅花网",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TLTA0LUFiNm5YY3RyNTRZWjZlbmVPb29oTm0wQmtjcTFCRnBvN0hYRnN6VDVvbWhyNENHeGRpN3lMRjhmZXdDYldfZEdnWTlRTTB1M1RVbHpndVFtQjY3NVFsVnpCRDA?oc=5"
+          }
+        ],
+        "source": "아시아경제",
+        "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14V05aeEctT2hXWGIxLWlVYlV3ZmN1S3YyWm9Wcy1KWjU5Z2MyQVdaQTFYZ1Ixa1RxRUYzR19HQjdlenFZZGpibWN5UWRyVmZPZjZCUUs5S3E2SFk1Y2p5VjRTY3g?oc=5"
+      },
+      {
         "slug": "ai-guide-20261227-auto-1-b5d859",
         "title": "乒乓比赛直播_乒乓球赛事在线直播_乒",
         "category": "AI使用教程",
@@ -45957,6 +46131,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261228-auto-1-f94003",
+        "title": "MiniCPM-o-5 vs Min",
+        "category": "开源项目",
+        "date": "2026-12-28",
+        "summary": "MiniCPM-o-5 vs MiniCPM-V 4.7 1B: Omni vs Vision Li",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "MiniCPM-o-5 vs Min 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "MiniCPM-o-5 vs MiniCPM-V 4.7 1B: Omni vs Vision Li",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "MiniCPM-o-5 vs MiniCPM-V 4.7 1B: Omni vs Vision Li",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "OrcaRouter：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fWmJ3bG5zQXR2R2pwZlV6WDVocXJGSEZSNFVXZ0RzUjd0YVZab3NTSXNtYVRtM0Nrd0p4U0F2UjBueFNJbERRVE1VZTJ0SVVHV1NDNUw1R1ZQOHhsMWdUVXRpZzJJS29EdnlsZVF5RQ?oc=5"
+          },
+          {
+            "label": "OrcaRouter：MiniCPM-o-5 on Hugging Face: Empty Repo, No Weights - OrcaRouter",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aT2JuWGczV0ZDbU95c3huS2dCR3ZBaXBIU3dxT1FobktDWXY3ZVFFQU1DV0pVc05relZYVHJSVGRTN3VLSFdaVTl0QndpaWRxRUgxb2U2NGViOE5vQUNnYThFN1pKTXc?oc=5"
+          },
+          {
+            "label": "OrcaRouter：MiniCPM-o-5 vs Realtime-Venus-Omni-1.5: API vs Empty Repo - OrcaRouter",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hSHFxam9wUXNzOWxUdzlzSE1VelVwT2hpNV9SY2RFZHlwdjVsVE5CcmxYRHRQSnpBazBzeUpyOVhhZGNJblc0RlBhaDNhVk02WDV5WkN0c0E1ZUZ3ZWx5SUZpMld1WkRLM25kb2VFS3ZKT3JlV25BeA?oc=5"
+          }
+        ],
+        "source": "OrcaRouter",
+        "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fWmJ3bG5zQXR2R2pwZlV6WDVocXJGSEZSNFVXZ0RzUjd0YVZab3NTSXNtYVRtM0Nrd0p4U0F2UjBueFNJbERRVE1VZTJ0SVVHV1NDNUw1R1ZQOHhsMWdUVXRpZzJJS29EdnlsZVF5RQ?oc=5"
+      },
+      {
+        "slug": "open-source-20261228-auto-2-d4ba0f",
+        "title": "MiniCPM-o-5 on Hug",
+        "category": "开源项目",
+        "date": "2026-12-28",
+        "summary": "MiniCPM-o-5 on Hugging Face: Empty Repo, No Weight",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "MiniCPM-o-5 on Hug 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "MiniCPM-o-5 on Hugging Face: Empty Repo, No Weight",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "MiniCPM-o-5 on Hugging Face: Empty Repo, No Weight",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "OrcaRouter：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aT2JuWGczV0ZDbU95c3huS2dCR3ZBaXBIU3dxT1FobktDWXY3ZVFFQU1DV0pVc05relZYVHJSVGRTN3VLSFdaVTl0QndpaWRxRUgxb2U2NGViOE5vQUNnYThFN1pKTXc?oc=5"
+          },
+          {
+            "label": "OrcaRouter：MiniCPM-o-5 vs MiniCPM-V 4.7 1B: Omni vs Vision Line - OrcaRouter",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fWmJ3bG5zQXR2R2pwZlV6WDVocXJGSEZSNFVXZ0RzUjd0YVZab3NTSXNtYVRtM0Nrd0p4U0F2UjBueFNJbERRVE1VZTJ0SVVHV1NDNUw1R1ZQOHhsMWdUVXRpZzJJS29EdnlsZVF5RQ?oc=5"
+          },
+          {
+            "label": "OrcaRouter：MiniCPM-o-5 vs Realtime-Venus-Omni-1.5: API vs Empty Repo - OrcaRouter",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hSHFxam9wUXNzOWxUdzlzSE1VelVwT2hpNV9SY2RFZHlwdjVsVE5CcmxYRHRQSnpBazBzeUpyOVhhZGNJblc0RlBhaDNhVk02WDV5WkN0c0E1ZUZ3ZWx5SUZpMld1WkRLM25kb2VFS3ZKT3JlV25BeA?oc=5"
+          }
+        ],
+        "source": "OrcaRouter",
+        "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aT2JuWGczV0ZDbU95c3huS2dCR3ZBaXBIU3dxT1FobktDWXY3ZVFFQU1DV0pVc05relZYVHJSVGRTN3VLSFdaVTl0QndpaWRxRUgxb2U2NGViOE5vQUNnYThFN1pKTXc?oc=5"
+      },
       {
         "slug": "open-source-20261227-auto-1-74e022",
         "title": "Best AI Code Revie",
