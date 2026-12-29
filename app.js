@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261229-auto-1-dfc3f8",
+        "title": "不对词不走戏不只是表演问题 - 新浪",
+        "category": "AI新闻",
+        "date": "2026-12-29",
+        "summary": "不对词不走戏不只是表演问题 新浪财经",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "不对词不走戏不只是表演问题 - 新浪 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "不对词不走戏不只是表演问题 新浪财经",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "不对词不走戏不只是表演问题 新浪财经",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "新浪财经：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeFlXM3ljN1QtREVRcWQ3eXlMWWhvTkpINGtaVFRadEVTb19hTEg3OWxiRnNkcVBKa0owSzBBeHdNTUdtaExFRFpvSFlIYmNTd0RSTDVJOWxzaXVhYnh6bHFCb0F3QXNKS3Y3b1lJQzdSaFgxRGdCc2hwTFlTX0RYTURZeTNLWWNkYmNJ?oc=5"
+          },
+          {
+            "label": "新浪网：影像2026丨智人前夜 - 新浪网",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56NVNTUlJwcnE5NVZkemFabXhyWmsyREFGb1kwOEwyRmdLR19XcWRKaTZJSTFleVpEaU54SWVtX25aRDR1bGo2UFJlcEhZQm9wdUh5eDEzMXh2VHhhNFVLNm9QQWhoMjhIYVVWcHpoYmM?oc=5"
+          },
+          {
+            "label": "Investment Executive：Opinion: An AI coach answered its own assessment questions to help me ",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRVV0RWhhVGFhcTFQSXhuOWUyUklMTlZKTjdqLVpQSmpGOXA1Z1AxSUp6akQ3MFl6aXNJWEZxd1FuczJ0akZtVmswNHZCZ1VYUXlULV85RHNUQm5Vay1lTy03Smp1OXppemp0RGRFSllxM2t6Ym0xUnhVSDBPRVNWMzZCNDNRVlBXSk5XUnA1R2VLODkwcnphWDFCNVluZlZ4U0VtTHpSNzR6S25NajY0YjhEbHdzdWU5Zk1TU0gzTnFPdmtpeWdFVW5Oem1TVlE?oc=5"
+          }
+        ],
+        "source": "新浪财经",
+        "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeFlXM3ljN1QtREVRcWQ3eXlMWWhvTkpINGtaVFRadEVTb19hTEg3OWxiRnNkcVBKa0owSzBBeHdNTUdtaExFRFpvSFlIYmNTd0RSTDVJOWxzaXVhYnh6bHFCb0F3QXNKS3Y3b1lJQzdSaFgxRGdCc2hwTFlTX0RYTURZeTNLWWNkYmNJ?oc=5"
+      },
+      {
+        "slug": "ai-news-20261229-auto-2-41a38e",
+        "title": "影像2026丨智人前夜 - 新浪网",
+        "category": "AI新闻",
+        "date": "2026-12-29",
+        "summary": "影像2026丨智人前夜 新浪网",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "影像2026丨智人前夜 - 新浪网 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "影像2026丨智人前夜 新浪网",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "影像2026丨智人前夜 新浪网",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "新浪网：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56NVNTUlJwcnE5NVZkemFabXhyWmsyREFGb1kwOEwyRmdLR19XcWRKaTZJSTFleVpEaU54SWVtX25aRDR1bGo2UFJlcEhZQm9wdUh5eDEzMXh2VHhhNFVLNm9QQWhoMjhIYVVWcHpoYmM?oc=5"
+          },
+          {
+            "label": "新浪财经：不对词不走戏不只是表演问题 - 新浪财经",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeFlXM3ljN1QtREVRcWQ3eXlMWWhvTkpINGtaVFRadEVTb19hTEg3OWxiRnNkcVBKa0owSzBBeHdNTUdtaExFRFpvSFlIYmNTd0RSTDVJOWxzaXVhYnh6bHFCb0F3QXNKS3Y3b1lJQzdSaFgxRGdCc2hwTFlTX0RYTURZeTNLWWNkYmNJ?oc=5"
+          },
+          {
+            "label": "Investment Executive：Opinion: An AI coach answered its own assessment questions to help me ",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRVV0RWhhVGFhcTFQSXhuOWUyUklMTlZKTjdqLVpQSmpGOXA1Z1AxSUp6akQ3MFl6aXNJWEZxd1FuczJ0akZtVmswNHZCZ1VYUXlULV85RHNUQm5Vay1lTy03Smp1OXppemp0RGRFSllxM2t6Ym0xUnhVSDBPRVNWMzZCNDNRVlBXSk5XUnA1R2VLODkwcnphWDFCNVluZlZ4U0VtTHpSNzR6S25NajY0YjhEbHdzdWU5Zk1TU0gzTnFPdmtpeWdFVW5Oem1TVlE?oc=5"
+          }
+        ],
+        "source": "新浪网",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56NVNTUlJwcnE5NVZkemFabXhyWmsyREFGb1kwOEwyRmdLR19XcWRKaTZJSTFleVpEaU54SWVtX25aRDR1bGo2UFJlcEhZQm9wdUh5eDEzMXh2VHhhNFVLNm9QQWhoMjhIYVVWcHpoYmM?oc=5"
+      },
+      {
         "slug": "ai-news-20261228-auto-1-ecd65b",
         "title": "中国人寿联合复旦发布AI保险报告：三",
         "category": "AI新闻",
@@ -31139,6 +31255,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261229-auto-1-52dfb8",
+        "title": "台球直播免费斯诺克直播免费在线观看高",
+        "category": "AI使用教程",
+        "date": "2026-12-29",
+        "summary": "台球直播免费斯诺克直播免费在线观看高清直播-2265安卓网 梅花网",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "台球直播免费斯诺克直播免费在线观看高 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "台球直播免费斯诺克直播免费在线观看高清直播-2265安卓网 梅花网",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "台球直播免费斯诺克直播免费在线观看高清直播-2265安卓网 梅花网",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "梅花网：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56RkZ5WU9qODhmZmpJYXFIRjlEUllUTlRRdFg4cW0xNUI4QlVZWmg4bUE2X0hRWTN4XzJ0Y1RXcUxqN0swTUduQzVQQm9HanJ1UGVWcjJtdzM1b0J3Qjk1NWpjcUdRbmc?oc=5"
+          },
+          {
+            "label": "凤凰网科技：腾讯AI原生语音助手Chatterfly鸿蒙版上线，登陆华为应用市场 - 凤凰网科技",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9qbFQwMno2YXJqM3lKalBGc1lXbjBWVzVxLTdEZE1FUWdvX3JTQnU4d3JKeWtOM2VuRGVUWnRPMXJHVy1yRWRhMnpSN20?oc=5"
+          },
+          {
+            "label": "搜狐网：AI编程能力受限：研究发现提示词的精准度至关重要 ｜#AI资讯# #模型评估# #代码生成# - 搜狐网",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaHhZVm1zUHZSMnE5UUlBUHlMb3A4ZkprZDNoekF5RnhNRnBoVkRhN2IxazBTTDU2S182aXlCVy1oX3FKTUg5ZHp6STNnUEEtelIzLXVQbm1YUEFQR25QcWMzS2w3Z0g0Q2xPNWVuWS13dW1qSXdlZzNaRmtFTWlQcEFwWmRrdGF1MVAxbg?oc=5"
+          }
+        ],
+        "source": "梅花网",
+        "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56RkZ5WU9qODhmZmpJYXFIRjlEUllUTlRRdFg4cW0xNUI4QlVZWmg4bUE2X0hRWTN4XzJ0Y1RXcUxqN0swTUduQzVQQm9HanJ1UGVWcjJtdzM1b0J3Qjk1NWpjcUdRbmc?oc=5"
+      },
+      {
         "slug": "ai-guide-20261228-auto-1-a5a66c",
         "title": "Innotium推出AI信息泄露防护",
         "category": "AI使用教程",
@@ -46131,6 +46305,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261229-auto-1-04b99e",
+        "title": "Ling-3.3-flash vs",
+        "category": "开源项目",
+        "date": "2026-12-29",
+        "summary": "Ling-3.3-flash vs ERNIE 5.5 Flash Preview: 41 vs 2",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Ling-3.3-flash vs 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Ling-3.3-flash vs ERNIE 5.5 Flash Preview: 41 vs 2",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Ling-3.3-flash vs ERNIE 5.5 Flash Preview: 41 vs 2",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "OrcaRouter：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aTm94U2FBMHVISUJteUlxNzIyZXFXWkU0cEFBUVdwcUZyUTgtbHFUenhiLWNKS0VRTnc5RW5SMnE3NFJFN3plTWt6bXFKbkZqcXFUSWVwUi1WblU2d3FzWmZvakRLTm5LSHBtajhMVjJkZW1mZmJ3bVV2ZGg?oc=5"
+          },
+          {
+            "label": "Superpower Daily：Sand.ai opens MAGI-2 downloads, but businesses need permission even to",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU256WkhHMDBvZGozZ0FlQlo3U3ZGVF8wMDBjWEpjdnQ3LUtBMmFBLUpNck9zd2lqZ29ybVJVZ090SWNzblYza3VLQlZjVXBlbWpVd2ZIRGJQRVBCUjVLeUw2dUtwZ3dsc0RCRm5ENTA4VlhJS3NRZ183YWloN2dpX3JDQ1dMWTVLZXFaYUVMcGs3aTlHakFNNzJYU21jaEMtYnBfR0lONU1XUDZzcElHNGdBeWVlZw?oc=5"
+          },
+          {
+            "label": "UkrMedia News：Nvidia develops 2-trillion-parameter Nemotron AI model targeted for 20",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUGFhSU9GSkI3LW9tZFByTjJKUm9PYTMxbDQtYmRSb2dKejYtdkFGd0RkVGtWN1BFX29ubVdLc2xpbVNueEVFVkliM3Y3emtCcjdHcFA4UEJkcXZvY1FQTVRBTEduVnNuWDlDUWpqbjVoUHYtX3kySXltTnNqeWZrTjhHMnBEU0cwTFJRdk96Ync?oc=5"
+          }
+        ],
+        "source": "OrcaRouter",
+        "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aTm94U2FBMHVISUJteUlxNzIyZXFXWkU0cEFBUVdwcUZyUTgtbHFUenhiLWNKS0VRTnc5RW5SMnE3NFJFN3plTWt6bXFKbkZqcXFUSWVwUi1WblU2d3FzWmZvakRLTm5LSHBtajhMVjJkZW1mZmJ3bVV2ZGg?oc=5"
+      },
+      {
+        "slug": "open-source-20261229-auto-2-5fffe6",
+        "title": "Sand.ai opens MAGI",
+        "category": "开源项目",
+        "date": "2026-12-29",
+        "summary": "Sand.ai opens MAGI-2 downloads, but businesses nee",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Sand.ai opens MAGI 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Sand.ai opens MAGI-2 downloads, but businesses nee",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Sand.ai opens MAGI-2 downloads, but businesses nee",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Superpower Daily：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU256WkhHMDBvZGozZ0FlQlo3U3ZGVF8wMDBjWEpjdnQ3LUtBMmFBLUpNck9zd2lqZ29ybVJVZ090SWNzblYza3VLQlZjVXBlbWpVd2ZIRGJQRVBCUjVLeUw2dUtwZ3dsc0RCRm5ENTA4VlhJS3NRZ183YWloN2dpX3JDQ1dMWTVLZXFaYUVMcGs3aTlHakFNNzJYU21jaEMtYnBfR0lONU1XUDZzcElHNGdBeWVlZw?oc=5"
+          },
+          {
+            "label": "OrcaRouter：Ling-3.3-flash vs ERNIE 5.5 Flash Preview: 41 vs 29, $4.58 vs $0.79 - ",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aTm94U2FBMHVISUJteUlxNzIyZXFXWkU0cEFBUVdwcUZyUTgtbHFUenhiLWNKS0VRTnc5RW5SMnE3NFJFN3plTWt6bXFKbkZqcXFUSWVwUi1WblU2d3FzWmZvakRLTm5LSHBtajhMVjJkZW1mZmJ3bVV2ZGg?oc=5"
+          },
+          {
+            "label": "UkrMedia News：Nvidia develops 2-trillion-parameter Nemotron AI model targeted for 20",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUGFhSU9GSkI3LW9tZFByTjJKUm9PYTMxbDQtYmRSb2dKejYtdkFGd0RkVGtWN1BFX29ubVdLc2xpbVNueEVFVkliM3Y3emtCcjdHcFA4UEJkcXZvY1FQTVRBTEduVnNuWDlDUWpqbjVoUHYtX3kySXltTnNqeWZrTjhHMnBEU0cwTFJRdk96Ync?oc=5"
+          }
+        ],
+        "source": "Superpower Daily",
+        "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU256WkhHMDBvZGozZ0FlQlo3U3ZGVF8wMDBjWEpjdnQ3LUtBMmFBLUpNck9zd2lqZ29ybVJVZ090SWNzblYza3VLQlZjVXBlbWpVd2ZIRGJQRVBCUjVLeUw2dUtwZ3dsc0RCRm5ENTA4VlhJS3NRZ183YWloN2dpX3JDQ1dMWTVLZXFaYUVMcGs3aTlHakFNNzJYU21jaEMtYnBfR0lONU1XUDZzcElHNGdBeWVlZw?oc=5"
+      },
       {
         "slug": "open-source-20261228-auto-1-f94003",
         "title": "MiniCPM-o-5 vs Min",
