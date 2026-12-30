@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261230-auto-1-428cdc",
+        "title": "Google says hacker",
+        "category": "AI新闻",
+        "date": "2026-12-30",
+        "summary": "Google says hacker stole code behind two of its Ge",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Google says hacker 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Google says hacker stole code behind two of its Ge",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Google says hacker stole code behind two of its Ge",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Euronews.com：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdjJpV3ZENmRLUE1NNWhNWENZbTVWOU1YSHY4NE02OFh2NWJGSlFwa1BqWHloekRSNXlNZmJDSWlvT1dDTWtqZFhwbXN6Y2pYX01FaXRMUTlGTU5IcmFjeHFIcXd1TC16UzlfQ2tZb1Zoc05ubzN2YVVtd1Z6ZEZYTmN4Z1JrVHk2SVdTUmxSbF9tOHNkVXZXWTQ5VHcyUzNQVFE?oc=5"
+          },
+          {
+            "label": "Ynetnews：Israel Aerospace Industries and Technion to establish joint AI researc",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90QU1VUVBoZUxOVzdNTzQ1SFNrQWdtck1SNTVqNGlWV3pNckNaWHVjeDhTT2NiQjFsNXB6NDdPcTdJNGdMY1BfNWQ1Vy1hNXFsRmY5Z1FHZHhtSHQ0RWZqMy1Bbk9VUVZaNjYwSw?oc=5"
+          },
+          {
+            "label": "ClashReport：Erdoğan Warns of Uncontrolled AI Growth, Promotes Turkish BİLGE Model ",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTms2RlJXVzE1WDZzejZ2anJqWXJQZFFTek5CUUVQY25QSVczc0xlWTkxeEYzeFRmcDMwRGRndVd2ZUNyUENmLUg0LTVjODFBUjQwUi1oUDZub0xSd25IVHJaZzZiZWt5eW45YmJQcHMtN29zYVhFYTNCTXdGMVp3bmRQLTkwaUV2akt3dE1wUXEwVTQtblhDaTRJcFg0bDItY0llVktkdXZXLTFZU3F5R0lFS2pIN25pLUl5Qw?oc=5"
+          }
+        ],
+        "source": "Euronews.com",
+        "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdjJpV3ZENmRLUE1NNWhNWENZbTVWOU1YSHY4NE02OFh2NWJGSlFwa1BqWHloekRSNXlNZmJDSWlvT1dDTWtqZFhwbXN6Y2pYX01FaXRMUTlGTU5IcmFjeHFIcXd1TC16UzlfQ2tZb1Zoc05ubzN2YVVtd1Z6ZEZYTmN4Z1JrVHk2SVdTUmxSbF9tOHNkVXZXWTQ5VHcyUzNQVFE?oc=5"
+      },
+      {
+        "slug": "ai-news-20261230-auto-2-cb8202",
+        "title": "Israel Aerospace I",
+        "category": "AI新闻",
+        "date": "2026-12-30",
+        "summary": "Israel Aerospace Industries and Technion to establ",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Israel Aerospace I 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Israel Aerospace Industries and Technion to establ",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Israel Aerospace Industries and Technion to establ",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Ynetnews：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90QU1VUVBoZUxOVzdNTzQ1SFNrQWdtck1SNTVqNGlWV3pNckNaWHVjeDhTT2NiQjFsNXB6NDdPcTdJNGdMY1BfNWQ1Vy1hNXFsRmY5Z1FHZHhtSHQ0RWZqMy1Bbk9VUVZaNjYwSw?oc=5"
+          },
+          {
+            "label": "Euronews.com：Google says hacker stole code behind two of its Gemini AI models - Eur",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdjJpV3ZENmRLUE1NNWhNWENZbTVWOU1YSHY4NE02OFh2NWJGSlFwa1BqWHloekRSNXlNZmJDSWlvT1dDTWtqZFhwbXN6Y2pYX01FaXRMUTlGTU5IcmFjeHFIcXd1TC16UzlfQ2tZb1Zoc05ubzN2YVVtd1Z6ZEZYTmN4Z1JrVHk2SVdTUmxSbF9tOHNkVXZXWTQ5VHcyUzNQVFE?oc=5"
+          },
+          {
+            "label": "ClashReport：Erdoğan Warns of Uncontrolled AI Growth, Promotes Turkish BİLGE Model ",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTms2RlJXVzE1WDZzejZ2anJqWXJQZFFTek5CUUVQY25QSVczc0xlWTkxeEYzeFRmcDMwRGRndVd2ZUNyUENmLUg0LTVjODFBUjQwUi1oUDZub0xSd25IVHJaZzZiZWt5eW45YmJQcHMtN29zYVhFYTNCTXdGMVp3bmRQLTkwaUV2akt3dE1wUXEwVTQtblhDaTRJcFg0bDItY0llVktkdXZXLTFZU3F5R0lFS2pIN25pLUl5Qw?oc=5"
+          }
+        ],
+        "source": "Ynetnews",
+        "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90QU1VUVBoZUxOVzdNTzQ1SFNrQWdtck1SNTVqNGlWV3pNckNaWHVjeDhTT2NiQjFsNXB6NDdPcTdJNGdMY1BfNWQ1Vy1hNXFsRmY5Z1FHZHhtSHQ0RWZqMy1Bbk9VUVZaNjYwSw?oc=5"
+      },
+      {
         "slug": "ai-news-20261229-auto-1-dfc3f8",
         "title": "不对词不走戏不只是表演问题 - 新浪",
         "category": "AI新闻",
@@ -31255,6 +31371,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261230-auto-1-1ba2a2",
+        "title": "Suno 下载与注册教程 2026：",
+        "category": "AI使用教程",
+        "date": "2026-12-30",
+        "summary": "Suno 下载与注册教程 2026：中国区 App Store 就有，官网打不开，用什么账号登录 S",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Suno 下载与注册教程 2026： 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Suno 下载与注册教程 2026：中国区 App Store 就有，官网打不开，用什么账号登录 S",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Suno 下载与注册教程 2026：中国区 App Store 就有，官网打不开，用什么账号登录 S",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Sunset Browser：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93QmtudGVWQTROUnVNRk90TTU4WGt6S0h5Y3hRWWI0ZEEzNVNtQmYyRjNrNVctQ29WbnhMSnIwdDFEUGtBTzhMSTdpZHRKRnFSTTRWZVJjdy1LSWtsUUQxRjBSbll6VVVtZV9xRjMtMVo?oc=5"
+          },
+          {
+            "label": "Windows Forum：Microsoft Copilot in Brazil: Leão Estimates 30% Less Patent Drafting T",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUXdVbWFxUUVxcEtVdXZNM3BhVmFrTkRndTdrM0JvU3RQOGx3S0ZUaVRGREhvb3Zpc2xZRlZZNU9XVTNkanJudnhPSkNSZ0RMWXlDcHFlX0NObDNyT0pBc2liODRoQVpFdVROR2Q1R3BEdWNiUUJMYllzNkxTU2RETGhJR2RmZVhBZ2dVQUF0VkljSENHUlQwNUZ3MVlRdmRTVWdYZVBmcDlRU0IwNXYydDVWdEhKU0ZBVi0wb01FTTdwclFEU083d1Y5NEFmUQ?oc=5"
+          },
+          {
+            "label": "新浪网：推文：日本54岁连Excel都不熟的古老大叔销售部长靠AI一跃成为全司最强怪物[允悲]（那不是年轻人更没出路了 - 新浪网",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wQzNYUmU2VzBWNTZncTJRXzhOYlFYLVVGNkNHbkYxeXVidVRxUGY4cFFtSjBxSGd1T2ljYzhrODlXb2lDU0h2eG1PWXNKRUhFcUxxXy1sOEdZWFhzT0EtSElYbw?oc=5"
+          }
+        ],
+        "source": "Sunset Browser",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93QmtudGVWQTROUnVNRk90TTU4WGt6S0h5Y3hRWWI0ZEEzNVNtQmYyRjNrNVctQ29WbnhMSnIwdDFEUGtBTzhMSTdpZHRKRnFSTTRWZVJjdy1LSWtsUUQxRjBSbll6VVVtZV9xRjMtMVo?oc=5"
+      },
+      {
         "slug": "ai-guide-20261229-auto-1-52dfb8",
         "title": "台球直播免费斯诺克直播免费在线观看高",
         "category": "AI使用教程",
@@ -46305,6 +46479,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261230-auto-1-e46080",
+        "title": "openPangu训推全流程代码仓开",
+        "category": "开源项目",
+        "date": "2026-12-30",
+        "summary": "openPangu训推全流程代码仓开源 www.itsdw.cn",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "openPangu训推全流程代码仓开 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "openPangu训推全流程代码仓开源 www.itsdw.cn",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "openPangu训推全流程代码仓开源 www.itsdw.cn",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "www.itsdw.cn：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNbXNjSmJ3VE9rYjdlMVUyTlJrT3JwTUd4Rk9WdnZTTmpVVFR6RXZlWS13LWh4Q05MZ1J4ZkJnRUpfMzNzWWpUTUhqSVg?oc=5"
+          },
+          {
+            "label": "台州新闻：开源中的分寸——AI生态，何以开放安全 - 台州新闻",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40Z0hBZXRpaGtsd0t3R0Rad29VWnZyLUVGZjdBajROQU9fOU5IV0JJZmV1eF84bWg3MWJxZ3JUSVFjZjh6NW1QdWFicDJyaWo3Q1htNkJWWWdqYW1RcVd6RTdQTkxDRUdEQUNURE9NVE54RW9QRGFXYXVR?oc=5"
+          },
+          {
+            "label": "디지털투데이：韩国拟明年投入4.645万亿韩元发展前沿AI并分配3.3万块GPU - 디지털투데이",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUzU0XzZfS1c5UHI5SG1CN19hSHRiSzBaYWNVS3BwWWpWNVNDT3lLT3VRbVFOaG8yS1RPbXdqV25sd2lzaENkeVZsa2NvdFhZdXhKRzBFTllBY0puQm9kS1U2VHlRakFlZmlwMUY4QmR2U2tEM1RiQThwMFpmOUh2XzVQQzFZU2wwZG1YY2s2aXJ6Tk9NZ3kzZjV3Qmg5a1ZuSVBfSWFRY0QtcmgxZkdOcWw0LVNjUTdLTjZ6LTEzMA?oc=5"
+          }
+        ],
+        "source": "www.itsdw.cn",
+        "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNbXNjSmJ3VE9rYjdlMVUyTlJrT3JwTUd4Rk9WdnZTTmpVVFR6RXZlWS13LWh4Q05MZ1J4ZkJnRUpfMzNzWWpUTUhqSVg?oc=5"
+      },
+      {
+        "slug": "open-source-20261230-auto-2-874107",
+        "title": "开源中的分寸——AI生态，何以开放安",
+        "category": "开源项目",
+        "date": "2026-12-30",
+        "summary": "开源中的分寸——AI生态，何以开放安全 台州新闻",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "开源中的分寸——AI生态，何以开放安 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "开源中的分寸——AI生态，何以开放安全 台州新闻",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "开源中的分寸——AI生态，何以开放安全 台州新闻",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "台州新闻：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40Z0hBZXRpaGtsd0t3R0Rad29VWnZyLUVGZjdBajROQU9fOU5IV0JJZmV1eF84bWg3MWJxZ3JUSVFjZjh6NW1QdWFicDJyaWo3Q1htNkJWWWdqYW1RcVd6RTdQTkxDRUdEQUNURE9NVE54RW9QRGFXYXVR?oc=5"
+          },
+          {
+            "label": "www.itsdw.cn：openPangu训推全流程代码仓开源 - www.itsdw.cn",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNbXNjSmJ3VE9rYjdlMVUyTlJrT3JwTUd4Rk9WdnZTTmpVVFR6RXZlWS13LWh4Q05MZ1J4ZkJnRUpfMzNzWWpUTUhqSVg?oc=5"
+          },
+          {
+            "label": "디지털투데이：韩国拟明年投入4.645万亿韩元发展前沿AI并分配3.3万块GPU - 디지털투데이",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUzU0XzZfS1c5UHI5SG1CN19hSHRiSzBaYWNVS3BwWWpWNVNDT3lLT3VRbVFOaG8yS1RPbXdqV25sd2lzaENkeVZsa2NvdFhZdXhKRzBFTllBY0puQm9kS1U2VHlRakFlZmlwMUY4QmR2U2tEM1RiQThwMFpmOUh2XzVQQzFZU2wwZG1YY2s2aXJ6Tk9NZ3kzZjV3Qmg5a1ZuSVBfSWFRY0QtcmgxZkdOcWw0LVNjUTdLTjZ6LTEzMA?oc=5"
+          }
+        ],
+        "source": "台州新闻",
+        "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40Z0hBZXRpaGtsd0t3R0Rad29VWnZyLUVGZjdBajROQU9fOU5IV0JJZmV1eF84bWg3MWJxZ3JUSVFjZjh6NW1QdWFicDJyaWo3Q1htNkJWWWdqYW1RcVd6RTdQTkxDRUdEQUNURE9NVE54RW9QRGFXYXVR?oc=5"
+      },
       {
         "slug": "open-source-20261229-auto-1-04b99e",
         "title": "Ling-3.3-flash vs",
