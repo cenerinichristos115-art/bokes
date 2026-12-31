@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20261231-auto-1-b3051a",
+        "title": "Generative AI cert",
+        "category": "AI新闻",
+        "date": "2026-12-31",
+        "summary": "Generative AI certification test gains popularity",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Generative AI cert 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Generative AI certification test gains popularity",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Generative AI certification test gains popularity",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "The Japan Times：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYWpZUDBZVXFudDJXNjZVaFlZQXdaTEx6bXgzanF0UC14RUZpV3A4SC1NeHJSVUhjdDRleVB1bkhpU0czME5rN3F0UDlSOU96MnBQNFZQUjJRQ3ROclZrUjJzZGhwc2FIX3ZyNXFBME1UdnNzeXFKQWQ1UVZzZGI0TkxCV2dWUTZjazhRbzlwME9ERnoxNlJwcVlR?oc=5"
+          },
+          {
+            "label": "21财经：生物“智造”成新范式：中试薄弱待AI赋能，真实世界数据需治理 - 21财经",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUnBuU0lMUlJ6MnFVWEowY1FvOVp6TjlSNmNJaHE2WlNFMmJjQTRuN1llOEtfVWhVampwVEtrS01ST3hzWE05R3R1a1NWdU5vMDVkLWs2YmhIWVhySlFXb1lvcHRXdTVMUXBwd1NzM0FycFJnd2ZyM2dpS3ZMUDg1eFJYZTVybGNtcmdtWg?oc=5"
+          },
+          {
+            "label": "Atalayar：2027: A Pivotal Year for Global Power Rivalries, Regional Conflicts, a",
+            "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORVh1LWZaLXRsXy1aNkhCQ2xKeS1YTGF5SkJ0Nzk4VzFyQVV1bE1VQjBaX3FOVkd4ZzZMQTFLOTNWeGdJaEw0a2RvTmtqUl9SODB4cl9iQ1BpY1ZlTTFRd3RQNjdHMTItS05MbzdyYktUbmJSeVMxSEVYbUd3ZFZNLWo1QndvZ3FjVDFNdzNrRmVIdEtRZE1RcDdfOERGM1dOaEZxNHF0S3U2SmFVZVBvaW8ycmx0WHduSlBGclhqQ2dxVEwtSkhPcGZQd2R6eXFxQ2xINENkTzlVWVZGRzdnZzU2NzdLdG1GVHc?oc=5"
+          }
+        ],
+        "source": "The Japan Times",
+        "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYWpZUDBZVXFudDJXNjZVaFlZQXdaTEx6bXgzanF0UC14RUZpV3A4SC1NeHJSVUhjdDRleVB1bkhpU0czME5rN3F0UDlSOU96MnBQNFZQUjJRQ3ROclZrUjJzZGhwc2FIX3ZyNXFBME1UdnNzeXFKQWQ1UVZzZGI0TkxCV2dWUTZjazhRbzlwME9ERnoxNlJwcVlR?oc=5"
+      },
+      {
+        "slug": "ai-news-20261231-auto-2-352d60",
+        "title": "生物“智造”成新范式：中试薄弱待AI",
+        "category": "AI新闻",
+        "date": "2026-12-31",
+        "summary": "生物“智造”成新范式：中试薄弱待AI赋能，真实世界数据需治理 21财经",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "生物“智造”成新范式：中试薄弱待AI 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "生物“智造”成新范式：中试薄弱待AI赋能，真实世界数据需治理 21财经",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "生物“智造”成新范式：中试薄弱待AI赋能，真实世界数据需治理 21财经",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "21财经：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUnBuU0lMUlJ6MnFVWEowY1FvOVp6TjlSNmNJaHE2WlNFMmJjQTRuN1llOEtfVWhVampwVEtrS01ST3hzWE05R3R1a1NWdU5vMDVkLWs2YmhIWVhySlFXb1lvcHRXdTVMUXBwd1NzM0FycFJnd2ZyM2dpS3ZMUDg1eFJYZTVybGNtcmdtWg?oc=5"
+          },
+          {
+            "label": "The Japan Times：Generative AI certification test gains popularity as Japan lags in AI ",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYWpZUDBZVXFudDJXNjZVaFlZQXdaTEx6bXgzanF0UC14RUZpV3A4SC1NeHJSVUhjdDRleVB1bkhpU0czME5rN3F0UDlSOU96MnBQNFZQUjJRQ3ROclZrUjJzZGhwc2FIX3ZyNXFBME1UdnNzeXFKQWQ1UVZzZGI0TkxCV2dWUTZjazhRbzlwME9ERnoxNlJwcVlR?oc=5"
+          },
+          {
+            "label": "Atalayar：2027: A Pivotal Year for Global Power Rivalries, Regional Conflicts, a",
+            "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORVh1LWZaLXRsXy1aNkhCQ2xKeS1YTGF5SkJ0Nzk4VzFyQVV1bE1VQjBaX3FOVkd4ZzZMQTFLOTNWeGdJaEw0a2RvTmtqUl9SODB4cl9iQ1BpY1ZlTTFRd3RQNjdHMTItS05MbzdyYktUbmJSeVMxSEVYbUd3ZFZNLWo1QndvZ3FjVDFNdzNrRmVIdEtRZE1RcDdfOERGM1dOaEZxNHF0S3U2SmFVZVBvaW8ycmx0WHduSlBGclhqQ2dxVEwtSkhPcGZQd2R6eXFxQ2xINENkTzlVWVZGRzdnZzU2NzdLdG1GVHc?oc=5"
+          }
+        ],
+        "source": "21财经",
+        "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUnBuU0lMUlJ6MnFVWEowY1FvOVp6TjlSNmNJaHE2WlNFMmJjQTRuN1llOEtfVWhVampwVEtrS01ST3hzWE05R3R1a1NWdU5vMDVkLWs2YmhIWVhySlFXb1lvcHRXdTVMUXBwd1NzM0FycFJnd2ZyM2dpS3ZMUDg1eFJYZTVybGNtcmdtWg?oc=5"
+      },
+      {
         "slug": "ai-news-20261230-auto-1-428cdc",
         "title": "Google says hacker",
         "category": "AI新闻",
@@ -31371,6 +31487,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20261231-auto-1-90ea18",
+        "title": "I'm done with soft",
+        "category": "AI使用教程",
+        "date": "2026-12-31",
+        "summary": "I'm done with software: Microsoft dev says AI has",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "I'm done with soft 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "I'm done with software: Microsoft dev says AI has",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "I'm done with software: Microsoft dev says AI has",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "India Today：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYXRsVkRzdTFhQkZ4Q3BzWkdleEVjYXNYdjMzR3I0M1pidWNmVEhXcVc5VUNYa1NvZkUxSlZQdm0wVzBuV2RNWlUzWWdBTDJhc3MxQm5MXzdwZTFNcTFFd2VOS0g1NGxpb0h1WUo5MUxRWVh4SUgwZWJoRUdZR1Z2cmZRWW10Q0gxZk9FVkE3d1Z2LU5XMEhpaTRUa1JEck55N3pKV25aTG5NSjVkc0JzckNmOFNHV2lYRGVIX1NSTGlTOEtVUWIyVjhIZkNwZEJRbFdkSjZCZEFhUDlpdVI1VU1tekNzdUU5T0YzeFZ5WmxnOFhrb2NXLWtR0gH_AUFVX3lxTE41Tk1FbmlmaENOWF8xc0dsblVKLTJ0NDVJTGM3Z29NRnRSeDhJXzdLcFdUQ1c5Uks1VlZiU3JUWmlnUlc0T0JoRDc2OTJOUlJNdC1jNEczOEZRb25VdTZ1MV9ONFhDNGtVYjlOeFBkMzRHWnpPQ2pfRFZ1Z0xPWmRGdlotME1meFY1aFlWYkVsZllGak9pRTRiZloxWXpfME1EMjlXNlNveE50S0Fac3JQbHpQMW95LXJRYk9UbzM3ZHpBV3Z2S00xZThlYTBwMXRjTkRpYlp2RlhHaUtoX2VMbE80LTVzZm1UUUt3MGdvU290ZzRnUllnNzJDLUFsOA?oc=5"
+          },
+          {
+            "label": "新浪网：“今晚可能睡不好”：Codex 额度问题，官方说抱歉且明天重置|AddyOsmani|Claude|Codex_新浪新闻 - 新浪网",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42elY0enVMakIwRG5RSHlpbWg1LTVlOTBvUVd3d3JoUVBkRFhGZGtPMzNjTmp1dmw1eFJTNkk4QXN6MXZTcm0tSk4zNktiYmEzMnhiLUlDRWVVU3BfZHNHVnRfZw?oc=5"
+          },
+          {
+            "label": "Windows Forum：Japan’s Generative AI Passport Tops 130,000 Exam Sittings in 2026; 202",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbGdMdkJsZTJwMEJHMDNEUzI0ZVI0ME9MNU9kb3VLZE9YMV9XU1N5dFR2R0Y0akVJaGpMY0Z0NG1DMi1qVTFnVV9IRHhuVnBaMUpXckN0cWpINVlOeHNvWlZZZ3B5enNBeUwzVmJKN3MtNjZMdTVMX29oZjFOTm1rcWUtNnp3S1ZVV2pLT3d2SklWeFFUSEY0VnNkakdUWVB2U3U1bjVkY0hLMUFlVEJiX2pGYkhucjNxZFN3aHpWOE9lcThGX0JyRnZCRmlRVldTSHp1SUJJR0dBbkZlMDN2V0dYaEUyVE0?oc=5"
+          }
+        ],
+        "source": "India Today",
+        "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYXRsVkRzdTFhQkZ4Q3BzWkdleEVjYXNYdjMzR3I0M1pidWNmVEhXcVc5VUNYa1NvZkUxSlZQdm0wVzBuV2RNWlUzWWdBTDJhc3MxQm5MXzdwZTFNcTFFd2VOS0g1NGxpb0h1WUo5MUxRWVh4SUgwZWJoRUdZR1Z2cmZRWW10Q0gxZk9FVkE3d1Z2LU5XMEhpaTRUa1JEck55N3pKV25aTG5NSjVkc0JzckNmOFNHV2lYRGVIX1NSTGlTOEtVUWIyVjhIZkNwZEJRbFdkSjZCZEFhUDlpdVI1VU1tekNzdUU5T0YzeFZ5WmxnOFhrb2NXLWtR0gH_AUFVX3lxTE41Tk1FbmlmaENOWF8xc0dsblVKLTJ0NDVJTGM3Z29NRnRSeDhJXzdLcFdUQ1c5Uks1VlZiU3JUWmlnUlc0T0JoRDc2OTJOUlJNdC1jNEczOEZRb25VdTZ1MV9ONFhDNGtVYjlOeFBkMzRHWnpPQ2pfRFZ1Z0xPWmRGdlotME1meFY1aFlWYkVsZllGak9pRTRiZloxWXpfME1EMjlXNlNveE50S0Fac3JQbHpQMW95LXJRYk9UbzM3ZHpBV3Z2S00xZThlYTBwMXRjTkRpYlp2RlhHaUtoX2VMbE80LTVzZm1UUUt3MGdvU290ZzRnUllnNzJDLUFsOA?oc=5"
+      },
+      {
         "slug": "ai-guide-20261230-auto-1-1ba2a2",
         "title": "Suno 下载与注册教程 2026：",
         "category": "AI使用教程",
@@ -46479,6 +46653,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20261231-auto-1-7b32f7",
+        "title": "美议员提案要求下载开源AI模型前“实",
+        "category": "开源项目",
+        "date": "2026-12-31",
+        "summary": "美议员提案要求下载开源AI模型前“实名登记”，以防止黑客滥用 凤凰网科技",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "美议员提案要求下载开源AI模型前“实 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "美议员提案要求下载开源AI模型前“实名登记”，以防止黑客滥用 凤凰网科技",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "美议员提案要求下载开源AI模型前“实名登记”，以防止黑客滥用 凤凰网科技",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "凤凰网科技：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5SYWI1WGhoX1ZCYzdPNDJ0bXh1R0F0R3JHSzNOVHpKZ0hmWk1IY0tjczFZeWIzTTh4eXFqeWszRlVmdDJOTGQtNjdvTU0?oc=5"
+          },
+          {
+            "label": "PR Newswire：Tencent Cloud Previews Cube Sandbox 1.0, an Open-Source Sandbox Platfo",
+            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdGZzR245YlYyaXotOHlPSFE0XzZyOFR3d3liWjUxWmxhdkNLWlJOb0ZzMXl3VEZZbW9TVWU2U0xSdVdxanJZcEhiZDBvTkxRNlBzUHQ2dW1NdlBSYjg5NXdNMnRzTGZ0MDlGTFA4RWxqdHA3OVMxUXBGdGdjWXFHenV5MXBjYzFFb2NvT3gzcVdRWHM3OXR1b0V0VnR5ek9hdVZPdk9TdGJsb1pIQjNwcHlXTUo2cm9vMTlzYTlsQnB1TlFCbUc3OGs4Q056SnNuaHRmR29nTzBySTBNemw1QmhEYkJPdw?oc=5"
+          },
+          {
+            "label": "Windows Forum：Base Compute Launches Open-Source Superfluid Defence for Local AI Secu",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWlhCVDdKbG82eVM0VEg3ZEc0bU1QRU9fT2xZYmZkLS10eGpzT0lLbGVHVzh0THBOdkIwYnpPWGFpa3Z4QWtjbzVFZDZUT05IZkFwTmFOUkNhUEMyQUFubExpRVQ3NWVHOWhsM1BoanQwSndYOE1CYXdpazdSQ3F3cVBFeFBRR1FyUFRzV0doeEM3aThNQmZXOEFlNTc0Vm9kVmxuWldRLUgtN2I1OUxKNk1MR0FOR2g0UjhwWW9ZYmw?oc=5"
+          }
+        ],
+        "source": "凤凰网科技",
+        "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5SYWI1WGhoX1ZCYzdPNDJ0bXh1R0F0R3JHSzNOVHpKZ0hmWk1IY0tjczFZeWIzTTh4eXFqeWszRlVmdDJOTGQtNjdvTU0?oc=5"
+      },
+      {
+        "slug": "open-source-20261231-auto-2-1c0406",
+        "title": "Tencent Cloud Prev",
+        "category": "开源项目",
+        "date": "2026-12-31",
+        "summary": "Tencent Cloud Previews Cube Sandbox 1.0, an Open-S",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Tencent Cloud Prev 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Tencent Cloud Previews Cube Sandbox 1.0, an Open-S",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Tencent Cloud Previews Cube Sandbox 1.0, an Open-S",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "PR Newswire：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdGZzR245YlYyaXotOHlPSFE0XzZyOFR3d3liWjUxWmxhdkNLWlJOb0ZzMXl3VEZZbW9TVWU2U0xSdVdxanJZcEhiZDBvTkxRNlBzUHQ2dW1NdlBSYjg5NXdNMnRzTGZ0MDlGTFA4RWxqdHA3OVMxUXBGdGdjWXFHenV5MXBjYzFFb2NvT3gzcVdRWHM3OXR1b0V0VnR5ek9hdVZPdk9TdGJsb1pIQjNwcHlXTUo2cm9vMTlzYTlsQnB1TlFCbUc3OGs4Q056SnNuaHRmR29nTzBySTBNemw1QmhEYkJPdw?oc=5"
+          },
+          {
+            "label": "凤凰网科技：美议员提案要求下载开源AI模型前“实名登记”，以防止黑客滥用 - 凤凰网科技",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5SYWI1WGhoX1ZCYzdPNDJ0bXh1R0F0R3JHSzNOVHpKZ0hmWk1IY0tjczFZeWIzTTh4eXFqeWszRlVmdDJOTGQtNjdvTU0?oc=5"
+          },
+          {
+            "label": "Windows Forum：Base Compute Launches Open-Source Superfluid Defence for Local AI Secu",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWlhCVDdKbG82eVM0VEg3ZEc0bU1QRU9fT2xZYmZkLS10eGpzT0lLbGVHVzh0THBOdkIwYnpPWGFpa3Z4QWtjbzVFZDZUT05IZkFwTmFOUkNhUEMyQUFubExpRVQ3NWVHOWhsM1BoanQwSndYOE1CYXdpazdSQ3F3cVBFeFBRR1FyUFRzV0doeEM3aThNQmZXOEFlNTc0Vm9kVmxuWldRLUgtN2I1OUxKNk1MR0FOR2g0UjhwWW9ZYmw?oc=5"
+          }
+        ],
+        "source": "PR Newswire",
+        "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdGZzR245YlYyaXotOHlPSFE0XzZyOFR3d3liWjUxWmxhdkNLWlJOb0ZzMXl3VEZZbW9TVWU2U0xSdVdxanJZcEhiZDBvTkxRNlBzUHQ2dW1NdlBSYjg5NXdNMnRzTGZ0MDlGTFA4RWxqdHA3OVMxUXBGdGdjWXFHenV5MXBjYzFFb2NvT3gzcVdRWHM3OXR1b0V0VnR5ek9hdVZPdk9TdGJsb1pIQjNwcHlXTUo2cm9vMTlzYTlsQnB1TlFCbUc3OGs4Q056SnNuaHRmR29nTzBySTBNemw1QmhEYkJPdw?oc=5"
+      },
       {
         "slug": "open-source-20261230-auto-1-e46080",
         "title": "openPangu训推全流程代码仓开",
