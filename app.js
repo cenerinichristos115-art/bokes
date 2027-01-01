@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20270101-auto-1-a8c850",
+        "title": "China Stresses Saf",
+        "category": "AI新闻",
+        "date": "2027-01-01",
+        "summary": "China Stresses Safety, Vows to Counter Foreign Cur",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "China Stresses Saf 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "China Stresses Safety, Vows to Counter Foreign Cur",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "China Stresses Safety, Vows to Counter Foreign Cur",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Bloomberg.com：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFBscll1TzJqanVPRVdNTWE4ZkMtRHhRWFc2U0hUQ0d4R2tjcWo3NEthQm1xRmRyU0stNUtwY3R6TnBNeHlmTk40R3daUjdwWG03dENEZDlCWmQzOWZoQVZfRXgwTHkzUEFJWXVTTzFZUWtNbjNVeC1xR2dxaXhCZ2p5cDhjemFLVzRGVDdrRVVpMVdnYVJ4S29QZjl5akhBRk84SHNiOVNTWnZ5X1hJdGxYOXRkLVJn?oc=5"
+          },
+          {
+            "label": "Moomoo：展望2027年，我看好美国大盘股整体、科技与人工智能领域，以及数字资产基础设施。随着人工智能从炒作走向实质性变现，超大型公司的资产负债表和持",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUk54NUtFWTFFQVJtWFdrOHFXa21nbnYzRmMwQUhPYm5kOUMtcHBZOUszMVZfVjQzMngwSTBxWHBKc3o3cE1DMTRST0pfUnlPcU5zSHloQTA0SmhLZXB6TWhKS244cWRPMTl1Q3J6TWxxVkVzdVJ2SjV5SDZzTFdrams1QmNDanQ4WU4yTUIwOWRhYnFsX0dMRzJzOVJueG02WUFr?oc=5"
+          },
+          {
+            "label": "Bloomberg.com：The Year Ahead in AI: More Agents, IPOs and Wake-Up Calls - Bloomberg.",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWjZKRW5SVW9RQXRKYzNzYUh2ZmFTVjYxTFhmbVRvUGtqQU5TeHV4SlhXLU56c1ZwLVBrRF92aTd2QVZaWFpYVkxNQWQ1cWc0ZE5WN3VnakloQ01fWXJNdEl1eEdwZkNvSDh0TVhWMXhQNDlISFFMbk9oTDJKeGphSk9mR0M4MjlSdzZrQmwtbUVBdXVDYmJ3MUZScWU4ZEhLRlI1WXNfTW12b3piWEE?oc=5"
+          }
+        ],
+        "source": "Bloomberg.com",
+        "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFBscll1TzJqanVPRVdNTWE4ZkMtRHhRWFc2U0hUQ0d4R2tjcWo3NEthQm1xRmRyU0stNUtwY3R6TnBNeHlmTk40R3daUjdwWG03dENEZDlCWmQzOWZoQVZfRXgwTHkzUEFJWXVTTzFZUWtNbjNVeC1xR2dxaXhCZ2p5cDhjemFLVzRGVDdrRVVpMVdnYVJ4S29QZjl5akhBRk84SHNiOVNTWnZ5X1hJdGxYOXRkLVJn?oc=5"
+      },
+      {
+        "slug": "ai-news-20270101-auto-2-a23429",
+        "title": "展望2027年，我看好美国大盘股整体",
+        "category": "AI新闻",
+        "date": "2027-01-01",
+        "summary": "展望2027年，我看好美国大盘股整体、科技与人工智能领域，以及数字资产基础设施。随着人工智能从炒作走",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "展望2027年，我看好美国大盘股整体 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "展望2027年，我看好美国大盘股整体、科技与人工智能领域，以及数字资产基础设施。随着人工智能从炒作走",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "展望2027年，我看好美国大盘股整体、科技与人工智能领域，以及数字资产基础设施。随着人工智能从炒作走",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Moomoo：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUk54NUtFWTFFQVJtWFdrOHFXa21nbnYzRmMwQUhPYm5kOUMtcHBZOUszMVZfVjQzMngwSTBxWHBKc3o3cE1DMTRST0pfUnlPcU5zSHloQTA0SmhLZXB6TWhKS244cWRPMTl1Q3J6TWxxVkVzdVJ2SjV5SDZzTFdrams1QmNDanQ4WU4yTUIwOWRhYnFsX0dMRzJzOVJueG02WUFr?oc=5"
+          },
+          {
+            "label": "Bloomberg.com：China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill - Bloo",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFBscll1TzJqanVPRVdNTWE4ZkMtRHhRWFc2U0hUQ0d4R2tjcWo3NEthQm1xRmRyU0stNUtwY3R6TnBNeHlmTk40R3daUjdwWG03dENEZDlCWmQzOWZoQVZfRXgwTHkzUEFJWXVTTzFZUWtNbjNVeC1xR2dxaXhCZ2p5cDhjemFLVzRGVDdrRVVpMVdnYVJ4S29QZjl5akhBRk84SHNiOVNTWnZ5X1hJdGxYOXRkLVJn?oc=5"
+          },
+          {
+            "label": "Bloomberg.com：The Year Ahead in AI: More Agents, IPOs and Wake-Up Calls - Bloomberg.",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWjZKRW5SVW9RQXRKYzNzYUh2ZmFTVjYxTFhmbVRvUGtqQU5TeHV4SlhXLU56c1ZwLVBrRF92aTd2QVZaWFpYVkxNQWQ1cWc0ZE5WN3VnakloQ01fWXJNdEl1eEdwZkNvSDh0TVhWMXhQNDlISFFMbk9oTDJKeGphSk9mR0M4MjlSdzZrQmwtbUVBdXVDYmJ3MUZScWU4ZEhLRlI1WXNfTW12b3piWEE?oc=5"
+          }
+        ],
+        "source": "Moomoo",
+        "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUk54NUtFWTFFQVJtWFdrOHFXa21nbnYzRmMwQUhPYm5kOUMtcHBZOUszMVZfVjQzMngwSTBxWHBKc3o3cE1DMTRST0pfUnlPcU5zSHloQTA0SmhLZXB6TWhKS244cWRPMTl1Q3J6TWxxVkVzdVJ2SjV5SDZzTFdrams1QmNDanQ4WU4yTUIwOWRhYnFsX0dMRzJzOVJueG02WUFr?oc=5"
+      },
+      {
         "slug": "ai-news-20261231-auto-1-b3051a",
         "title": "Generative AI cert",
         "category": "AI新闻",
@@ -31487,6 +31603,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20270101-auto-1-453fba",
+        "title": "AI写小说工具横评：从GPT到Dee",
+        "category": "AI使用教程",
+        "date": "2027-01-01",
+        "summary": "AI写小说工具横评：从GPT到DeepSeek的实战工作流 CSDN",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "AI写小说工具横评：从GPT到Dee 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "AI写小说工具横评：从GPT到DeepSeek的实战工作流 CSDN",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "AI写小说工具横评：从GPT到DeepSeek的实战工作流 CSDN",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "CSDN：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1taEJHM3JvSXFZRW53dGxWOHJ6SFNPS0hheGpwdHI5VlV0T0RXX1ZxVXd4TjRFaXFFekNpWnltZzBOeG10djRqT19vUDdFLWJQSUNzOFZuS0hvei1JMGNJ?oc=5"
+          },
+          {
+            "label": "HackerNoon：Learn AI Agent: 308 Blog Posts Ranked by Reader Interest - HackerNoon",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcWxkdW1FMk5BNUNGZkdISmdJYWxfMHJrVUpKSkYxVmdVbmVPcExlY3l5THRaZHpCeG1mQnNQTF95YzcyeExILUhxMTMwc2R2d0hscTNPMGhqYWZjOU5TYmFJYmxzOTFXWlBiczVYeTdFb29Ub2gxckZsUF9LZ056Z1RMQTU?oc=5"
+          },
+          {
+            "label": "Unite.AI：Anthropic披露错误地与Sift共享Claude数据 - Unite.AI",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONGtiV2FSajZvc1FEZUE5ajJsMDV3N1VTVXFGYmRTU09oYWFSbXBUUjVHRG1NOFFKRDJ1Yk5tbWpVWkdGU2ZscUZzTVRoZE11TnZCNUZ5azA5ckhCaldkdVdrUkJLRFAzUlRoRW4wSDI1cWhrRmdVU2wtMnRtTC1fYkFXZy01X1NsNEIxallYbEJFSjBY?oc=5"
+          }
+        ],
+        "source": "CSDN",
+        "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1taEJHM3JvSXFZRW53dGxWOHJ6SFNPS0hheGpwdHI5VlV0T0RXX1ZxVXd4TjRFaXFFekNpWnltZzBOeG10djRqT19vUDdFLWJQSUNzOFZuS0hvei1JMGNJ?oc=5"
+      },
+      {
         "slug": "ai-guide-20261231-auto-1-90ea18",
         "title": "I'm done with soft",
         "category": "AI使用教程",
@@ -46653,6 +46827,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20270101-auto-1-6bb759",
+        "title": "NVIDIA releases Do",
+        "category": "开源项目",
+        "date": "2027-01-01",
+        "summary": "NVIDIA releases Dory2.0, a 4B model with adjustabl",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "NVIDIA releases Do 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "NVIDIA releases Dory2.0, a 4B model with adjustabl",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "NVIDIA releases Dory2.0, a 4B model with adjustabl",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Digg：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBxZHhZWFQyUUpVMjRBRXQ0UFhyOXlfaG9rNHVLWlpBXzY3YnZxSXFaWlNnaXQ2VFZhSG1oQU5qWEk3UQ?oc=5"
+          },
+          {
+            "label": "AI: Reset to Zero：AI: Open Source’s 11-Month Lag, and Its Washington Moment. AI-RTZ #131",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03TWZzaFRYNWJoRXc0T0VJTV9SRXhJMHJTaUNnbDNlX3o1ZkJDcklTNzdSejZFYkdTa0pqMlFyamQ0LU1VSl9Ta1lENWZvcWVUd0Z6dlJQekl4dWdGT0cyazd1NktsdE5BUlBhWFBHcm9KcnRyWExINlNsSkprdw?oc=5"
+          },
+          {
+            "label": "Dealroom：River AI's 2.66T-parameter open model built by four people in 60 days ",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWEdEcnJBdzlnLTl5RzVCbTVVSnhaYVNBUzQ4WmNYT2w0OUEtWEVxb0x5ckFOekZ6a0tERkwyYzA0eEt2TlgwVEFQZUpiZllhRlBrUTdjcUlYMURNNHk1TUZDYTBSejRuSFFWQm9xVUVxWUM2T2ZYNTNnLVVMYkVzWGtONzE1R2xqNTVnVHcwTld1WENtbmZnd185U3BWM3N3a3VaRi1n?oc=5"
+          }
+        ],
+        "source": "Digg",
+        "source_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBxZHhZWFQyUUpVMjRBRXQ0UFhyOXlfaG9rNHVLWlpBXzY3YnZxSXFaWlNnaXQ2VFZhSG1oQU5qWEk3UQ?oc=5"
+      },
+      {
+        "slug": "open-source-20270101-auto-2-4289c7",
+        "title": "AI: Open Source’s",
+        "category": "开源项目",
+        "date": "2027-01-01",
+        "summary": "AI: Open Source’s 11-Month Lag, and Its Washington",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "AI: Open Source’s 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "AI: Open Source’s 11-Month Lag, and Its Washington",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "AI: Open Source’s 11-Month Lag, and Its Washington",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "AI: Reset to Zero：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03TWZzaFRYNWJoRXc0T0VJTV9SRXhJMHJTaUNnbDNlX3o1ZkJDcklTNzdSejZFYkdTa0pqMlFyamQ0LU1VSl9Ta1lENWZvcWVUd0Z6dlJQekl4dWdGT0cyazd1NktsdE5BUlBhWFBHcm9KcnRyWExINlNsSkprdw?oc=5"
+          },
+          {
+            "label": "Digg：NVIDIA releases Dory2.0, a 4B model with adjustable loops, HuggingPape",
+            "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBxZHhZWFQyUUpVMjRBRXQ0UFhyOXlfaG9rNHVLWlpBXzY3YnZxSXFaWlNnaXQ2VFZhSG1oQU5qWEk3UQ?oc=5"
+          },
+          {
+            "label": "Dealroom：River AI's 2.66T-parameter open model built by four people in 60 days ",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWEdEcnJBdzlnLTl5RzVCbTVVSnhaYVNBUzQ4WmNYT2w0OUEtWEVxb0x5ckFOekZ6a0tERkwyYzA0eEt2TlgwVEFQZUpiZllhRlBrUTdjcUlYMURNNHk1TUZDYTBSejRuSFFWQm9xVUVxWUM2T2ZYNTNnLVVMYkVzWGtONzE1R2xqNTVnVHcwTld1WENtbmZnd185U3BWM3N3a3VaRi1n?oc=5"
+          }
+        ],
+        "source": "AI: Reset to Zero",
+        "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03TWZzaFRYNWJoRXc0T0VJTV9SRXhJMHJTaUNnbDNlX3o1ZkJDcklTNzdSejZFYkdTa0pqMlFyamQ0LU1VSl9Ta1lENWZvcWVUd0Z6dlJQekl4dWdGT0cyazd1NktsdE5BUlBhWFBHcm9KcnRyWExINlNsSkprdw?oc=5"
+      },
       {
         "slug": "open-source-20261231-auto-1-7b32f7",
         "title": "美议员提案要求下载开源AI模型前“实",
