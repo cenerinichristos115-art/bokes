@@ -25,6 +25,122 @@ const sections = [
     title: "AI新闻",
     items: [
       {
+        "slug": "ai-news-20270102-auto-1-37eecd",
+        "title": "Opinion | Entering",
+        "category": "AI新闻",
+        "date": "2027-01-02",
+        "summary": "Opinion | Entering 2027 with AI at our disposal —",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Opinion | Entering 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Opinion | Entering 2027 with AI at our disposal —",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Opinion | Entering 2027 with AI at our disposal —",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "The Boston Globe：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLWJsOGtxTlI2b19RdGcxaHlmYmNCbURFLTk0MVdJYmhpUHVzT1hORXltbUhvZ3VLQW9mdkhRZTFJUlFCbEd0TFNsV1dhTGk1SzhlUEhrd3NEVEJFUVp0dXdSOFhRYk11ZGFEVl9QS2NtOHI0dTFsaGdhdzNvd2dWbw?oc=5"
+          },
+          {
+            "label": "新浪网：谷歌Gemini源代码圣诞夜遭窃 FBI刑事立案 - 新浪网",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40MEJQaml1MUFXTFRZVTJqOFFMSUNXelBhT2Q5amVobHU5VEt1T2xCLVo3X0FHNUJVNE4xNUdFa1NpbHFsanBLU3UxMERpZ3c1WllOU1dkeWlnTlkwQ3lsaVdlckJmUEJLOTJybWhyZVNFSk0?oc=5"
+          },
+          {
+            "label": "cnBeta.COM：纽约州AI安全新规正式生效OpenAI、Anthropic等巨头须在72小时内报告重大事故- AI 人工智能 - cnBeta.COM",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45akpaaUtwbmNBVzc5N0tUbFlVVjRtR3RlRTRmYWtIbVhvTnZwdGhvQnJTaDFFZjBDclA5NUp6SW9aSmVvTWo3SGtCSnZjaEktbGR4bmpYQldUcWxMRXJnag?oc=5"
+          }
+        ],
+        "source": "The Boston Globe",
+        "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLWJsOGtxTlI2b19RdGcxaHlmYmNCbURFLTk0MVdJYmhpUHVzT1hORXltbUhvZ3VLQW9mdkhRZTFJUlFCbEd0TFNsV1dhTGk1SzhlUEhrd3NEVEJFUVp0dXdSOFhRYk11ZGFEVl9QS2NtOHI0dTFsaGdhdzNvd2dWbw?oc=5"
+      },
+      {
+        "slug": "ai-news-20270102-auto-2-a5a5c8",
+        "title": "谷歌Gemini源代码圣诞夜遭窃 F",
+        "category": "AI新闻",
+        "date": "2027-01-02",
+        "summary": "谷歌Gemini源代码圣诞夜遭窃 FBI刑事立案 新浪网",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "谷歌Gemini源代码圣诞夜遭窃 F 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "谷歌Gemini源代码圣诞夜遭窃 FBI刑事立案 新浪网",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "谷歌Gemini源代码圣诞夜遭窃 FBI刑事立案 新浪网",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "新浪网：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40MEJQaml1MUFXTFRZVTJqOFFMSUNXelBhT2Q5amVobHU5VEt1T2xCLVo3X0FHNUJVNE4xNUdFa1NpbHFsanBLU3UxMERpZ3c1WllOU1dkeWlnTlkwQ3lsaVdlckJmUEJLOTJybWhyZVNFSk0?oc=5"
+          },
+          {
+            "label": "The Boston Globe：Opinion | Entering 2027 with AI at our disposal — and at our heels - T",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLWJsOGtxTlI2b19RdGcxaHlmYmNCbURFLTk0MVdJYmhpUHVzT1hORXltbUhvZ3VLQW9mdkhRZTFJUlFCbEd0TFNsV1dhTGk1SzhlUEhrd3NEVEJFUVp0dXdSOFhRYk11ZGFEVl9QS2NtOHI0dTFsaGdhdzNvd2dWbw?oc=5"
+          },
+          {
+            "label": "cnBeta.COM：纽约州AI安全新规正式生效OpenAI、Anthropic等巨头须在72小时内报告重大事故- AI 人工智能 - cnBeta.COM",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45akpaaUtwbmNBVzc5N0tUbFlVVjRtR3RlRTRmYWtIbVhvTnZwdGhvQnJTaDFFZjBDclA5NUp6SW9aSmVvTWo3SGtCSnZjaEktbGR4bmpYQldUcWxMRXJnag?oc=5"
+          }
+        ],
+        "source": "新浪网",
+        "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40MEJQaml1MUFXTFRZVTJqOFFMSUNXelBhT2Q5amVobHU5VEt1T2xCLVo3X0FHNUJVNE4xNUdFa1NpbHFsanBLU3UxMERpZ3c1WllOU1dkeWlnTlkwQ3lsaVdlckJmUEJLOTJybWhyZVNFSk0?oc=5"
+      },
+      {
         "slug": "ai-news-20270101-auto-1-a8c850",
         "title": "China Stresses Saf",
         "category": "AI新闻",
@@ -31603,6 +31719,64 @@ const sections = [
     title: "AI使用教程",
     items: [
       {
+        "slug": "ai-guide-20270102-auto-1-b4a785",
+        "title": "Best Free AI Video",
+        "category": "AI使用教程",
+        "date": "2027-01-02",
+        "summary": "Best Free AI Video Generators 2027: Daily Credits",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Best Free AI Video 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Best Free AI Video Generators 2027: Daily Credits",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Best Free AI Video Generators 2027: Daily Credits",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Fello AI：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05R1VuQ3ZaMFdnZUJOZTVCc25ibHlfSWJIa0dfTHpabVlaVzdsUXVQeEhpY2VEQzd0b0pRV2dBQTFEUXB5MmVJemphaG1VWUFXY1VPblhOWlN1LUxZd0tn?oc=5"
+          },
+          {
+            "label": "CSDN：2026年AI工具实用盘点：40+款神器按场景选型与免费策略 - CSDN",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1T1NXc0JLRkg2REFUekFoelgydlBkQTZqWlFCZ2dCODQ0WXAybkxKTHdLVVBvbzNLXzM4RWZXN19Lekh1cDcxUEhwdU1PNDYxWkg0UENTU3lLM2ZNLTlB?oc=5"
+          },
+          {
+            "label": "Howl.link：GPT-6 Astra & 62 Astra Bypass Top Cyber Tests As 130 Banks Face Attack",
+            "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1qU2RmdTZJczhjdjBJQWpxeG1MZnJ4RUQ1a2xNcVJRcjR5RWMwREJuckRMZ0ZJT0ktLVpz?oc=5"
+          }
+        ],
+        "source": "Fello AI",
+        "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05R1VuQ3ZaMFdnZUJOZTVCc25ibHlfSWJIa0dfTHpabVlaVzdsUXVQeEhpY2VEQzd0b0pRV2dBQTFEUXB5MmVJemphaG1VWUFXY1VPblhOWlN1LUxZd0tn?oc=5"
+      },
+      {
         "slug": "ai-guide-20270101-auto-1-453fba",
         "title": "AI写小说工具横评：从GPT到Dee",
         "category": "AI使用教程",
@@ -46827,6 +47001,122 @@ const sections = [
     id: "open-source",
     title: "开源项目",
     items: [
+      {
+        "slug": "open-source-20270102-auto-1-907ddf",
+        "title": "Arcee Neo-Flash vs",
+        "category": "开源项目",
+        "date": "2027-01-02",
+        "summary": "Arcee Neo-Flash vs Neo-Lite: Can You Run Them Loca",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Arcee Neo-Flash vs 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": true,
+        "content": {
+          "intro": "Arcee Neo-Flash vs Neo-Lite: Can You Run Them Loca",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Arcee Neo-Flash vs Neo-Lite: Can You Run Them Loca",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "Tbreak UAE：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wam5WYU1PanZuMEhEZVdOb1EtUFRseVI0S2tLQ0l4U3gxSE9MOGxYM3pkQzFaYlpsOGJ3RlNUSHBSUThneTluRmFzc3prZGpYaUlVWF9mTThCLW1vci1hOTh0NTlyQkJXSUZZbw?oc=5"
+          },
+          {
+            "label": "news.lavx.hu：Escape from Tarkov single-player mod SPT shuts down after Battlestate ",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWjVjcFZpSWYxZVowNUV6ZUN0RnlCeGJBWEs5VDJfVk1oUWU1WHhfQWRkemlycU0xbHdkZW0tUDJlNlVkVEtGa1FOaU5YamIxWExCZzlLZExnY3VMblcxQk9sclNabUZOTk13SFY4TzVGcU5wVHNYRTBUekUtYkpWOVlYRXRGYzZRWGl5RkxvS0IxUkdldWVBUVMtNXJINjVka2ZqaTUxV1J6cDBlazZCSEFYV2gxd3phSXlXTF9n?oc=5"
+          },
+          {
+            "label": "Digg：NVIDIA releases Dory2.0, a 4B model with adjustable loops, HuggingPape",
+            "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBxZHhZWFQyUUpVMjRBRXQ0UFhyOXlfaG9rNHVLWlpBXzY3YnZxSXFaWlNnaXQ2VFZhSG1oQU5qWEk3UQ?oc=5"
+          }
+        ],
+        "source": "Tbreak UAE",
+        "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wam5WYU1PanZuMEhEZVdOb1EtUFRseVI0S2tLQ0l4U3gxSE9MOGxYM3pkQzFaYlpsOGJ3RlNUSHBSUThneTluRmFzc3prZGpYaUlVWF9mTThCLW1vci1hOTh0NTlyQkJXSUZZbw?oc=5"
+      },
+      {
+        "slug": "open-source-20270102-auto-2-ede842",
+        "title": "Escape from Tarkov",
+        "category": "开源项目",
+        "date": "2027-01-02",
+        "summary": "Escape from Tarkov single-player mod SPT shuts dow",
+        "hero_image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg",
+          "alt": "Escape from Tarkov 配图",
+          "credit": "图片来源：Wikimedia Commons"
+        },
+        "featured": false,
+        "content": {
+          "intro": "Escape from Tarkov single-player mod SPT shuts dow",
+          "blocks": [
+            {
+              "heading": "事件概览",
+              "paragraphs": [
+                "Escape from Tarkov single-player mod SPT shuts dow",
+                "目前公开信息主要来自媒体与官方对外发布内容。",
+                "核心结论仍需结合后续公告持续验证。"
+              ]
+            },
+            {
+              "heading": "行业影响",
+              "paragraphs": [
+                "该动态可能影响相关模型能力竞争与产品节奏。",
+                "企业端落地与商业化路径会随生态合作变化。",
+                "短期内建议关注数据、成本与合规层面的变化。"
+              ]
+            },
+            {
+              "heading": "后续观察",
+              "paragraphs": [
+                "继续追踪官方博客、发布会与监管信息更新。",
+                "若出现版本迭代，需重新评估能力边界。",
+                "建议在多来源交叉验证后再形成长期判断。"
+              ]
+            }
+          ]
+        },
+        "references": [
+          {
+            "label": "news.lavx.hu：原始报道",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWjVjcFZpSWYxZVowNUV6ZUN0RnlCeGJBWEs5VDJfVk1oUWU1WHhfQWRkemlycU0xbHdkZW0tUDJlNlVkVEtGa1FOaU5YamIxWExCZzlLZExnY3VMblcxQk9sclNabUZOTk13SFY4TzVGcU5wVHNYRTBUekUtYkpWOVlYRXRGYzZRWGl5RkxvS0IxUkdldWVBUVMtNXJINjVka2ZqaTUxV1J6cDBlazZCSEFYV2gxd3phSXlXTF9n?oc=5"
+          },
+          {
+            "label": "Tbreak UAE：Arcee Neo-Flash vs Neo-Lite: Can You Run Them Locally? - Tbreak UAE",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wam5WYU1PanZuMEhEZVdOb1EtUFRseVI0S2tLQ0l4U3gxSE9MOGxYM3pkQzFaYlpsOGJ3RlNUSHBSUThneTluRmFzc3prZGpYaUlVWF9mTThCLW1vci1hOTh0NTlyQkJXSUZZbw?oc=5"
+          },
+          {
+            "label": "Digg：NVIDIA releases Dory2.0, a 4B model with adjustable loops, HuggingPape",
+            "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBxZHhZWFQyUUpVMjRBRXQ0UFhyOXlfaG9rNHVLWlpBXzY3YnZxSXFaWlNnaXQ2VFZhSG1oQU5qWEk3UQ?oc=5"
+          }
+        ],
+        "source": "news.lavx.hu",
+        "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWjVjcFZpSWYxZVowNUV6ZUN0RnlCeGJBWEs5VDJfVk1oUWU1WHhfQWRkemlycU0xbHdkZW0tUDJlNlVkVEtGa1FOaU5YamIxWExCZzlLZExnY3VMblcxQk9sclNabUZOTk13SFY4TzVGcU5wVHNYRTBUekUtYkpWOVlYRXRGYzZRWGl5RkxvS0IxUkdldWVBUVMtNXJINjVka2ZqaTUxV1J6cDBlazZCSEFYV2gxd3phSXlXTF9n?oc=5"
+      },
       {
         "slug": "open-source-20270101-auto-1-6bb759",
         "title": "NVIDIA releases Do",
